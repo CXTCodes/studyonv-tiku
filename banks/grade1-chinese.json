@@ -1,0 +1,5303 @@
+{
+ "version": 2,
+ "name": "一年级-语文",
+ "license": "CC BY 4.0",
+ "items": [
+  {
+   "type": "single",
+   "q": "「欲穷千里目」的下一句是？",
+   "a": [
+    "曲项向天歌",
+    "更上一层楼",
+    "红掌拨清波",
+    "疑是地上霜"
+   ],
+   "k": 1,
+   "difficulty": 2,
+   "tip": "出自《登鹳雀楼》：欲穷千里目，更上一层楼。",
+   "subject": "语文",
+   "level": "一年级",
+   "bank": "一年级-语文",
+   "language": "zh-CN"
+  },
+  {
+   "type": "single",
+   "q": "「床前明月光」的下一句是？",
+   "a": [
+    "低头思故乡",
+    "曲项向天歌",
+    "疑是地上霜",
+    "红掌拨清波"
+   ],
+   "k": 2,
+   "difficulty": 2,
+   "tip": "出自《静夜思》：床前明月光，疑是地上霜。",
+   "subject": "语文",
+   "level": "一年级",
+   "bank": "一年级-语文",
+   "language": "zh-CN"
+  },
+  {
+   "type": "single",
+   "q": "「手」的正确读音是？",
+   "a": [
+    "dà",
+    "shǒu",
+    "rén",
+    "tiān"
+   ],
+   "k": 1,
+   "difficulty": 1,
+   "tip": "「手」读 shǒu。",
+   "subject": "语文",
+   "level": "一年级",
+   "bank": "一年级-语文",
+   "language": "zh-CN"
+  },
+  {
+   "type": "single",
+   "q": "「干净」的近义词是？",
+   "a": [
+    "洁净",
+    "快乐",
+    "马上",
+    "漂亮"
+   ],
+   "k": 0,
+   "difficulty": 2,
+   "tip": "「干净」和「洁净」意思相近。",
+   "subject": "语文",
+   "level": "一年级",
+   "bank": "一年级-语文",
+   "language": "zh-CN"
+  },
+  {
+   "type": "single",
+   "q": "「谁知盘中餐」的下一句是？",
+   "a": [
+    "疑是地上霜",
+    "红掌拨清波",
+    "曲项向天歌",
+    "粒粒皆辛苦"
+   ],
+   "k": 3,
+   "difficulty": 2,
+   "tip": "出自《悯农》：谁知盘中餐，粒粒皆辛苦。",
+   "subject": "语文",
+   "level": "一年级",
+   "bank": "一年级-语文",
+   "language": "zh-CN"
+  },
+  {
+   "type": "single",
+   "q": "「哭」的反义词是？",
+   "a": [
+    "小",
+    "少",
+    "笑",
+    "下"
+   ],
+   "k": 2,
+   "difficulty": 1,
+   "tip": "「哭」和「笑」意思相反。",
+   "subject": "语文",
+   "level": "一年级",
+   "bank": "一年级-语文",
+   "language": "zh-CN"
+  },
+  {
+   "type": "single",
+   "q": "「石」字一共有几画？",
+   "a": [
+    "7 画",
+    "5 画",
+    "4 画",
+    "6 画"
+   ],
+   "k": 1,
+   "difficulty": 2,
+   "tip": "「石」共 5 画。",
+   "subject": "语文",
+   "level": "一年级",
+   "bank": "一年级-语文",
+   "language": "zh-CN"
+  },
+  {
+   "type": "single",
+   "q": "「风」的正确读音是？",
+   "a": [
+    "fēng",
+    "dà",
+    "tiān",
+    "rén"
+   ],
+   "k": 0,
+   "difficulty": 1,
+   "tip": "「风」读 fēng。",
+   "subject": "语文",
+   "level": "一年级",
+   "bank": "一年级-语文",
+   "language": "zh-CN"
+  },
+  {
+   "type": "single",
+   "q": "「日」字一共有几画？",
+   "a": [
+    "3 画",
+    "5 画",
+    "4 画",
+    "6 画"
+   ],
+   "k": 2,
+   "difficulty": 2,
+   "tip": "「日」共 4 画。",
+   "subject": "语文",
+   "level": "一年级",
+   "bank": "一年级-语文",
+   "language": "zh-CN"
+  },
+  {
+   "type": "single",
+   "q": "下面哪个词是描写「家人」的？",
+   "a": [
+    "小猫",
+    "小鸟",
+    "小狗",
+    "爷爷"
+   ],
+   "k": 3,
+   "difficulty": 2,
+   "tip": "「爷爷」属于家人类。",
+   "subject": "语文",
+   "level": "一年级",
+   "bank": "一年级-语文",
+   "language": "zh-CN"
+  },
+  {
+   "type": "single",
+   "q": "「木」字一共有几画？",
+   "a": [
+    "3 画",
+    "5 画",
+    "4 画",
+    "6 画"
+   ],
+   "k": 2,
+   "difficulty": 2,
+   "tip": "「木」共 4 画。",
+   "subject": "语文",
+   "level": "一年级",
+   "bank": "一年级-语文",
+   "language": "zh-CN"
+  },
+  {
+   "type": "single",
+   "q": "一（ ）马，括号里应填哪个量词？",
+   "a": [
+    "匹",
+    "只",
+    "条",
+    "本"
+   ],
+   "k": 0,
+   "difficulty": 2,
+   "tip": "马用「匹」，如一匹马。",
+   "subject": "语文",
+   "level": "一年级",
+   "bank": "一年级-语文",
+   "language": "zh-CN"
+  },
+  {
+   "type": "single",
+   "q": "「早」的反义词是？",
+   "a": [
+    "少",
+    "下",
+    "晚",
+    "小"
+   ],
+   "k": 2,
+   "difficulty": 1,
+   "tip": "「早」和「晚」意思相反。",
+   "subject": "语文",
+   "level": "一年级",
+   "bank": "一年级-语文",
+   "language": "zh-CN"
+  },
+  {
+   "type": "single",
+   "q": "「上」的反义词是？",
+   "a": [
+    "少",
+    "小",
+    "后",
+    "下"
+   ],
+   "k": 3,
+   "difficulty": 1,
+   "tip": "「上」和「下」意思相反。",
+   "subject": "语文",
+   "level": "一年级",
+   "bank": "一年级-语文",
+   "language": "zh-CN"
+  },
+  {
+   "type": "single",
+   "q": "「水」字一共有几画？",
+   "a": [
+    "5 画",
+    "6 画",
+    "4 画",
+    "3 画"
+   ],
+   "k": 2,
+   "difficulty": 2,
+   "tip": "「水」共 4 画。",
+   "subject": "语文",
+   "level": "一年级",
+   "bank": "一年级-语文",
+   "language": "zh-CN"
+  },
+  {
+   "type": "single",
+   "q": "一（ ）信，括号里应填哪个量词？",
+   "a": [
+    "封",
+    "只",
+    "本",
+    "条"
+   ],
+   "k": 0,
+   "difficulty": 2,
+   "tip": "信用「封」，如一封信。",
+   "subject": "语文",
+   "level": "一年级",
+   "bank": "一年级-语文",
+   "language": "zh-CN"
+  },
+  {
+   "type": "single",
+   "q": "「心」字一共有几画？",
+   "a": [
+    "4 画",
+    "3 画",
+    "6 画",
+    "5 画"
+   ],
+   "k": 0,
+   "difficulty": 2,
+   "tip": "「心」共 4 画。",
+   "subject": "语文",
+   "level": "一年级",
+   "bank": "一年级-语文",
+   "language": "zh-CN"
+  },
+  {
+   "type": "single",
+   "q": "「土」的正确读音是？",
+   "a": [
+    "dà",
+    "tǔ",
+    "tiān",
+    "rén"
+   ],
+   "k": 1,
+   "difficulty": 1,
+   "tip": "「土」读 tǔ。",
+   "subject": "语文",
+   "level": "一年级",
+   "bank": "一年级-语文",
+   "language": "zh-CN"
+  },
+  {
+   "type": "single",
+   "q": "「你」的正确读音是？",
+   "a": [
+    "rén",
+    "dà",
+    "nǐ",
+    "tiān"
+   ],
+   "k": 2,
+   "difficulty": 1,
+   "tip": "「你」读 nǐ。",
+   "subject": "语文",
+   "level": "一年级",
+   "bank": "一年级-语文",
+   "language": "zh-CN"
+  },
+  {
+   "type": "single",
+   "q": "「冷」的反义词是？",
+   "a": [
+    "下",
+    "少",
+    "小",
+    "热"
+   ],
+   "k": 3,
+   "difficulty": 1,
+   "tip": "「冷」和「热」意思相反。",
+   "subject": "语文",
+   "level": "一年级",
+   "bank": "一年级-语文",
+   "language": "zh-CN"
+  },
+  {
+   "type": "single",
+   "q": "一（ ）叶子，括号里应填哪个量词？",
+   "a": [
+    "本",
+    "只",
+    "片",
+    "条"
+   ],
+   "k": 2,
+   "difficulty": 2,
+   "tip": "叶子用「片」，如一片叶子。",
+   "subject": "语文",
+   "level": "一年级",
+   "bank": "一年级-语文",
+   "language": "zh-CN"
+  },
+  {
+   "type": "single",
+   "q": "「妈」字的部首是？",
+   "a": [
+    "父",
+    "女",
+    "氵",
+    "亻"
+   ],
+   "k": 1,
+   "difficulty": 2,
+   "tip": "「妈」的部首是「女」。",
+   "subject": "语文",
+   "level": "一年级",
+   "bank": "一年级-语文",
+   "language": "zh-CN"
+  },
+  {
+   "type": "single",
+   "q": "下面哪个词是描写「动物」的？",
+   "a": [
+    "蓝色",
+    "小猫",
+    "黄色",
+    "红色"
+   ],
+   "k": 1,
+   "difficulty": 2,
+   "tip": "「小猫」属于动物类。",
+   "subject": "语文",
+   "level": "一年级",
+   "bank": "一年级-语文",
+   "language": "zh-CN"
+  },
+  {
+   "type": "single",
+   "q": "下面哪个词是描写「文具」的？",
+   "a": [
+    "小狗",
+    "本子",
+    "小猫",
+    "小鸟"
+   ],
+   "k": 1,
+   "difficulty": 2,
+   "tip": "「本子」属于文具类。",
+   "subject": "语文",
+   "level": "一年级",
+   "bank": "一年级-语文",
+   "language": "zh-CN"
+  },
+  {
+   "type": "single",
+   "q": "下面哪个词是描写「水果」的？",
+   "a": [
+    "西瓜",
+    "小鸟",
+    "小狗",
+    "小猫"
+   ],
+   "k": 0,
+   "difficulty": 2,
+   "tip": "「西瓜」属于水果类。",
+   "subject": "语文",
+   "level": "一年级",
+   "bank": "一年级-语文",
+   "language": "zh-CN"
+  },
+  {
+   "type": "single",
+   "q": "「花」字的部首是？",
+   "a": [
+    "艹",
+    "亻",
+    "女",
+    "父"
+   ],
+   "k": 0,
+   "difficulty": 2,
+   "tip": "「花」的部首是「艹」。",
+   "subject": "语文",
+   "level": "一年级",
+   "bank": "一年级-语文",
+   "language": "zh-CN"
+  },
+  {
+   "type": "single",
+   "q": "「头上红冠不用裁」的下一句是？",
+   "a": [
+    "红掌拨清波",
+    "疑是地上霜",
+    "曲项向天歌",
+    "满身雪白走将来"
+   ],
+   "k": 3,
+   "difficulty": 2,
+   "tip": "出自《画鸡》：头上红冠不用裁，满身雪白走将来。",
+   "subject": "语文",
+   "level": "一年级",
+   "bank": "一年级-语文",
+   "language": "zh-CN"
+  },
+  {
+   "type": "single",
+   "q": "「水」的正确读音是？",
+   "a": [
+    "dà",
+    "rén",
+    "shuǐ",
+    "tiān"
+   ],
+   "k": 2,
+   "difficulty": 1,
+   "tip": "「水」读 shuǐ。",
+   "subject": "语文",
+   "level": "一年级",
+   "bank": "一年级-语文",
+   "language": "zh-CN"
+  },
+  {
+   "type": "single",
+   "q": "下面哪个词是描写「颜色」的？",
+   "a": [
+    "小狗",
+    "黑色",
+    "小鸟",
+    "小猫"
+   ],
+   "k": 1,
+   "difficulty": 2,
+   "tip": "「黑色」属于颜色类。",
+   "subject": "语文",
+   "level": "一年级",
+   "bank": "一年级-语文",
+   "language": "zh-CN"
+  },
+  {
+   "type": "single",
+   "q": "「高兴」的近义词是？",
+   "a": [
+    "快乐",
+    "有名",
+    "马上",
+    "漂亮"
+   ],
+   "k": 0,
+   "difficulty": 2,
+   "tip": "「高兴」和「快乐」意思相近。",
+   "subject": "语文",
+   "level": "一年级",
+   "bank": "一年级-语文",
+   "language": "zh-CN"
+  },
+  {
+   "type": "single",
+   "q": "「虫」的正确读音是？",
+   "a": [
+    "tiān",
+    "dà",
+    "rén",
+    "chóng"
+   ],
+   "k": 3,
+   "difficulty": 1,
+   "tip": "「虫」读 chóng。",
+   "subject": "语文",
+   "level": "一年级",
+   "bank": "一年级-语文",
+   "language": "zh-CN"
+  },
+  {
+   "type": "single",
+   "q": "下面哪个词是描写「动作」的？",
+   "a": [
+    "飞行",
+    "小鸟",
+    "小猫",
+    "小狗"
+   ],
+   "k": 0,
+   "difficulty": 2,
+   "tip": "「飞行」属于动作类。",
+   "subject": "语文",
+   "level": "一年级",
+   "bank": "一年级-语文",
+   "language": "zh-CN"
+  },
+  {
+   "type": "single",
+   "q": "「老」的正确读音是？",
+   "a": [
+    "dà",
+    "lǎo",
+    "tiān",
+    "rén"
+   ],
+   "k": 1,
+   "difficulty": 1,
+   "tip": "「老」读 lǎo。",
+   "subject": "语文",
+   "level": "一年级",
+   "bank": "一年级-语文",
+   "language": "zh-CN"
+  },
+  {
+   "type": "single",
+   "q": "一（ ）旗，括号里应填哪个量词？",
+   "a": [
+    "条",
+    "只",
+    "本",
+    "面"
+   ],
+   "k": 3,
+   "difficulty": 2,
+   "tip": "旗用「面」，如一面旗。",
+   "subject": "语文",
+   "level": "一年级",
+   "bank": "一年级-语文",
+   "language": "zh-CN"
+  },
+  {
+   "type": "single",
+   "q": "「大」字一共有几画？",
+   "a": [
+    "3 画",
+    "2 画",
+    "4 画",
+    "5 画"
+   ],
+   "k": 0,
+   "difficulty": 2,
+   "tip": "「大」共 3 画。",
+   "subject": "语文",
+   "level": "一年级",
+   "bank": "一年级-语文",
+   "language": "zh-CN"
+  },
+  {
+   "type": "single",
+   "q": "「同」的正确读音是？",
+   "a": [
+    "rén",
+    "tiān",
+    "tóng",
+    "dà"
+   ],
+   "k": 2,
+   "difficulty": 1,
+   "tip": "「同」读 tóng。",
+   "subject": "语文",
+   "level": "一年级",
+   "bank": "一年级-语文",
+   "language": "zh-CN"
+  },
+  {
+   "type": "single",
+   "q": "「白日依山尽」的下一句是？",
+   "a": [
+    "红掌拨清波",
+    "曲项向天歌",
+    "黄河入海流",
+    "疑是地上霜"
+   ],
+   "k": 2,
+   "difficulty": 2,
+   "tip": "出自《登鹳雀楼》：白日依山尽，黄河入海流。",
+   "subject": "语文",
+   "level": "一年级",
+   "bank": "一年级-语文",
+   "language": "zh-CN"
+  },
+  {
+   "type": "single",
+   "q": "一（ ）羊，括号里应填哪个量词？",
+   "a": [
+    "只",
+    "群",
+    "本",
+    "条"
+   ],
+   "k": 1,
+   "difficulty": 2,
+   "tip": "羊用「群」，如一群羊。",
+   "subject": "语文",
+   "level": "一年级",
+   "bank": "一年级-语文",
+   "language": "zh-CN"
+  },
+  {
+   "type": "single",
+   "q": "「立刻」的近义词是？",
+   "a": [
+    "漂亮",
+    "马上",
+    "有名",
+    "快乐"
+   ],
+   "k": 1,
+   "difficulty": 2,
+   "tip": "「立刻」和「马上」意思相近。",
+   "subject": "语文",
+   "level": "一年级",
+   "bank": "一年级-语文",
+   "language": "zh-CN"
+  },
+  {
+   "type": "single",
+   "q": "「田」字一共有几画？",
+   "a": [
+    "7 画",
+    "5 画",
+    "6 画",
+    "4 画"
+   ],
+   "k": 1,
+   "difficulty": 2,
+   "tip": "「田」共 5 画。",
+   "subject": "语文",
+   "level": "一年级",
+   "bank": "一年级-语文",
+   "language": "zh-CN"
+  },
+  {
+   "type": "single",
+   "q": "「小时不识月」的下一句是？",
+   "a": [
+    "曲项向天歌",
+    "红掌拨清波",
+    "疑是地上霜",
+    "呼作白玉盘"
+   ],
+   "k": 3,
+   "difficulty": 2,
+   "tip": "出自《古朗月行》：小时不识月，呼作白玉盘。",
+   "subject": "语文",
+   "level": "一年级",
+   "bank": "一年级-语文",
+   "language": "zh-CN"
+  },
+  {
+   "type": "single",
+   "q": "一（ ）飞机，括号里应填哪个量词？",
+   "a": [
+    "架",
+    "条",
+    "只",
+    "本"
+   ],
+   "k": 0,
+   "difficulty": 2,
+   "tip": "飞机用「架」，如一架飞机。",
+   "subject": "语文",
+   "level": "一年级",
+   "bank": "一年级-语文",
+   "language": "zh-CN"
+  },
+  {
+   "type": "single",
+   "q": "「河」字的部首是？",
+   "a": [
+    "亻",
+    "女",
+    "父",
+    "氵"
+   ],
+   "k": 3,
+   "difficulty": 2,
+   "tip": "「河」的部首是「氵」。",
+   "subject": "语文",
+   "level": "一年级",
+   "bank": "一年级-语文",
+   "language": "zh-CN"
+  },
+  {
+   "type": "single",
+   "q": "「时」字的部首是？",
+   "a": [
+    "女",
+    "父",
+    "亻",
+    "日"
+   ],
+   "k": 3,
+   "difficulty": 2,
+   "tip": "「时」的部首是「日」。",
+   "subject": "语文",
+   "level": "一年级",
+   "bank": "一年级-语文",
+   "language": "zh-CN"
+  },
+  {
+   "type": "single",
+   "q": "「对」的反义词是？",
+   "a": [
+    "下",
+    "错",
+    "少",
+    "小"
+   ],
+   "k": 1,
+   "difficulty": 1,
+   "tip": "「对」和「错」意思相反。",
+   "subject": "语文",
+   "level": "一年级",
+   "bank": "一年级-语文",
+   "language": "zh-CN"
+  },
+  {
+   "type": "single",
+   "q": "「大」的正确读音是？",
+   "a": [
+    "xiǎo",
+    "tiān",
+    "rén",
+    "dà"
+   ],
+   "k": 3,
+   "difficulty": 1,
+   "tip": "「大」读 dà。",
+   "subject": "语文",
+   "level": "一年级",
+   "bank": "一年级-语文",
+   "language": "zh-CN"
+  },
+  {
+   "type": "single",
+   "q": "「白毛浮绿水」的下一句是？",
+   "a": [
+    "疑是地上霜",
+    "曲项向天歌",
+    "红掌拨清波",
+    "低头思故乡"
+   ],
+   "k": 2,
+   "difficulty": 2,
+   "tip": "出自《咏鹅》：白毛浮绿水，红掌拨清波。",
+   "subject": "语文",
+   "level": "一年级",
+   "bank": "一年级-语文",
+   "language": "zh-CN"
+  },
+  {
+   "type": "single",
+   "q": "「小」的正确读音是？",
+   "a": [
+    "xiǎo",
+    "rén",
+    "tiān",
+    "dà"
+   ],
+   "k": 0,
+   "difficulty": 1,
+   "tip": "「小」读 xiǎo。",
+   "subject": "语文",
+   "level": "一年级",
+   "bank": "一年级-语文",
+   "language": "zh-CN"
+  },
+  {
+   "type": "single",
+   "q": "「高」的反义词是？",
+   "a": [
+    "小",
+    "少",
+    "下",
+    "低"
+   ],
+   "k": 3,
+   "difficulty": 1,
+   "tip": "「高」和「低」意思相反。",
+   "subject": "语文",
+   "level": "一年级",
+   "bank": "一年级-语文",
+   "language": "zh-CN"
+  },
+  {
+   "type": "single",
+   "q": "「月」字一共有几画？",
+   "a": [
+    "4 画",
+    "5 画",
+    "3 画",
+    "6 画"
+   ],
+   "k": 0,
+   "difficulty": 2,
+   "tip": "「月」共 4 画。",
+   "subject": "语文",
+   "level": "一年级",
+   "bank": "一年级-语文",
+   "language": "zh-CN"
+  },
+  {
+   "type": "single",
+   "q": "「雨」的正确读音是？",
+   "a": [
+    "dà",
+    "rén",
+    "tiān",
+    "yǔ"
+   ],
+   "k": 3,
+   "difficulty": 1,
+   "tip": "「雨」读 yǔ。",
+   "subject": "语文",
+   "level": "一年级",
+   "bank": "一年级-语文",
+   "language": "zh-CN"
+  },
+  {
+   "type": "single",
+   "q": "「难过」的近义词是？",
+   "a": [
+    "马上",
+    "伤心",
+    "漂亮",
+    "快乐"
+   ],
+   "k": 1,
+   "difficulty": 2,
+   "tip": "「难过」和「伤心」意思相近。",
+   "subject": "语文",
+   "level": "一年级",
+   "bank": "一年级-语文",
+   "language": "zh-CN"
+  },
+  {
+   "type": "single",
+   "q": "「小娃撑小艇」的下一句是？",
+   "a": [
+    "疑是地上霜",
+    "红掌拨清波",
+    "曲项向天歌",
+    "偷采白莲回"
+   ],
+   "k": 3,
+   "difficulty": 2,
+   "tip": "出自《池上》：小娃撑小艇，偷采白莲回。",
+   "subject": "语文",
+   "level": "一年级",
+   "bank": "一年级-语文",
+   "language": "zh-CN"
+  },
+  {
+   "type": "single",
+   "q": "一（ ）衣服，括号里应填哪个量词？",
+   "a": [
+    "只",
+    "条",
+    "件",
+    "本"
+   ],
+   "k": 2,
+   "difficulty": 2,
+   "tip": "衣服用「件」，如一件衣服。",
+   "subject": "语文",
+   "level": "一年级",
+   "bank": "一年级-语文",
+   "language": "zh-CN"
+  },
+  {
+   "type": "single",
+   "q": "一（ ）小鸟，括号里应填哪个量词？",
+   "a": [
+    "朵",
+    "只",
+    "本",
+    "条"
+   ],
+   "k": 1,
+   "difficulty": 2,
+   "tip": "小鸟用「只」，如一只小鸟。",
+   "subject": "语文",
+   "level": "一年级",
+   "bank": "一年级-语文",
+   "language": "zh-CN"
+  },
+  {
+   "type": "single",
+   "q": "「海」字的部首是？",
+   "a": [
+    "亻",
+    "女",
+    "父",
+    "氵"
+   ],
+   "k": 3,
+   "difficulty": 2,
+   "tip": "「海」的部首是「氵」。",
+   "subject": "语文",
+   "level": "一年级",
+   "bank": "一年级-语文",
+   "language": "zh-CN"
+  },
+  {
+   "type": "single",
+   "q": "一（ ）画，括号里应填哪个量词？",
+   "a": [
+    "幅",
+    "只",
+    "条",
+    "本"
+   ],
+   "k": 0,
+   "difficulty": 2,
+   "tip": "画用「幅」，如一幅画。",
+   "subject": "语文",
+   "level": "一年级",
+   "bank": "一年级-语文",
+   "language": "zh-CN"
+  },
+  {
+   "type": "single",
+   "q": "「口」的正确读音是？",
+   "a": [
+    "tiān",
+    "kǒu",
+    "rén",
+    "dà"
+   ],
+   "k": 1,
+   "difficulty": 1,
+   "tip": "「口」读 kǒu。",
+   "subject": "语文",
+   "level": "一年级",
+   "bank": "一年级-语文",
+   "language": "zh-CN"
+  },
+  {
+   "type": "single",
+   "q": "「石」的正确读音是？",
+   "a": [
+    "tiān",
+    "dà",
+    "shí",
+    "rén"
+   ],
+   "k": 2,
+   "difficulty": 1,
+   "tip": "「石」读 shí。",
+   "subject": "语文",
+   "level": "一年级",
+   "bank": "一年级-语文",
+   "language": "zh-CN"
+  },
+  {
+   "type": "single",
+   "q": "「长」的反义词是？",
+   "a": [
+    "小",
+    "短",
+    "少",
+    "下"
+   ],
+   "k": 1,
+   "difficulty": 1,
+   "tip": "「长」和「短」意思相反。",
+   "subject": "语文",
+   "level": "一年级",
+   "bank": "一年级-语文",
+   "language": "zh-CN"
+  },
+  {
+   "type": "single",
+   "q": "「晴」字的部首是？",
+   "a": [
+    "女",
+    "父",
+    "日",
+    "亻"
+   ],
+   "k": 2,
+   "difficulty": 2,
+   "tip": "「晴」的部首是「日」。",
+   "subject": "语文",
+   "level": "一年级",
+   "bank": "一年级-语文",
+   "language": "zh-CN"
+  },
+  {
+   "type": "single",
+   "q": "「上」的正确读音是？",
+   "a": [
+    "dà",
+    "shàng",
+    "rén",
+    "tiān"
+   ],
+   "k": 1,
+   "difficulty": 1,
+   "tip": "「上」读 shàng。",
+   "subject": "语文",
+   "level": "一年级",
+   "bank": "一年级-语文",
+   "language": "zh-CN"
+  },
+  {
+   "type": "single",
+   "q": "「秋」的正确读音是？",
+   "a": [
+    "rén",
+    "qiū",
+    "tiān",
+    "dà"
+   ],
+   "k": 1,
+   "difficulty": 1,
+   "tip": "「秋」读 qiū。",
+   "subject": "语文",
+   "level": "一年级",
+   "bank": "一年级-语文",
+   "language": "zh-CN"
+  },
+  {
+   "type": "single",
+   "q": "「江」字的部首是？",
+   "a": [
+    "亻",
+    "女",
+    "氵",
+    "父"
+   ],
+   "k": 2,
+   "difficulty": 2,
+   "tip": "「江」的部首是「氵」。",
+   "subject": "语文",
+   "level": "一年级",
+   "bank": "一年级-语文",
+   "language": "zh-CN"
+  },
+  {
+   "type": "single",
+   "q": "「云」的正确读音是？",
+   "a": [
+    "rén",
+    "tiān",
+    "yún",
+    "dà"
+   ],
+   "k": 2,
+   "difficulty": 1,
+   "tip": "「云」读 yún。",
+   "subject": "语文",
+   "level": "一年级",
+   "bank": "一年级-语文",
+   "language": "zh-CN"
+  },
+  {
+   "type": "single",
+   "q": "「快」的反义词是？",
+   "a": [
+    "少",
+    "慢",
+    "小",
+    "下"
+   ],
+   "k": 1,
+   "difficulty": 1,
+   "tip": "「快」和「慢」意思相反。",
+   "subject": "语文",
+   "level": "一年级",
+   "bank": "一年级-语文",
+   "language": "zh-CN"
+  },
+  {
+   "type": "single",
+   "q": "「球」字的部首是？",
+   "a": [
+    "王",
+    "亻",
+    "父",
+    "女"
+   ],
+   "k": 0,
+   "difficulty": 2,
+   "tip": "「球」的部首是「王」。",
+   "subject": "语文",
+   "level": "一年级",
+   "bank": "一年级-语文",
+   "language": "zh-CN"
+  },
+  {
+   "type": "single",
+   "q": "「口」字一共有几画？",
+   "a": [
+    "4 画",
+    "5 画",
+    "3 画",
+    "2 画"
+   ],
+   "k": 2,
+   "difficulty": 2,
+   "tip": "「口」共 3 画。",
+   "subject": "语文",
+   "level": "一年级",
+   "bank": "一年级-语文",
+   "language": "zh-CN"
+  },
+  {
+   "type": "single",
+   "q": "一（ ）书，括号里应填哪个量词？",
+   "a": [
+    "朵",
+    "本",
+    "只",
+    "条"
+   ],
+   "k": 1,
+   "difficulty": 2,
+   "tip": "书用「本」，如一本书。",
+   "subject": "语文",
+   "level": "一年级",
+   "bank": "一年级-语文",
+   "language": "zh-CN"
+  },
+  {
+   "type": "single",
+   "q": "「三」字一共有几画？",
+   "a": [
+    "5 画",
+    "4 画",
+    "3 画",
+    "2 画"
+   ],
+   "k": 2,
+   "difficulty": 2,
+   "tip": "「三」共 3 画。",
+   "subject": "语文",
+   "level": "一年级",
+   "bank": "一年级-语文",
+   "language": "zh-CN"
+  },
+  {
+   "type": "single",
+   "q": "「多」的反义词是？",
+   "a": [
+    "后",
+    "下",
+    "小",
+    "少"
+   ],
+   "k": 3,
+   "difficulty": 1,
+   "tip": "「多」和「少」意思相反。",
+   "subject": "语文",
+   "level": "一年级",
+   "bank": "一年级-语文",
+   "language": "zh-CN"
+  },
+  {
+   "type": "single",
+   "q": "「跳」字的部首是？",
+   "a": [
+    "足",
+    "亻",
+    "女",
+    "父"
+   ],
+   "k": 0,
+   "difficulty": 2,
+   "tip": "「跳」的部首是「足」。",
+   "subject": "语文",
+   "level": "一年级",
+   "bank": "一年级-语文",
+   "language": "zh-CN"
+  },
+  {
+   "type": "single",
+   "q": "「早」的正确读音是？",
+   "a": [
+    "rén",
+    "tiān",
+    "zǎo",
+    "dà"
+   ],
+   "k": 2,
+   "difficulty": 1,
+   "tip": "「早」读 zǎo。",
+   "subject": "语文",
+   "level": "一年级",
+   "bank": "一年级-语文",
+   "language": "zh-CN"
+  },
+  {
+   "type": "single",
+   "q": "「黑」的反义词是？",
+   "a": [
+    "少",
+    "白",
+    "小",
+    "下"
+   ],
+   "k": 1,
+   "difficulty": 1,
+   "tip": "「黑」和「白」意思相反。",
+   "subject": "语文",
+   "level": "一年级",
+   "bank": "一年级-语文",
+   "language": "zh-CN"
+  },
+  {
+   "type": "single",
+   "q": "「花」字一共有几画？",
+   "a": [
+    "8 画",
+    "6 画",
+    "7 画",
+    "9 画"
+   ],
+   "k": 2,
+   "difficulty": 2,
+   "tip": "「花」共 7 画。",
+   "subject": "语文",
+   "level": "一年级",
+   "bank": "一年级-语文",
+   "language": "zh-CN"
+  },
+  {
+   "type": "single",
+   "q": "「草」字一共有几画？",
+   "a": [
+    "9 画",
+    "11 画",
+    "8 画",
+    "10 画"
+   ],
+   "k": 0,
+   "difficulty": 2,
+   "tip": "「草」共 9 画。",
+   "subject": "语文",
+   "level": "一年级",
+   "bank": "一年级-语文",
+   "language": "zh-CN"
+  },
+  {
+   "type": "single",
+   "q": "一（ ）山，括号里应填哪个量词？",
+   "a": [
+    "条",
+    "座",
+    "只",
+    "本"
+   ],
+   "k": 1,
+   "difficulty": 2,
+   "tip": "山用「座」，如一座山。",
+   "subject": "语文",
+   "level": "一年级",
+   "bank": "一年级-语文",
+   "language": "zh-CN"
+  },
+  {
+   "type": "single",
+   "q": "「解落三秋叶」的下一句是？",
+   "a": [
+    "能开二月花",
+    "疑是地上霜",
+    "曲项向天歌",
+    "红掌拨清波"
+   ],
+   "k": 0,
+   "difficulty": 2,
+   "tip": "出自《风》：解落三秋叶，能开二月花。",
+   "subject": "语文",
+   "level": "一年级",
+   "bank": "一年级-语文",
+   "language": "zh-CN"
+  },
+  {
+   "type": "single",
+   "q": "「举头望明月」的下一句是？",
+   "a": [
+    "红掌拨清波",
+    "低头思故乡",
+    "曲项向天歌",
+    "疑是地上霜"
+   ],
+   "k": 1,
+   "difficulty": 2,
+   "tip": "出自《静夜思》：举头望明月，低头思故乡。",
+   "subject": "语文",
+   "level": "一年级",
+   "bank": "一年级-语文",
+   "language": "zh-CN"
+  },
+  {
+   "type": "single",
+   "q": "「春眠不觉晓」的下一句是？",
+   "a": [
+    "疑是地上霜",
+    "曲项向天歌",
+    "红掌拨清波",
+    "处处闻啼鸟"
+   ],
+   "k": 3,
+   "difficulty": 2,
+   "tip": "出自《春晓》：春眠不觉晓，处处闻啼鸟。",
+   "subject": "语文",
+   "level": "一年级",
+   "bank": "一年级-语文",
+   "language": "zh-CN"
+  },
+  {
+   "type": "single",
+   "q": "「人」的正确读音是？",
+   "a": [
+    "dà",
+    "rén",
+    "xiǎo",
+    "tiān"
+   ],
+   "k": 1,
+   "difficulty": 1,
+   "tip": "「人」读 rén。",
+   "subject": "语文",
+   "level": "一年级",
+   "bank": "一年级-语文",
+   "language": "zh-CN"
+  },
+  {
+   "type": "single",
+   "q": "「雨」字一共有几画？",
+   "a": [
+    "7 画",
+    "9 画",
+    "10 画",
+    "8 画"
+   ],
+   "k": 3,
+   "difficulty": 2,
+   "tip": "「雨」共 8 画。",
+   "subject": "语文",
+   "level": "一年级",
+   "bank": "一年级-语文",
+   "language": "zh-CN"
+  },
+  {
+   "type": "single",
+   "q": "「月」的正确读音是？",
+   "a": [
+    "dà",
+    "tiān",
+    "yuè",
+    "rén"
+   ],
+   "k": 2,
+   "difficulty": 1,
+   "tip": "「月」读 yuè。",
+   "subject": "语文",
+   "level": "一年级",
+   "bank": "一年级-语文",
+   "language": "zh-CN"
+  },
+  {
+   "type": "single",
+   "q": "「我」的正确读音是？",
+   "a": [
+    "rén",
+    "wǒ",
+    "tiān",
+    "dà"
+   ],
+   "k": 1,
+   "difficulty": 1,
+   "tip": "「我」读 wǒ。",
+   "subject": "语文",
+   "level": "一年级",
+   "bank": "一年级-语文",
+   "language": "zh-CN"
+  },
+  {
+   "type": "single",
+   "q": "一（ ）树，括号里应填哪个量词？",
+   "a": [
+    "只",
+    "本",
+    "棵",
+    "条"
+   ],
+   "k": 2,
+   "difficulty": 2,
+   "tip": "树用「棵」，如一棵树。",
+   "subject": "语文",
+   "level": "一年级",
+   "bank": "一年级-语文",
+   "language": "zh-CN"
+  },
+  {
+   "type": "single",
+   "q": "「天」字一共有几画？",
+   "a": [
+    "4 画",
+    "5 画",
+    "6 画",
+    "3 画"
+   ],
+   "k": 0,
+   "difficulty": 2,
+   "tip": "「天」共 4 画。",
+   "subject": "语文",
+   "level": "一年级",
+   "bank": "一年级-语文",
+   "language": "zh-CN"
+  },
+  {
+   "type": "single",
+   "q": "「帮助」的近义词是？",
+   "a": [
+    "马上",
+    "帮忙",
+    "漂亮",
+    "快乐"
+   ],
+   "k": 1,
+   "difficulty": 2,
+   "tip": "「帮助」和「帮忙」意思相近。",
+   "subject": "语文",
+   "level": "一年级",
+   "bank": "一年级-语文",
+   "language": "zh-CN"
+  },
+  {
+   "type": "single",
+   "q": "「姐」字的部首是？",
+   "a": [
+    "女",
+    "父",
+    "氵",
+    "亻"
+   ],
+   "k": 0,
+   "difficulty": 2,
+   "tip": "「姐」的部首是「女」。",
+   "subject": "语文",
+   "level": "一年级",
+   "bank": "一年级-语文",
+   "language": "zh-CN"
+  },
+  {
+   "type": "single",
+   "q": "「认真」的近义词是？",
+   "a": [
+    "马上",
+    "仔细",
+    "漂亮",
+    "快乐"
+   ],
+   "k": 1,
+   "difficulty": 2,
+   "tip": "「认真」和「仔细」意思相近。",
+   "subject": "语文",
+   "level": "一年级",
+   "bank": "一年级-语文",
+   "language": "zh-CN"
+  },
+  {
+   "type": "single",
+   "q": "「锄禾日当午」的下一句是？",
+   "a": [
+    "红掌拨清波",
+    "曲项向天歌",
+    "汗滴禾下土",
+    "疑是地上霜"
+   ],
+   "k": 2,
+   "difficulty": 2,
+   "tip": "出自《悯农》：锄禾日当午，汗滴禾下土。",
+   "subject": "语文",
+   "level": "一年级",
+   "bank": "一年级-语文",
+   "language": "zh-CN"
+  },
+  {
+   "type": "single",
+   "q": "「日」的正确读音是？",
+   "a": [
+    "rén",
+    "tiān",
+    "dà",
+    "rì"
+   ],
+   "k": 3,
+   "difficulty": 1,
+   "tip": "「日」读 rì。",
+   "subject": "语文",
+   "level": "一年级",
+   "bank": "一年级-语文",
+   "language": "zh-CN"
+  },
+  {
+   "type": "single",
+   "q": "「跑」字的部首是？",
+   "a": [
+    "足",
+    "女",
+    "亻",
+    "父"
+   ],
+   "k": 0,
+   "difficulty": 2,
+   "tip": "「跑」的部首是「足」。",
+   "subject": "语文",
+   "level": "一年级",
+   "bank": "一年级-语文",
+   "language": "zh-CN"
+  },
+  {
+   "type": "single",
+   "q": "一（ ）纸，括号里应填哪个量词？",
+   "a": [
+    "条",
+    "本",
+    "只",
+    "张"
+   ],
+   "k": 3,
+   "difficulty": 2,
+   "tip": "纸用「张」，如一张纸。",
+   "subject": "语文",
+   "level": "一年级",
+   "bank": "一年级-语文",
+   "language": "zh-CN"
+  },
+  {
+   "type": "single",
+   "q": "「草长莺飞二月天」的下一句是？",
+   "a": [
+    "红掌拨清波",
+    "拂堤杨柳醉春烟",
+    "曲项向天歌",
+    "疑是地上霜"
+   ],
+   "k": 1,
+   "difficulty": 2,
+   "tip": "出自《村居》：草长莺飞二月天，拂堤杨柳醉春烟。",
+   "subject": "语文",
+   "level": "一年级",
+   "bank": "一年级-语文",
+   "language": "zh-CN"
+  },
+  {
+   "type": "single",
+   "q": "「目」的正确读音是？",
+   "a": [
+    "mù",
+    "dà",
+    "rén",
+    "tiān"
+   ],
+   "k": 0,
+   "difficulty": 1,
+   "tip": "「目」读 mù。",
+   "subject": "语文",
+   "level": "一年级",
+   "bank": "一年级-语文",
+   "language": "zh-CN"
+  },
+  {
+   "type": "single",
+   "q": "「春」的正确读音是？",
+   "a": [
+    "tiān",
+    "rén",
+    "chūn",
+    "dà"
+   ],
+   "k": 2,
+   "difficulty": 1,
+   "tip": "「春」读 chūn。",
+   "subject": "语文",
+   "level": "一年级",
+   "bank": "一年级-语文",
+   "language": "zh-CN"
+  },
+  {
+   "type": "single",
+   "q": "「羊」字一共有几画？",
+   "a": [
+    "5 画",
+    "7 画",
+    "8 画",
+    "6 画"
+   ],
+   "k": 3,
+   "difficulty": 2,
+   "tip": "「羊」共 6 画。",
+   "subject": "语文",
+   "level": "一年级",
+   "bank": "一年级-语文",
+   "language": "zh-CN"
+  },
+  {
+   "type": "single",
+   "q": "「鸟」的正确读音是？",
+   "a": [
+    "tiān",
+    "rén",
+    "dà",
+    "niǎo"
+   ],
+   "k": 3,
+   "difficulty": 1,
+   "tip": "「鸟」读 niǎo。",
+   "subject": "语文",
+   "level": "一年级",
+   "bank": "一年级-语文",
+   "language": "zh-CN"
+  },
+  {
+   "type": "single",
+   "q": "「树」字的部首是？",
+   "a": [
+    "亻",
+    "父",
+    "女",
+    "木"
+   ],
+   "k": 3,
+   "difficulty": 2,
+   "tip": "「树」的部首是「木」。",
+   "subject": "语文",
+   "level": "一年级",
+   "bank": "一年级-语文",
+   "language": "zh-CN"
+  },
+  {
+   "type": "single",
+   "q": "「女」字一共有几画？",
+   "a": [
+    "4 画",
+    "2 画",
+    "5 画",
+    "3 画"
+   ],
+   "k": 3,
+   "difficulty": 2,
+   "tip": "「女」共 3 画。",
+   "subject": "语文",
+   "level": "一年级",
+   "bank": "一年级-语文",
+   "language": "zh-CN"
+  },
+  {
+   "type": "multiple",
+   "q": "下面哪些字是独体结构？",
+   "a": [
+    "日",
+    "水",
+    "月",
+    "妈"
+   ],
+   "correctIndices": [
+    0,
+    1,
+    2
+   ],
+   "difficulty": 3,
+   "tip": "日、月、水都是独体结构。",
+   "subject": "语文",
+   "level": "一年级",
+   "bank": "一年级-语文",
+   "language": "zh-CN"
+  },
+  {
+   "type": "multiple",
+   "q": "下面哪些量词搭配正确？",
+   "a": [
+    "一本花",
+    "一片书",
+    "一本书",
+    "一朵花"
+   ],
+   "correctIndices": [
+    2,
+    3
+   ],
+   "difficulty": 3,
+   "tip": "书用「本」，花用「朵」。",
+   "subject": "语文",
+   "level": "一年级",
+   "bank": "一年级-语文",
+   "language": "zh-CN"
+  },
+  {
+   "type": "multiple",
+   "q": "下面哪些字和「天」字的笔画数相同？",
+   "a": [
+    "木",
+    "日",
+    "车",
+    "一"
+   ],
+   "correctIndices": [
+    0,
+    1,
+    2
+   ],
+   "difficulty": 3,
+   "tip": "车、木、日都是 4 画。",
+   "subject": "语文",
+   "level": "一年级",
+   "bank": "一年级-语文",
+   "language": "zh-CN"
+  },
+  {
+   "type": "multiple",
+   "q": "下面哪些词和「梨」属于同一类？",
+   "a": [
+    "西瓜",
+    "苹果",
+    "香蕉",
+    "小猫"
+   ],
+   "correctIndices": [
+    0,
+    1,
+    2
+   ],
+   "difficulty": 2,
+   "tip": "苹果、香蕉、西瓜都属于「水果」类。",
+   "subject": "语文",
+   "level": "一年级",
+   "bank": "一年级-语文",
+   "language": "zh-CN"
+  },
+  {
+   "type": "multiple",
+   "q": "下面哪些是一对反义词？",
+   "a": [
+    "来—短",
+    "高—低",
+    "长—去",
+    "来—去"
+   ],
+   "correctIndices": [
+    1,
+    3
+   ],
+   "difficulty": 2,
+   "tip": "来和去、高和低意思相反。",
+   "subject": "语文",
+   "level": "一年级",
+   "bank": "一年级-语文",
+   "language": "zh-CN"
+  },
+  {
+   "type": "multiple",
+   "q": "下面哪些字的笔画数比「白」字多？",
+   "a": [
+    "雨",
+    "花",
+    "一",
+    "羊"
+   ],
+   "correctIndices": [
+    0,
+    1,
+    3
+   ],
+   "difficulty": 3,
+   "tip": "「白」是 5 画，羊、花、雨都比它多。",
+   "subject": "语文",
+   "level": "一年级",
+   "bank": "一年级-语文",
+   "language": "zh-CN"
+  },
+  {
+   "type": "multiple",
+   "q": "下面哪些字的笔画数比「鸟」字多？",
+   "a": [
+    "花",
+    "雨",
+    "一",
+    "羊"
+   ],
+   "correctIndices": [
+    0,
+    1,
+    3
+   ],
+   "difficulty": 3,
+   "tip": "「鸟」是 5 画，羊、花、雨都比它多。",
+   "subject": "语文",
+   "level": "一年级",
+   "bank": "一年级-语文",
+   "language": "zh-CN"
+  },
+  {
+   "type": "multiple",
+   "q": "下面加点字的读音，正确的有哪些？",
+   "a": [
+    "早（zǎo）",
+    "春（qiū）",
+    "他（tā）",
+    "秋（chūn）"
+   ],
+   "correctIndices": [
+    0,
+    2
+   ],
+   "difficulty": 3,
+   "tip": "他读tā，早读zǎo；另两个注音错误。",
+   "subject": "语文",
+   "level": "一年级",
+   "bank": "一年级-语文",
+   "language": "zh-CN"
+  },
+  {
+   "type": "multiple",
+   "q": "下面哪些字的笔画数比「十」字多？",
+   "a": [
+    "一",
+    "小",
+    "三",
+    "大"
+   ],
+   "correctIndices": [
+    1,
+    2,
+    3
+   ],
+   "difficulty": 3,
+   "tip": "「十」是 2 画，三、大、小都比它多。",
+   "subject": "语文",
+   "level": "一年级",
+   "bank": "一年级-语文",
+   "language": "zh-CN"
+  },
+  {
+   "type": "multiple",
+   "q": "下面哪些字和「子」字的笔画数相同？",
+   "a": [
+    "一",
+    "三",
+    "大",
+    "小"
+   ],
+   "correctIndices": [
+    1,
+    2,
+    3
+   ],
+   "difficulty": 3,
+   "tip": "三、大、小都是 3 画。",
+   "subject": "语文",
+   "level": "一年级",
+   "bank": "一年级-语文",
+   "language": "zh-CN"
+  },
+  {
+   "type": "multiple",
+   "q": "下面哪些词和「跳高」属于同一类？",
+   "a": [
+    "走路",
+    "飞行",
+    "小猫",
+    "跑步"
+   ],
+   "correctIndices": [
+    0,
+    1,
+    3
+   ],
+   "difficulty": 2,
+   "tip": "跑步、飞行、走路都属于「动作」类。",
+   "subject": "语文",
+   "level": "一年级",
+   "bank": "一年级-语文",
+   "language": "zh-CN"
+  },
+  {
+   "type": "multiple",
+   "q": "下面哪些词和「铅笔」属于同一类？",
+   "a": [
+    "尺子",
+    "书包",
+    "小猫",
+    "橡皮"
+   ],
+   "correctIndices": [
+    0,
+    1,
+    3
+   ],
+   "difficulty": 2,
+   "tip": "橡皮、尺子、书包都属于「文具」类。",
+   "subject": "语文",
+   "level": "一年级",
+   "bank": "一年级-语文",
+   "language": "zh-CN"
+  },
+  {
+   "type": "multiple",
+   "q": "下面哪些字的笔画数比「木」字多？",
+   "a": [
+    "白",
+    "田",
+    "目",
+    "一"
+   ],
+   "correctIndices": [
+    0,
+    1,
+    2
+   ],
+   "difficulty": 3,
+   "tip": "「木」是 4 画，白、目、田都比它多。",
+   "subject": "语文",
+   "level": "一年级",
+   "bank": "一年级-语文",
+   "language": "zh-CN"
+  },
+  {
+   "type": "multiple",
+   "q": "下面哪些词和「尺子」属于同一类？",
+   "a": [
+    "铅笔",
+    "小猫",
+    "橡皮",
+    "书包"
+   ],
+   "correctIndices": [
+    0,
+    2,
+    3
+   ],
+   "difficulty": 2,
+   "tip": "铅笔、橡皮、书包都属于「文具」类。",
+   "subject": "语文",
+   "level": "一年级",
+   "bank": "一年级-语文",
+   "language": "zh-CN"
+  },
+  {
+   "type": "multiple",
+   "q": "下面哪些词和「黄色」属于同一类？",
+   "a": [
+    "绿色",
+    "蓝色",
+    "小猫",
+    "红色"
+   ],
+   "correctIndices": [
+    0,
+    1,
+    3
+   ],
+   "difficulty": 2,
+   "tip": "红色、蓝色、绿色都属于「颜色」类。",
+   "subject": "语文",
+   "level": "一年级",
+   "bank": "一年级-语文",
+   "language": "zh-CN"
+  },
+  {
+   "type": "multiple",
+   "q": "下面哪些字和「草」字的结构相同？",
+   "a": [
+    "字",
+    "早",
+    "妈",
+    "花"
+   ],
+   "correctIndices": [
+    0,
+    1,
+    3
+   ],
+   "difficulty": 3,
+   "tip": "早、花、字都是上下结构。",
+   "subject": "语文",
+   "level": "一年级",
+   "bank": "一年级-语文",
+   "language": "zh-CN"
+  },
+  {
+   "type": "multiple",
+   "q": "下面哪些词是描写「文具」的？",
+   "a": [
+    "尺子",
+    "铅笔",
+    "橡皮",
+    "小猫"
+   ],
+   "correctIndices": [
+    0,
+    1,
+    2
+   ],
+   "difficulty": 2,
+   "tip": "铅笔、橡皮、尺子都属于文具。",
+   "subject": "语文",
+   "level": "一年级",
+   "bank": "一年级-语文",
+   "language": "zh-CN"
+  },
+  {
+   "type": "multiple",
+   "q": "下面哪些字的笔画数比「花」字多？",
+   "a": [
+    "草",
+    "雨",
+    "鱼",
+    "一"
+   ],
+   "correctIndices": [
+    0,
+    1,
+    2
+   ],
+   "difficulty": 3,
+   "tip": "「花」是 7 画，雨、鱼、草都比它多。",
+   "subject": "语文",
+   "level": "一年级",
+   "bank": "一年级-语文",
+   "language": "zh-CN"
+  },
+  {
+   "type": "multiple",
+   "q": "下面哪些是一对近义词？",
+   "a": [
+    "高兴—马上",
+    "美丽—漂亮",
+    "立刻—快乐",
+    "高兴—快乐"
+   ],
+   "correctIndices": [
+    1,
+    3
+   ],
+   "difficulty": 3,
+   "tip": "高兴和快乐、美丽和漂亮意思相近。",
+   "subject": "语文",
+   "level": "一年级",
+   "bank": "一年级-语文",
+   "language": "zh-CN"
+  },
+  {
+   "type": "multiple",
+   "q": "下面哪些字和「时」的部首相同？",
+   "a": [
+    "晴",
+    "早",
+    "妈",
+    "明"
+   ],
+   "correctIndices": [
+    0,
+    1,
+    3
+   ],
+   "difficulty": 3,
+   "tip": "早、晴、明的部首都是「日」。",
+   "subject": "语文",
+   "level": "一年级",
+   "bank": "一年级-语文",
+   "language": "zh-CN"
+  },
+  {
+   "type": "multiple",
+   "q": "下面哪些字和「话」字的结构相同？",
+   "a": [
+    "你",
+    "早",
+    "他",
+    "妈"
+   ],
+   "correctIndices": [
+    0,
+    2,
+    3
+   ],
+   "difficulty": 3,
+   "tip": "妈、你、他都是左右结构。",
+   "subject": "语文",
+   "level": "一年级",
+   "bank": "一年级-语文",
+   "language": "zh-CN"
+  },
+  {
+   "type": "multiple",
+   "q": "下面哪些词和「苹果」属于同一类？",
+   "a": [
+    "香蕉",
+    "桃子",
+    "小猫",
+    "西瓜"
+   ],
+   "correctIndices": [
+    0,
+    1,
+    3
+   ],
+   "difficulty": 2,
+   "tip": "香蕉、西瓜、桃子都属于「水果」类。",
+   "subject": "语文",
+   "level": "一年级",
+   "bank": "一年级-语文",
+   "language": "zh-CN"
+  },
+  {
+   "type": "multiple",
+   "q": "下面哪些字和「江」字的结构相同？",
+   "a": [
+    "早",
+    "你",
+    "他",
+    "妈"
+   ],
+   "correctIndices": [
+    1,
+    2,
+    3
+   ],
+   "difficulty": 3,
+   "tip": "妈、你、他都是左右结构。",
+   "subject": "语文",
+   "level": "一年级",
+   "bank": "一年级-语文",
+   "language": "zh-CN"
+  },
+  {
+   "type": "multiple",
+   "q": "下面哪些字和「你」字的结构相同？",
+   "a": [
+    "妈",
+    "明",
+    "他",
+    "早"
+   ],
+   "correctIndices": [
+    0,
+    1,
+    2
+   ],
+   "difficulty": 3,
+   "tip": "妈、他、明都是左右结构。",
+   "subject": "语文",
+   "level": "一年级",
+   "bank": "一年级-语文",
+   "language": "zh-CN"
+  },
+  {
+   "type": "multiple",
+   "q": "下面哪些字和「明」字的结构相同？",
+   "a": [
+    "妈",
+    "早",
+    "他",
+    "你"
+   ],
+   "correctIndices": [
+    0,
+    2,
+    3
+   ],
+   "difficulty": 3,
+   "tip": "妈、你、他都是左右结构。",
+   "subject": "语文",
+   "level": "一年级",
+   "bank": "一年级-语文",
+   "language": "zh-CN"
+  },
+  {
+   "type": "multiple",
+   "q": "下面哪些字和「手」字的笔画数相同？",
+   "a": [
+    "一",
+    "天",
+    "车",
+    "木"
+   ],
+   "correctIndices": [
+    1,
+    2,
+    3
+   ],
+   "difficulty": 3,
+   "tip": "车、木、天都是 4 画。",
+   "subject": "语文",
+   "level": "一年级",
+   "bank": "一年级-语文",
+   "language": "zh-CN"
+  },
+  {
+   "type": "multiple",
+   "q": "下面哪些字的笔画数比「车」字多？",
+   "a": [
+    "白",
+    "目",
+    "一",
+    "田"
+   ],
+   "correctIndices": [
+    0,
+    1,
+    3
+   ],
+   "difficulty": 3,
+   "tip": "「车」是 4 画，白、目、田都比它多。",
+   "subject": "语文",
+   "level": "一年级",
+   "bank": "一年级-语文",
+   "language": "zh-CN"
+  },
+  {
+   "type": "multiple",
+   "q": "下面哪些词和「爸爸」属于同一类？",
+   "a": [
+    "妈妈",
+    "奶奶",
+    "爷爷",
+    "小猫"
+   ],
+   "correctIndices": [
+    0,
+    1,
+    2
+   ],
+   "difficulty": 2,
+   "tip": "妈妈、爷爷、奶奶都属于「家人」类。",
+   "subject": "语文",
+   "level": "一年级",
+   "bank": "一年级-语文",
+   "language": "zh-CN"
+  },
+  {
+   "type": "multiple",
+   "q": "下面哪些字和「目」字的笔画数相同？",
+   "a": [
+    "白",
+    "鸟",
+    "一",
+    "田"
+   ],
+   "correctIndices": [
+    0,
+    1,
+    3
+   ],
+   "difficulty": 3,
+   "tip": "白、田、鸟都是 5 画。",
+   "subject": "语文",
+   "level": "一年级",
+   "bank": "一年级-语文",
+   "language": "zh-CN"
+  },
+  {
+   "type": "multiple",
+   "q": "下面哪些字和「口」字的结构相同？",
+   "a": [
+    "水",
+    "妈",
+    "日",
+    "月"
+   ],
+   "correctIndices": [
+    0,
+    2,
+    3
+   ],
+   "difficulty": 3,
+   "tip": "日、月、水都是独体结构。",
+   "subject": "语文",
+   "level": "一年级",
+   "bank": "一年级-语文",
+   "language": "zh-CN"
+  },
+  {
+   "type": "multiple",
+   "q": "下面哪些字和「田」字的笔画数相同？",
+   "a": [
+    "目",
+    "一",
+    "白",
+    "鸟"
+   ],
+   "correctIndices": [
+    0,
+    2,
+    3
+   ],
+   "difficulty": 3,
+   "tip": "白、目、鸟都是 5 画。",
+   "subject": "语文",
+   "level": "一年级",
+   "bank": "一年级-语文",
+   "language": "zh-CN"
+  },
+  {
+   "type": "multiple",
+   "q": "下面哪些字和「木」字的笔画数相同？",
+   "a": [
+    "车",
+    "一",
+    "日",
+    "天"
+   ],
+   "correctIndices": [
+    0,
+    2,
+    3
+   ],
+   "difficulty": 3,
+   "tip": "车、天、日都是 4 画。",
+   "subject": "语文",
+   "level": "一年级",
+   "bank": "一年级-语文",
+   "language": "zh-CN"
+  },
+  {
+   "type": "multiple",
+   "q": "下面哪些字的笔画数比「人」字多？",
+   "a": [
+    "小",
+    "一",
+    "大",
+    "三"
+   ],
+   "correctIndices": [
+    0,
+    2,
+    3
+   ],
+   "difficulty": 3,
+   "tip": "「人」是 2 画，三、大、小都比它多。",
+   "subject": "语文",
+   "level": "一年级",
+   "bank": "一年级-语文",
+   "language": "zh-CN"
+  },
+  {
+   "type": "multiple",
+   "q": "下面哪些字和「星」字的结构相同？",
+   "a": [
+    "花",
+    "早",
+    "妈",
+    "字"
+   ],
+   "correctIndices": [
+    0,
+    1,
+    3
+   ],
+   "difficulty": 3,
+   "tip": "早、花、字都是上下结构。",
+   "subject": "语文",
+   "level": "一年级",
+   "bank": "一年级-语文",
+   "language": "zh-CN"
+  },
+  {
+   "type": "multiple",
+   "q": "下面哪些字的笔画数比「牛」字多？",
+   "a": [
+    "一",
+    "白",
+    "田",
+    "目"
+   ],
+   "correctIndices": [
+    1,
+    2,
+    3
+   ],
+   "difficulty": 3,
+   "tip": "「牛」是 4 画，白、目、田都比它多。",
+   "subject": "语文",
+   "level": "一年级",
+   "bank": "一年级-语文",
+   "language": "zh-CN"
+  },
+  {
+   "type": "multiple",
+   "q": "下面哪些词和「西瓜」属于同一类？",
+   "a": [
+    "小猫",
+    "香蕉",
+    "苹果",
+    "桃子"
+   ],
+   "correctIndices": [
+    1,
+    2,
+    3
+   ],
+   "difficulty": 2,
+   "tip": "苹果、香蕉、桃子都属于「水果」类。",
+   "subject": "语文",
+   "level": "一年级",
+   "bank": "一年级-语文",
+   "language": "zh-CN"
+  },
+  {
+   "type": "multiple",
+   "q": "下面哪些字的部首是「讠」？",
+   "a": [
+    "妈",
+    "说",
+    "话",
+    "语"
+   ],
+   "correctIndices": [
+    1,
+    2,
+    3
+   ],
+   "difficulty": 3,
+   "tip": "说、话、语的部首都是「讠」。",
+   "subject": "语文",
+   "level": "一年级",
+   "bank": "一年级-语文",
+   "language": "zh-CN"
+  },
+  {
+   "type": "multiple",
+   "q": "下面哪些字和「林」字的结构相同？",
+   "a": [
+    "妈",
+    "你",
+    "早",
+    "他"
+   ],
+   "correctIndices": [
+    0,
+    1,
+    3
+   ],
+   "difficulty": 3,
+   "tip": "妈、你、他都是左右结构。",
+   "subject": "语文",
+   "level": "一年级",
+   "bank": "一年级-语文",
+   "language": "zh-CN"
+  },
+  {
+   "type": "multiple",
+   "q": "下面哪些字和「日」字的结构相同？",
+   "a": [
+    "妈",
+    "火",
+    "月",
+    "水"
+   ],
+   "correctIndices": [
+    1,
+    2,
+    3
+   ],
+   "difficulty": 3,
+   "tip": "月、水、火都是独体结构。",
+   "subject": "语文",
+   "level": "一年级",
+   "bank": "一年级-语文",
+   "language": "zh-CN"
+  },
+  {
+   "type": "multiple",
+   "q": "下面哪些字和「山」字的笔画数相同？",
+   "a": [
+    "大",
+    "三",
+    "小",
+    "一"
+   ],
+   "correctIndices": [
+    0,
+    1,
+    2
+   ],
+   "difficulty": 3,
+   "tip": "三、大、小都是 3 画。",
+   "subject": "语文",
+   "level": "一年级",
+   "bank": "一年级-语文",
+   "language": "zh-CN"
+  },
+  {
+   "type": "multiple",
+   "q": "下面哪些词和「小狗」属于同一类？",
+   "a": [
+    "小猫",
+    "小鸟",
+    "金鱼",
+    "红色"
+   ],
+   "correctIndices": [
+    0,
+    1,
+    2
+   ],
+   "difficulty": 2,
+   "tip": "小猫、小鸟、金鱼都属于「动物」类。",
+   "subject": "语文",
+   "level": "一年级",
+   "bank": "一年级-语文",
+   "language": "zh-CN"
+  },
+  {
+   "type": "multiple",
+   "q": "下面哪些字和「日」字的笔画数相同？",
+   "a": [
+    "车",
+    "木",
+    "天",
+    "一"
+   ],
+   "correctIndices": [
+    0,
+    1,
+    2
+   ],
+   "difficulty": 3,
+   "tip": "车、木、天都是 4 画。",
+   "subject": "语文",
+   "level": "一年级",
+   "bank": "一年级-语文",
+   "language": "zh-CN"
+  },
+  {
+   "type": "multiple",
+   "q": "下面哪些词和「听话」属于同一类？",
+   "a": [
+    "小猫",
+    "跳高",
+    "跑步",
+    "飞行"
+   ],
+   "correctIndices": [
+    1,
+    2,
+    3
+   ],
+   "difficulty": 2,
+   "tip": "跑步、跳高、飞行都属于「动作」类。",
+   "subject": "语文",
+   "level": "一年级",
+   "bank": "一年级-语文",
+   "language": "zh-CN"
+  },
+  {
+   "type": "multiple",
+   "q": "下面哪些词和「爷爷」属于同一类？",
+   "a": [
+    "小猫",
+    "爸爸",
+    "妈妈",
+    "奶奶"
+   ],
+   "correctIndices": [
+    1,
+    2,
+    3
+   ],
+   "difficulty": 2,
+   "tip": "爸爸、妈妈、奶奶都属于「家人」类。",
+   "subject": "语文",
+   "level": "一年级",
+   "bank": "一年级-语文",
+   "language": "zh-CN"
+  },
+  {
+   "type": "multiple",
+   "q": "下面哪些字的笔画数比「口」字多？",
+   "a": [
+    "车",
+    "天",
+    "木",
+    "一"
+   ],
+   "correctIndices": [
+    0,
+    1,
+    2
+   ],
+   "difficulty": 3,
+   "tip": "「口」是 3 画，车、木、天都比它多。",
+   "subject": "语文",
+   "level": "一年级",
+   "bank": "一年级-语文",
+   "language": "zh-CN"
+  },
+  {
+   "type": "multiple",
+   "q": "下面哪些字的笔画数比「心」字多？",
+   "a": [
+    "目",
+    "白",
+    "一",
+    "田"
+   ],
+   "correctIndices": [
+    0,
+    1,
+    3
+   ],
+   "difficulty": 3,
+   "tip": "「心」是 4 画，白、目、田都比它多。",
+   "subject": "语文",
+   "level": "一年级",
+   "bank": "一年级-语文",
+   "language": "zh-CN"
+  },
+  {
+   "type": "multiple",
+   "q": "下面哪些字的部首是「氵」？",
+   "a": [
+    "江",
+    "河",
+    "海",
+    "妈"
+   ],
+   "correctIndices": [
+    0,
+    1,
+    2
+   ],
+   "difficulty": 3,
+   "tip": "江、河、海的部首都是「氵」。",
+   "subject": "语文",
+   "level": "一年级",
+   "bank": "一年级-语文",
+   "language": "zh-CN"
+  },
+  {
+   "type": "multiple",
+   "q": "下面哪些词和「橡皮」属于同一类？",
+   "a": [
+    "小猫",
+    "铅笔",
+    "尺子",
+    "书包"
+   ],
+   "correctIndices": [
+    1,
+    2,
+    3
+   ],
+   "difficulty": 2,
+   "tip": "铅笔、尺子、书包都属于「文具」类。",
+   "subject": "语文",
+   "level": "一年级",
+   "bank": "一年级-语文",
+   "language": "zh-CN"
+  },
+  {
+   "type": "multiple",
+   "q": "下面哪些字的笔画数比「羊」字多？",
+   "a": [
+    "一",
+    "雨",
+    "花",
+    "鱼"
+   ],
+   "correctIndices": [
+    1,
+    2,
+    3
+   ],
+   "difficulty": 3,
+   "tip": "「羊」是 6 画，花、雨、鱼都比它多。",
+   "subject": "语文",
+   "level": "一年级",
+   "bank": "一年级-语文",
+   "language": "zh-CN"
+  },
+  {
+   "type": "multiple",
+   "q": "下面哪些词和「妈妈」属于同一类？",
+   "a": [
+    "小猫",
+    "奶奶",
+    "爸爸",
+    "爷爷"
+   ],
+   "correctIndices": [
+    1,
+    2,
+    3
+   ],
+   "difficulty": 2,
+   "tip": "爸爸、爷爷、奶奶都属于「家人」类。",
+   "subject": "语文",
+   "level": "一年级",
+   "bank": "一年级-语文",
+   "language": "zh-CN"
+  },
+  {
+   "type": "multiple",
+   "q": "下面哪些字的笔画数比「二」字多？",
+   "a": [
+    "一",
+    "大",
+    "小",
+    "三"
+   ],
+   "correctIndices": [
+    1,
+    2,
+    3
+   ],
+   "difficulty": 3,
+   "tip": "「二」是 2 画，三、大、小都比它多。",
+   "subject": "语文",
+   "level": "一年级",
+   "bank": "一年级-语文",
+   "language": "zh-CN"
+  },
+  {
+   "type": "multiple",
+   "q": "下面哪些字的部首是「日」？",
+   "a": [
+    "早",
+    "明",
+    "晴",
+    "妈"
+   ],
+   "correctIndices": [
+    0,
+    1,
+    2
+   ],
+   "difficulty": 3,
+   "tip": "早、晴、明的部首都是「日」。",
+   "subject": "语文",
+   "level": "一年级",
+   "bank": "一年级-语文",
+   "language": "zh-CN"
+  },
+  {
+   "type": "multiple",
+   "q": "下面哪些字是 4 画？",
+   "a": [
+    "一",
+    "天",
+    "木",
+    "车"
+   ],
+   "correctIndices": [
+    1,
+    2,
+    3
+   ],
+   "difficulty": 3,
+   "tip": "车、木、天都是 4 画。",
+   "subject": "语文",
+   "level": "一年级",
+   "bank": "一年级-语文",
+   "language": "zh-CN"
+  },
+  {
+   "type": "multiple",
+   "q": "下面哪些字和「月」字的结构相同？",
+   "a": [
+    "妈",
+    "日",
+    "火",
+    "水"
+   ],
+   "correctIndices": [
+    1,
+    2,
+    3
+   ],
+   "difficulty": 3,
+   "tip": "日、水、火都是独体结构。",
+   "subject": "语文",
+   "level": "一年级",
+   "bank": "一年级-语文",
+   "language": "zh-CN"
+  },
+  {
+   "type": "multiple",
+   "q": "下面哪些字和「土」字的结构相同？",
+   "a": [
+    "日",
+    "月",
+    "妈",
+    "水"
+   ],
+   "correctIndices": [
+    0,
+    1,
+    3
+   ],
+   "difficulty": 3,
+   "tip": "日、月、水都是独体结构。",
+   "subject": "语文",
+   "level": "一年级",
+   "bank": "一年级-语文",
+   "language": "zh-CN"
+  },
+  {
+   "type": "multiple",
+   "q": "下面哪些词是描写「动作」的？",
+   "a": [
+    "跳高",
+    "小猫",
+    "跑步",
+    "飞行"
+   ],
+   "correctIndices": [
+    0,
+    2,
+    3
+   ],
+   "difficulty": 2,
+   "tip": "跑步、跳高、飞行都属于动作。",
+   "subject": "语文",
+   "level": "一年级",
+   "bank": "一年级-语文",
+   "language": "zh-CN"
+  },
+  {
+   "type": "multiple",
+   "q": "下面哪些词和「马」属于同一类？",
+   "a": [
+    "小狗",
+    "小猫",
+    "红色",
+    "小鸟"
+   ],
+   "correctIndices": [
+    0,
+    1,
+    3
+   ],
+   "difficulty": 2,
+   "tip": "小猫、小狗、小鸟都属于「动物」类。",
+   "subject": "语文",
+   "level": "一年级",
+   "bank": "一年级-语文",
+   "language": "zh-CN"
+  },
+  {
+   "type": "multiple",
+   "q": "下面哪些字和「说」字的结构相同？",
+   "a": [
+    "早",
+    "你",
+    "妈",
+    "他"
+   ],
+   "correctIndices": [
+    1,
+    2,
+    3
+   ],
+   "difficulty": 3,
+   "tip": "妈、你、他都是左右结构。",
+   "subject": "语文",
+   "level": "一年级",
+   "bank": "一年级-语文",
+   "language": "zh-CN"
+  },
+  {
+   "type": "multiple",
+   "q": "下面哪些字是 2 画？",
+   "a": [
+    "二",
+    "十",
+    "人",
+    "一"
+   ],
+   "correctIndices": [
+    0,
+    1,
+    2
+   ],
+   "difficulty": 3,
+   "tip": "二、十、人都是 2 画。",
+   "subject": "语文",
+   "level": "一年级",
+   "bank": "一年级-语文",
+   "language": "zh-CN"
+  },
+  {
+   "type": "multiple",
+   "q": "下面哪些字和「早」字的结构相同？",
+   "a": [
+    "字",
+    "妈",
+    "花",
+    "家"
+   ],
+   "correctIndices": [
+    0,
+    2,
+    3
+   ],
+   "difficulty": 3,
+   "tip": "花、字、家都是上下结构。",
+   "subject": "语文",
+   "level": "一年级",
+   "bank": "一年级-语文",
+   "language": "zh-CN"
+  },
+  {
+   "type": "multiple",
+   "q": "下面哪些字和「大」字的笔画数相同？",
+   "a": [
+    "一",
+    "三",
+    "口",
+    "小"
+   ],
+   "correctIndices": [
+    1,
+    2,
+    3
+   ],
+   "difficulty": 3,
+   "tip": "三、小、口都是 3 画。",
+   "subject": "语文",
+   "level": "一年级",
+   "bank": "一年级-语文",
+   "language": "zh-CN"
+  },
+  {
+   "type": "multiple",
+   "q": "下面哪些字和「石」字的笔画数相同？",
+   "a": [
+    "一",
+    "目",
+    "白",
+    "田"
+   ],
+   "correctIndices": [
+    1,
+    2,
+    3
+   ],
+   "difficulty": 3,
+   "tip": "白、目、田都是 5 画。",
+   "subject": "语文",
+   "level": "一年级",
+   "bank": "一年级-语文",
+   "language": "zh-CN"
+  },
+  {
+   "type": "multiple",
+   "q": "下面哪些词和「奶奶」属于同一类？",
+   "a": [
+    "小猫",
+    "爷爷",
+    "妈妈",
+    "爸爸"
+   ],
+   "correctIndices": [
+    1,
+    2,
+    3
+   ],
+   "difficulty": 2,
+   "tip": "爸爸、妈妈、爷爷都属于「家人」类。",
+   "subject": "语文",
+   "level": "一年级",
+   "bank": "一年级-语文",
+   "language": "zh-CN"
+  },
+  {
+   "type": "multiple",
+   "q": "下面哪些字的笔画数比「火」字多？",
+   "a": [
+    "白",
+    "目",
+    "一",
+    "田"
+   ],
+   "correctIndices": [
+    0,
+    1,
+    3
+   ],
+   "difficulty": 3,
+   "tip": "「火」是 4 画，白、目、田都比它多。",
+   "subject": "语文",
+   "level": "一年级",
+   "bank": "一年级-语文",
+   "language": "zh-CN"
+  },
+  {
+   "type": "multiple",
+   "q": "下面哪些字的部首是「亻」？",
+   "a": [
+    "你",
+    "他",
+    "妈",
+    "们"
+   ],
+   "correctIndices": [
+    0,
+    1,
+    3
+   ],
+   "difficulty": 3,
+   "tip": "们、你、他的部首都是「亻」。",
+   "subject": "语文",
+   "level": "一年级",
+   "bank": "一年级-语文",
+   "language": "zh-CN"
+  },
+  {
+   "type": "multiple",
+   "q": "下面哪些词和「红色」属于同一类？",
+   "a": [
+    "蓝色",
+    "绿色",
+    "小猫",
+    "黄色"
+   ],
+   "correctIndices": [
+    0,
+    1,
+    3
+   ],
+   "difficulty": 2,
+   "tip": "黄色、蓝色、绿色都属于「颜色」类。",
+   "subject": "语文",
+   "level": "一年级",
+   "bank": "一年级-语文",
+   "language": "zh-CN"
+  },
+  {
+   "type": "multiple",
+   "q": "下面哪些词和「跑步」属于同一类？",
+   "a": [
+    "飞行",
+    "小猫",
+    "跳高",
+    "走路"
+   ],
+   "correctIndices": [
+    0,
+    2,
+    3
+   ],
+   "difficulty": 2,
+   "tip": "跳高、飞行、走路都属于「动作」类。",
+   "subject": "语文",
+   "level": "一年级",
+   "bank": "一年级-语文",
+   "language": "zh-CN"
+  },
+  {
+   "type": "multiple",
+   "q": "下面哪些词和「书包」属于同一类？",
+   "a": [
+    "铅笔",
+    "小猫",
+    "尺子",
+    "橡皮"
+   ],
+   "correctIndices": [
+    0,
+    2,
+    3
+   ],
+   "difficulty": 2,
+   "tip": "铅笔、橡皮、尺子都属于「文具」类。",
+   "subject": "语文",
+   "level": "一年级",
+   "bank": "一年级-语文",
+   "language": "zh-CN"
+  },
+  {
+   "type": "multiple",
+   "q": "下面哪些字和「石」字的结构相同？",
+   "a": [
+    "水",
+    "日",
+    "月",
+    "妈"
+   ],
+   "correctIndices": [
+    0,
+    1,
+    2
+   ],
+   "difficulty": 3,
+   "tip": "日、月、水都是独体结构。",
+   "subject": "语文",
+   "level": "一年级",
+   "bank": "一年级-语文",
+   "language": "zh-CN"
+  },
+  {
+   "type": "multiple",
+   "q": "下面哪些字和「口」字的笔画数相同？",
+   "a": [
+    "小",
+    "一",
+    "大",
+    "三"
+   ],
+   "correctIndices": [
+    0,
+    2,
+    3
+   ],
+   "difficulty": 3,
+   "tip": "三、大、小都是 3 画。",
+   "subject": "语文",
+   "level": "一年级",
+   "bank": "一年级-语文",
+   "language": "zh-CN"
+  },
+  {
+   "type": "multiple",
+   "q": "下面哪些字的笔画数比「月」字多？",
+   "a": [
+    "一",
+    "白",
+    "目",
+    "田"
+   ],
+   "correctIndices": [
+    1,
+    2,
+    3
+   ],
+   "difficulty": 3,
+   "tip": "「月」是 4 画，白、目、田都比它多。",
+   "subject": "语文",
+   "level": "一年级",
+   "bank": "一年级-语文",
+   "language": "zh-CN"
+  },
+  {
+   "type": "multiple",
+   "q": "下面哪些字和「晴」的部首相同？",
+   "a": [
+    "妈",
+    "早",
+    "时",
+    "明"
+   ],
+   "correctIndices": [
+    1,
+    2,
+    3
+   ],
+   "difficulty": 3,
+   "tip": "早、明、时的部首都是「日」。",
+   "subject": "语文",
+   "level": "一年级",
+   "bank": "一年级-语文",
+   "language": "zh-CN"
+  },
+  {
+   "type": "multiple",
+   "q": "下面哪些字和「白」字的笔画数相同？",
+   "a": [
+    "一",
+    "田",
+    "鸟",
+    "目"
+   ],
+   "correctIndices": [
+    1,
+    2,
+    3
+   ],
+   "difficulty": 3,
+   "tip": "目、田、鸟都是 5 画。",
+   "subject": "语文",
+   "level": "一年级",
+   "bank": "一年级-语文",
+   "language": "zh-CN"
+  },
+  {
+   "type": "multiple",
+   "q": "下面哪些字和「月」字的笔画数相同？",
+   "a": [
+    "木",
+    "天",
+    "车",
+    "一"
+   ],
+   "correctIndices": [
+    0,
+    1,
+    2
+   ],
+   "difficulty": 3,
+   "tip": "车、木、天都是 4 画。",
+   "subject": "语文",
+   "level": "一年级",
+   "bank": "一年级-语文",
+   "language": "zh-CN"
+  },
+  {
+   "type": "multiple",
+   "q": "下面哪些字的笔画数比「天」字多？",
+   "a": [
+    "田",
+    "白",
+    "目",
+    "一"
+   ],
+   "correctIndices": [
+    0,
+    1,
+    2
+   ],
+   "difficulty": 3,
+   "tip": "「天」是 4 画，白、目、田都比它多。",
+   "subject": "语文",
+   "level": "一年级",
+   "bank": "一年级-语文",
+   "language": "zh-CN"
+  },
+  {
+   "type": "multiple",
+   "q": "下面哪些字的笔画数比「目」字多？",
+   "a": [
+    "一",
+    "雨",
+    "羊",
+    "花"
+   ],
+   "correctIndices": [
+    1,
+    2,
+    3
+   ],
+   "difficulty": 3,
+   "tip": "「目」是 5 画，羊、花、雨都比它多。",
+   "subject": "语文",
+   "level": "一年级",
+   "bank": "一年级-语文",
+   "language": "zh-CN"
+  },
+  {
+   "type": "multiple",
+   "q": "下面哪些字和「河」字的结构相同？",
+   "a": [
+    "他",
+    "妈",
+    "你",
+    "早"
+   ],
+   "correctIndices": [
+    0,
+    1,
+    2
+   ],
+   "difficulty": 3,
+   "tip": "妈、你、他都是左右结构。",
+   "subject": "语文",
+   "level": "一年级",
+   "bank": "一年级-语文",
+   "language": "zh-CN"
+  },
+  {
+   "type": "multiple",
+   "q": "下面哪些字和「火」字的笔画数相同？",
+   "a": [
+    "一",
+    "木",
+    "天",
+    "车"
+   ],
+   "correctIndices": [
+    1,
+    2,
+    3
+   ],
+   "difficulty": 3,
+   "tip": "车、木、天都是 4 画。",
+   "subject": "语文",
+   "level": "一年级",
+   "bank": "一年级-语文",
+   "language": "zh-CN"
+  },
+  {
+   "type": "multiple",
+   "q": "下面哪些字和「字」字的结构相同？",
+   "a": [
+    "早",
+    "花",
+    "家",
+    "妈"
+   ],
+   "correctIndices": [
+    0,
+    1,
+    2
+   ],
+   "difficulty": 3,
+   "tip": "早、花、家都是上下结构。",
+   "subject": "语文",
+   "level": "一年级",
+   "bank": "一年级-语文",
+   "language": "zh-CN"
+  },
+  {
+   "type": "multiple",
+   "q": "下面哪些字的笔画数比「石」字多？",
+   "a": [
+    "羊",
+    "雨",
+    "一",
+    "花"
+   ],
+   "correctIndices": [
+    0,
+    1,
+    3
+   ],
+   "difficulty": 3,
+   "tip": "「石」是 5 画，羊、花、雨都比它多。",
+   "subject": "语文",
+   "level": "一年级",
+   "bank": "一年级-语文",
+   "language": "zh-CN"
+  },
+  {
+   "type": "multiple",
+   "q": "下面哪些字的笔画数比「水」字多？",
+   "a": [
+    "目",
+    "田",
+    "一",
+    "白"
+   ],
+   "correctIndices": [
+    0,
+    1,
+    3
+   ],
+   "difficulty": 3,
+   "tip": "「水」是 4 画，白、目、田都比它多。",
+   "subject": "语文",
+   "level": "一年级",
+   "bank": "一年级-语文",
+   "language": "zh-CN"
+  },
+  {
+   "type": "multiple",
+   "q": "下面哪些词和「小鸟」属于同一类？",
+   "a": [
+    "金鱼",
+    "小猫",
+    "小狗",
+    "红色"
+   ],
+   "correctIndices": [
+    0,
+    1,
+    2
+   ],
+   "difficulty": 2,
+   "tip": "小猫、小狗、金鱼都属于「动物」类。",
+   "subject": "语文",
+   "level": "一年级",
+   "bank": "一年级-语文",
+   "language": "zh-CN"
+  },
+  {
+   "type": "multiple",
+   "q": "下面哪些字是上下结构？",
+   "a": [
+    "妈",
+    "花",
+    "字",
+    "早"
+   ],
+   "correctIndices": [
+    1,
+    2,
+    3
+   ],
+   "difficulty": 3,
+   "tip": "早、花、字都是上下结构。",
+   "subject": "语文",
+   "level": "一年级",
+   "bank": "一年级-语文",
+   "language": "zh-CN"
+  },
+  {
+   "type": "multiple",
+   "q": "下面哪些词和「桃子」属于同一类？",
+   "a": [
+    "西瓜",
+    "小猫",
+    "香蕉",
+    "苹果"
+   ],
+   "correctIndices": [
+    0,
+    2,
+    3
+   ],
+   "difficulty": 2,
+   "tip": "苹果、香蕉、西瓜都属于「水果」类。",
+   "subject": "语文",
+   "level": "一年级",
+   "bank": "一年级-语文",
+   "language": "zh-CN"
+  },
+  {
+   "type": "multiple",
+   "q": "下面哪些词是描写「动物」的？",
+   "a": [
+    "小狗",
+    "小鸟",
+    "小猫",
+    "红色"
+   ],
+   "correctIndices": [
+    0,
+    1,
+    2
+   ],
+   "difficulty": 2,
+   "tip": "小猫、小狗、小鸟都属于动物。",
+   "subject": "语文",
+   "level": "一年级",
+   "bank": "一年级-语文",
+   "language": "zh-CN"
+  },
+  {
+   "type": "multiple",
+   "q": "下面哪些词和「白色」属于同一类？",
+   "a": [
+    "红色",
+    "黄色",
+    "蓝色",
+    "小猫"
+   ],
+   "correctIndices": [
+    0,
+    1,
+    2
+   ],
+   "difficulty": 2,
+   "tip": "红色、黄色、蓝色都属于「颜色」类。",
+   "subject": "语文",
+   "level": "一年级",
+   "bank": "一年级-语文",
+   "language": "zh-CN"
+  },
+  {
+   "type": "multiple",
+   "q": "下面哪些词和「小猫」属于同一类？",
+   "a": [
+    "红色",
+    "小鸟",
+    "金鱼",
+    "小狗"
+   ],
+   "correctIndices": [
+    1,
+    2,
+    3
+   ],
+   "difficulty": 2,
+   "tip": "小狗、小鸟、金鱼都属于「动物」类。",
+   "subject": "语文",
+   "level": "一年级",
+   "bank": "一年级-语文",
+   "language": "zh-CN"
+  },
+  {
+   "type": "multiple",
+   "q": "下面哪些字和「木」字的结构相同？",
+   "a": [
+    "水",
+    "妈",
+    "日",
+    "月"
+   ],
+   "correctIndices": [
+    0,
+    2,
+    3
+   ],
+   "difficulty": 3,
+   "tip": "日、月、水都是独体结构。",
+   "subject": "语文",
+   "level": "一年级",
+   "bank": "一年级-语文",
+   "language": "zh-CN"
+  },
+  {
+   "type": "multiple",
+   "q": "下面哪些字和「火」字的结构相同？",
+   "a": [
+    "妈",
+    "月",
+    "日",
+    "水"
+   ],
+   "correctIndices": [
+    1,
+    2,
+    3
+   ],
+   "difficulty": 3,
+   "tip": "日、月、水都是独体结构。",
+   "subject": "语文",
+   "level": "一年级",
+   "bank": "一年级-语文",
+   "language": "zh-CN"
+  },
+  {
+   "type": "multiple",
+   "q": "下面哪些字和「山」字的结构相同？",
+   "a": [
+    "水",
+    "妈",
+    "月",
+    "日"
+   ],
+   "correctIndices": [
+    0,
+    2,
+    3
+   ],
+   "difficulty": 3,
+   "tip": "日、月、水都是独体结构。",
+   "subject": "语文",
+   "level": "一年级",
+   "bank": "一年级-语文",
+   "language": "zh-CN"
+  },
+  {
+   "type": "multiple",
+   "q": "下面哪些字的笔画数比「子」字多？",
+   "a": [
+    "天",
+    "车",
+    "木",
+    "一"
+   ],
+   "correctIndices": [
+    0,
+    1,
+    2
+   ],
+   "difficulty": 3,
+   "tip": "「子」是 3 画，车、木、天都比它多。",
+   "subject": "语文",
+   "level": "一年级",
+   "bank": "一年级-语文",
+   "language": "zh-CN"
+  },
+  {
+   "type": "multiple",
+   "q": "下面哪些字是 3 画？",
+   "a": [
+    "一",
+    "大",
+    "小",
+    "三"
+   ],
+   "correctIndices": [
+    1,
+    2,
+    3
+   ],
+   "difficulty": 3,
+   "tip": "三、大、小都是 3 画。",
+   "subject": "语文",
+   "level": "一年级",
+   "bank": "一年级-语文",
+   "language": "zh-CN"
+  },
+  {
+   "type": "multiple",
+   "q": "下面哪些字的笔画数比「日」字多？",
+   "a": [
+    "白",
+    "田",
+    "一",
+    "目"
+   ],
+   "correctIndices": [
+    0,
+    1,
+    3
+   ],
+   "difficulty": 3,
+   "tip": "「日」是 4 画，白、目、田都比它多。",
+   "subject": "语文",
+   "level": "一年级",
+   "bank": "一年级-语文",
+   "language": "zh-CN"
+  },
+  {
+   "type": "multiple",
+   "q": "下面哪些字和「朋」字的结构相同？",
+   "a": [
+    "你",
+    "妈",
+    "早",
+    "他"
+   ],
+   "correctIndices": [
+    0,
+    1,
+    3
+   ],
+   "difficulty": 3,
+   "tip": "妈、你、他都是左右结构。",
+   "subject": "语文",
+   "level": "一年级",
+   "bank": "一年级-语文",
+   "language": "zh-CN"
+  },
+  {
+   "type": "multiple",
+   "q": "下面哪些字和「空」字的结构相同？",
+   "a": [
+    "字",
+    "花",
+    "妈",
+    "早"
+   ],
+   "correctIndices": [
+    0,
+    1,
+    3
+   ],
+   "difficulty": 3,
+   "tip": "早、花、字都是上下结构。",
+   "subject": "语文",
+   "level": "一年级",
+   "bank": "一年级-语文",
+   "language": "zh-CN"
+  },
+  {
+   "type": "multiple",
+   "q": "下面哪些字和「田」字的结构相同？",
+   "a": [
+    "月",
+    "水",
+    "妈",
+    "日"
+   ],
+   "correctIndices": [
+    0,
+    1,
+    3
+   ],
+   "difficulty": 3,
+   "tip": "日、月、水都是独体结构。",
+   "subject": "语文",
+   "level": "一年级",
+   "bank": "一年级-语文",
+   "language": "zh-CN"
+  },
+  {
+   "type": "multiple",
+   "q": "下面哪些字是左右结构？",
+   "a": [
+    "早",
+    "他",
+    "妈",
+    "你"
+   ],
+   "correctIndices": [
+    1,
+    2,
+    3
+   ],
+   "difficulty": 3,
+   "tip": "妈、你、他都是左右结构。",
+   "subject": "语文",
+   "level": "一年级",
+   "bank": "一年级-语文",
+   "language": "zh-CN"
+  },
+  {
+   "type": "multiple",
+   "q": "下面哪些词和「看书」属于同一类？",
+   "a": [
+    "跑步",
+    "小猫",
+    "飞行",
+    "跳高"
+   ],
+   "correctIndices": [
+    0,
+    2,
+    3
+   ],
+   "difficulty": 2,
+   "tip": "跑步、跳高、飞行都属于「动作」类。",
+   "subject": "语文",
+   "level": "一年级",
+   "bank": "一年级-语文",
+   "language": "zh-CN"
+  },
+  {
+   "type": "multiple",
+   "q": "下面哪些字和「水」字的笔画数相同？",
+   "a": [
+    "天",
+    "一",
+    "木",
+    "车"
+   ],
+   "correctIndices": [
+    0,
+    2,
+    3
+   ],
+   "difficulty": 3,
+   "tip": "车、木、天都是 4 画。",
+   "subject": "语文",
+   "level": "一年级",
+   "bank": "一年级-语文",
+   "language": "zh-CN"
+  },
+  {
+   "type": "multiple",
+   "q": "下面哪些字和「马」字的笔画数相同？",
+   "a": [
+    "一",
+    "小",
+    "大",
+    "三"
+   ],
+   "correctIndices": [
+    1,
+    2,
+    3
+   ],
+   "difficulty": 3,
+   "tip": "三、大、小都是 3 画。",
+   "subject": "语文",
+   "level": "一年级",
+   "bank": "一年级-语文",
+   "language": "zh-CN"
+  },
+  {
+   "type": "boolean",
+   "q": "「白日依山尽」的下一句是「曲项向天歌」。",
+   "a": [
+    "正确",
+    "错误"
+   ],
+   "k": 1,
+   "difficulty": 2,
+   "tip": "「白日依山尽」的下一句是「黄河入海流」。",
+   "subject": "语文",
+   "level": "一年级",
+   "bank": "一年级-语文",
+   "language": "zh-CN"
+  },
+  {
+   "type": "boolean",
+   "q": "「冷」的反义词是「热」。",
+   "a": [
+    "正确",
+    "错误"
+   ],
+   "k": 0,
+   "difficulty": 2,
+   "tip": "「冷」和「热」意思相反。",
+   "subject": "语文",
+   "level": "一年级",
+   "bank": "一年级-语文",
+   "language": "zh-CN"
+  },
+  {
+   "type": "boolean",
+   "q": "一（只）小鸟，这个量词用得对。",
+   "a": [
+    "正确",
+    "错误"
+   ],
+   "k": 0,
+   "difficulty": 2,
+   "tip": "小鸟用「只」。",
+   "subject": "语文",
+   "level": "一年级",
+   "bank": "一年级-语文",
+   "language": "zh-CN"
+  },
+  {
+   "type": "boolean",
+   "q": "「目」字一共有 6 画。",
+   "a": [
+    "正确",
+    "错误"
+   ],
+   "k": 1,
+   "difficulty": 2,
+   "tip": "「目」共 5 画。",
+   "subject": "语文",
+   "level": "一年级",
+   "bank": "一年级-语文",
+   "language": "zh-CN"
+  },
+  {
+   "type": "boolean",
+   "q": "「山」字一共有 3 画。",
+   "a": [
+    "正确",
+    "错误"
+   ],
+   "k": 0,
+   "difficulty": 2,
+   "tip": "共 3 画。",
+   "subject": "语文",
+   "level": "一年级",
+   "bank": "一年级-语文",
+   "language": "zh-CN"
+  },
+  {
+   "type": "boolean",
+   "q": "「木」是独体结构的字。",
+   "a": [
+    "正确",
+    "错误"
+   ],
+   "k": 0,
+   "difficulty": 2,
+   "tip": "「木」是独体结构。",
+   "subject": "语文",
+   "level": "一年级",
+   "bank": "一年级-语文",
+   "language": "zh-CN"
+  },
+  {
+   "type": "boolean",
+   "q": "「手」字一共有 5 画。",
+   "a": [
+    "正确",
+    "错误"
+   ],
+   "k": 1,
+   "difficulty": 2,
+   "tip": "「手」共 4 画。",
+   "subject": "语文",
+   "level": "一年级",
+   "bank": "一年级-语文",
+   "language": "zh-CN"
+  },
+  {
+   "type": "boolean",
+   "q": "「草」是上下结构的字。",
+   "a": [
+    "正确",
+    "错误"
+   ],
+   "k": 0,
+   "difficulty": 2,
+   "tip": "「草」是上下结构。",
+   "subject": "语文",
+   "level": "一年级",
+   "bank": "一年级-语文",
+   "language": "zh-CN"
+  },
+  {
+   "type": "boolean",
+   "q": "「妈」是左右结构的字。",
+   "a": [
+    "正确",
+    "错误"
+   ],
+   "k": 0,
+   "difficulty": 2,
+   "tip": "「妈」是左右结构。",
+   "subject": "语文",
+   "level": "一年级",
+   "bank": "一年级-语文",
+   "language": "zh-CN"
+  },
+  {
+   "type": "boolean",
+   "q": "「老」读作 tiān。",
+   "a": [
+    "正确",
+    "错误"
+   ],
+   "k": 1,
+   "difficulty": 2,
+   "tip": "「老」读 lǎo。",
+   "subject": "语文",
+   "level": "一年级",
+   "bank": "一年级-语文",
+   "language": "zh-CN"
+  },
+  {
+   "type": "boolean",
+   "q": "「妈」字的部首是「女」。",
+   "a": [
+    "正确",
+    "错误"
+   ],
+   "k": 0,
+   "difficulty": 2,
+   "tip": "「妈」的部首是「女」。",
+   "subject": "语文",
+   "level": "一年级",
+   "bank": "一年级-语文",
+   "language": "zh-CN"
+  },
+  {
+   "type": "boolean",
+   "q": "「早」的反义词是「晚」。",
+   "a": [
+    "正确",
+    "错误"
+   ],
+   "k": 0,
+   "difficulty": 2,
+   "tip": "「早」和「晚」意思相反。",
+   "subject": "语文",
+   "level": "一年级",
+   "bank": "一年级-语文",
+   "language": "zh-CN"
+  },
+  {
+   "type": "boolean",
+   "q": "「田」字一共有 5 画。",
+   "a": [
+    "正确",
+    "错误"
+   ],
+   "k": 0,
+   "difficulty": 2,
+   "tip": "共 5 画。",
+   "subject": "语文",
+   "level": "一年级",
+   "bank": "一年级-语文",
+   "language": "zh-CN"
+  },
+  {
+   "type": "boolean",
+   "q": "「月」字一共有 4 画。",
+   "a": [
+    "正确",
+    "错误"
+   ],
+   "k": 0,
+   "difficulty": 2,
+   "tip": "共 4 画。",
+   "subject": "语文",
+   "level": "一年级",
+   "bank": "一年级-语文",
+   "language": "zh-CN"
+  },
+  {
+   "type": "boolean",
+   "q": "「月」是左右结构的字。",
+   "a": [
+    "正确",
+    "错误"
+   ],
+   "k": 1,
+   "difficulty": 2,
+   "tip": "「月」是独体结构。",
+   "subject": "语文",
+   "level": "一年级",
+   "bank": "一年级-语文",
+   "language": "zh-CN"
+  },
+  {
+   "type": "boolean",
+   "q": "「头上红冠不用裁」的下一句是「曲项向天歌」。",
+   "a": [
+    "正确",
+    "错误"
+   ],
+   "k": 1,
+   "difficulty": 2,
+   "tip": "「头上红冠不用裁」的下一句是「满身雪白走将来」。",
+   "subject": "语文",
+   "level": "一年级",
+   "bank": "一年级-语文",
+   "language": "zh-CN"
+  },
+  {
+   "type": "boolean",
+   "q": "「上」读作 shàng。",
+   "a": [
+    "正确",
+    "错误"
+   ],
+   "k": 0,
+   "difficulty": 1,
+   "tip": "「上」读 shàng。",
+   "subject": "语文",
+   "level": "一年级",
+   "bank": "一年级-语文",
+   "language": "zh-CN"
+  },
+  {
+   "type": "boolean",
+   "q": "「天」字一共有 4 画。",
+   "a": [
+    "正确",
+    "错误"
+   ],
+   "k": 0,
+   "difficulty": 2,
+   "tip": "共 4 画。",
+   "subject": "语文",
+   "level": "一年级",
+   "bank": "一年级-语文",
+   "language": "zh-CN"
+  },
+  {
+   "type": "boolean",
+   "q": "「秋」读作 tiān。",
+   "a": [
+    "正确",
+    "错误"
+   ],
+   "k": 1,
+   "difficulty": 2,
+   "tip": "「秋」读 qiū。",
+   "subject": "语文",
+   "level": "一年级",
+   "bank": "一年级-语文",
+   "language": "zh-CN"
+  },
+  {
+   "type": "boolean",
+   "q": "「草」字一共有 10 画。",
+   "a": [
+    "正确",
+    "错误"
+   ],
+   "k": 1,
+   "difficulty": 2,
+   "tip": "「草」共 9 画。",
+   "subject": "语文",
+   "level": "一年级",
+   "bank": "一年级-语文",
+   "language": "zh-CN"
+  },
+  {
+   "type": "boolean",
+   "q": "「家」是左右结构的字。",
+   "a": [
+    "正确",
+    "错误"
+   ],
+   "k": 1,
+   "difficulty": 2,
+   "tip": "「家」是上下结构。",
+   "subject": "语文",
+   "level": "一年级",
+   "bank": "一年级-语文",
+   "language": "zh-CN"
+  },
+  {
+   "type": "boolean",
+   "q": "「解落三秋叶」的下一句是「曲项向天歌」。",
+   "a": [
+    "正确",
+    "错误"
+   ],
+   "k": 1,
+   "difficulty": 2,
+   "tip": "「解落三秋叶」的下一句是「能开二月花」。",
+   "subject": "语文",
+   "level": "一年级",
+   "bank": "一年级-语文",
+   "language": "zh-CN"
+  },
+  {
+   "type": "boolean",
+   "q": "「水」读作 shuǐ。",
+   "a": [
+    "正确",
+    "错误"
+   ],
+   "k": 0,
+   "difficulty": 1,
+   "tip": "「水」读 shuǐ。",
+   "subject": "语文",
+   "level": "一年级",
+   "bank": "一年级-语文",
+   "language": "zh-CN"
+  },
+  {
+   "type": "boolean",
+   "q": "「云」读作 yún。",
+   "a": [
+    "正确",
+    "错误"
+   ],
+   "k": 0,
+   "difficulty": 1,
+   "tip": "「云」读 yún。",
+   "subject": "语文",
+   "level": "一年级",
+   "bank": "一年级-语文",
+   "language": "zh-CN"
+  },
+  {
+   "type": "boolean",
+   "q": "「虫」读作 tiān。",
+   "a": [
+    "正确",
+    "错误"
+   ],
+   "k": 1,
+   "difficulty": 2,
+   "tip": "「虫」读 chóng。",
+   "subject": "语文",
+   "level": "一年级",
+   "bank": "一年级-语文",
+   "language": "zh-CN"
+  },
+  {
+   "type": "boolean",
+   "q": "一（本）书，这个量词用得对。",
+   "a": [
+    "正确",
+    "错误"
+   ],
+   "k": 0,
+   "difficulty": 2,
+   "tip": "书用「本」。",
+   "subject": "语文",
+   "level": "一年级",
+   "bank": "一年级-语文",
+   "language": "zh-CN"
+  },
+  {
+   "type": "boolean",
+   "q": "「土」读作 tiān。",
+   "a": [
+    "正确",
+    "错误"
+   ],
+   "k": 1,
+   "difficulty": 2,
+   "tip": "「土」读 tǔ。",
+   "subject": "语文",
+   "level": "一年级",
+   "bank": "一年级-语文",
+   "language": "zh-CN"
+  },
+  {
+   "type": "boolean",
+   "q": "「花」字的部首是「女」。",
+   "a": [
+    "正确",
+    "错误"
+   ],
+   "k": 1,
+   "difficulty": 2,
+   "tip": "「花」的部首是「艹」。",
+   "subject": "语文",
+   "level": "一年级",
+   "bank": "一年级-语文",
+   "language": "zh-CN"
+  },
+  {
+   "type": "boolean",
+   "q": "一（座）山，这个量词用得对。",
+   "a": [
+    "正确",
+    "错误"
+   ],
+   "k": 0,
+   "difficulty": 2,
+   "tip": "山用「座」。",
+   "subject": "语文",
+   "level": "一年级",
+   "bank": "一年级-语文",
+   "language": "zh-CN"
+  },
+  {
+   "type": "boolean",
+   "q": "「新」的反义词是「旧」。",
+   "a": [
+    "正确",
+    "错误"
+   ],
+   "k": 0,
+   "difficulty": 2,
+   "tip": "「新」和「旧」意思相反。",
+   "subject": "语文",
+   "level": "一年级",
+   "bank": "一年级-语文",
+   "language": "zh-CN"
+  },
+  {
+   "type": "boolean",
+   "q": "「海」字的部首是「女」。",
+   "a": [
+    "正确",
+    "错误"
+   ],
+   "k": 1,
+   "difficulty": 2,
+   "tip": "「海」的部首是「氵」。",
+   "subject": "语文",
+   "level": "一年级",
+   "bank": "一年级-语文",
+   "language": "zh-CN"
+  },
+  {
+   "type": "boolean",
+   "q": "「人」是左右结构的字。",
+   "a": [
+    "正确",
+    "错误"
+   ],
+   "k": 1,
+   "difficulty": 2,
+   "tip": "「人」是独体结构。",
+   "subject": "语文",
+   "level": "一年级",
+   "bank": "一年级-语文",
+   "language": "zh-CN"
+  },
+  {
+   "type": "boolean",
+   "q": "「女」字一共有 4 画。",
+   "a": [
+    "正确",
+    "错误"
+   ],
+   "k": 1,
+   "difficulty": 2,
+   "tip": "「女」共 3 画。",
+   "subject": "语文",
+   "level": "一年级",
+   "bank": "一年级-语文",
+   "language": "zh-CN"
+  },
+  {
+   "type": "boolean",
+   "q": "「时」字的部首是「女」。",
+   "a": [
+    "正确",
+    "错误"
+   ],
+   "k": 1,
+   "difficulty": 2,
+   "tip": "「时」的部首是「日」。",
+   "subject": "语文",
+   "level": "一年级",
+   "bank": "一年级-语文",
+   "language": "zh-CN"
+  },
+  {
+   "type": "boolean",
+   "q": "「江」字的部首是「女」。",
+   "a": [
+    "正确",
+    "错误"
+   ],
+   "k": 1,
+   "difficulty": 2,
+   "tip": "「江」的部首是「氵」。",
+   "subject": "语文",
+   "level": "一年级",
+   "bank": "一年级-语文",
+   "language": "zh-CN"
+  },
+  {
+   "type": "boolean",
+   "q": "一（只）飞机，这个量词用得对。",
+   "a": [
+    "正确",
+    "错误"
+   ],
+   "k": 1,
+   "difficulty": 2,
+   "tip": "飞机用「架」，不用「只」。",
+   "subject": "语文",
+   "level": "一年级",
+   "bank": "一年级-语文",
+   "language": "zh-CN"
+  },
+  {
+   "type": "boolean",
+   "q": "「河」字的部首是「氵」。",
+   "a": [
+    "正确",
+    "错误"
+   ],
+   "k": 0,
+   "difficulty": 2,
+   "tip": "「河」的部首是「氵」。",
+   "subject": "语文",
+   "level": "一年级",
+   "bank": "一年级-语文",
+   "language": "zh-CN"
+  },
+  {
+   "type": "boolean",
+   "q": "「口」字一共有 4 画。",
+   "a": [
+    "正确",
+    "错误"
+   ],
+   "k": 1,
+   "difficulty": 2,
+   "tip": "「口」共 3 画。",
+   "subject": "语文",
+   "level": "一年级",
+   "bank": "一年级-语文",
+   "language": "zh-CN"
+  },
+  {
+   "type": "boolean",
+   "q": "「河」是左右结构的字。",
+   "a": [
+    "正确",
+    "错误"
+   ],
+   "k": 0,
+   "difficulty": 2,
+   "tip": "「河」是左右结构。",
+   "subject": "语文",
+   "level": "一年级",
+   "bank": "一年级-语文",
+   "language": "zh-CN"
+  },
+  {
+   "type": "boolean",
+   "q": "「多」的反义词是「小」。",
+   "a": [
+    "正确",
+    "错误"
+   ],
+   "k": 1,
+   "difficulty": 2,
+   "tip": "「多」的反义词是「少」。",
+   "subject": "语文",
+   "level": "一年级",
+   "bank": "一年级-语文",
+   "language": "zh-CN"
+  },
+  {
+   "type": "boolean",
+   "q": "「床前明月光」的下一句是「疑是地上霜」。",
+   "a": [
+    "正确",
+    "错误"
+   ],
+   "k": 0,
+   "difficulty": 2,
+   "tip": "出自《静夜思》。",
+   "subject": "语文",
+   "level": "一年级",
+   "bank": "一年级-语文",
+   "language": "zh-CN"
+  },
+  {
+   "type": "boolean",
+   "q": "「小」读作 tiān。",
+   "a": [
+    "正确",
+    "错误"
+   ],
+   "k": 1,
+   "difficulty": 2,
+   "tip": "「小」读 xiǎo。",
+   "subject": "语文",
+   "level": "一年级",
+   "bank": "一年级-语文",
+   "language": "zh-CN"
+  },
+  {
+   "type": "boolean",
+   "q": "一（只）羊，这个量词用得对。",
+   "a": [
+    "正确",
+    "错误"
+   ],
+   "k": 1,
+   "difficulty": 2,
+   "tip": "羊用「群」，不用「只」。",
+   "subject": "语文",
+   "level": "一年级",
+   "bank": "一年级-语文",
+   "language": "zh-CN"
+  },
+  {
+   "type": "boolean",
+   "q": "「林」字的部首是「女」。",
+   "a": [
+    "正确",
+    "错误"
+   ],
+   "k": 1,
+   "difficulty": 2,
+   "tip": "「林」的部首是「木」。",
+   "subject": "语文",
+   "level": "一年级",
+   "bank": "一年级-语文",
+   "language": "zh-CN"
+  },
+  {
+   "type": "boolean",
+   "q": "「雨」读作 yǔ。",
+   "a": [
+    "正确",
+    "错误"
+   ],
+   "k": 0,
+   "difficulty": 1,
+   "tip": "「雨」读 yǔ。",
+   "subject": "语文",
+   "level": "一年级",
+   "bank": "一年级-语文",
+   "language": "zh-CN"
+  },
+  {
+   "type": "boolean",
+   "q": "「口」读作 tiān。",
+   "a": [
+    "正确",
+    "错误"
+   ],
+   "k": 1,
+   "difficulty": 2,
+   "tip": "「口」读 kǒu。",
+   "subject": "语文",
+   "level": "一年级",
+   "bank": "一年级-语文",
+   "language": "zh-CN"
+  },
+  {
+   "type": "boolean",
+   "q": "「黑」的反义词是「小」。",
+   "a": [
+    "正确",
+    "错误"
+   ],
+   "k": 1,
+   "difficulty": 2,
+   "tip": "「黑」的反义词是「白」。",
+   "subject": "语文",
+   "level": "一年级",
+   "bank": "一年级-语文",
+   "language": "zh-CN"
+  },
+  {
+   "type": "boolean",
+   "q": "「高」的反义词是「低」。",
+   "a": [
+    "正确",
+    "错误"
+   ],
+   "k": 0,
+   "difficulty": 2,
+   "tip": "「高」和「低」意思相反。",
+   "subject": "语文",
+   "level": "一年级",
+   "bank": "一年级-语文",
+   "language": "zh-CN"
+  },
+  {
+   "type": "boolean",
+   "q": "「火」是左右结构的字。",
+   "a": [
+    "正确",
+    "错误"
+   ],
+   "k": 1,
+   "difficulty": 2,
+   "tip": "「火」是独体结构。",
+   "subject": "语文",
+   "level": "一年级",
+   "bank": "一年级-语文",
+   "language": "zh-CN"
+  },
+  {
+   "type": "boolean",
+   "q": "「你」读作 tiān。",
+   "a": [
+    "正确",
+    "错误"
+   ],
+   "k": 1,
+   "difficulty": 2,
+   "tip": "「你」读 nǐ。",
+   "subject": "语文",
+   "level": "一年级",
+   "bank": "一年级-语文",
+   "language": "zh-CN"
+  },
+  {
+   "type": "boolean",
+   "q": "一（只）旗，这个量词用得对。",
+   "a": [
+    "正确",
+    "错误"
+   ],
+   "k": 1,
+   "difficulty": 2,
+   "tip": "旗用「面」，不用「只」。",
+   "subject": "语文",
+   "level": "一年级",
+   "bank": "一年级-语文",
+   "language": "zh-CN"
+  },
+  {
+   "type": "boolean",
+   "q": "「上」的反义词是「下」。",
+   "a": [
+    "正确",
+    "错误"
+   ],
+   "k": 0,
+   "difficulty": 2,
+   "tip": "「上」和「下」意思相反。",
+   "subject": "语文",
+   "level": "一年级",
+   "bank": "一年级-语文",
+   "language": "zh-CN"
+  },
+  {
+   "type": "boolean",
+   "q": "「鸟」字一共有 6 画。",
+   "a": [
+    "正确",
+    "错误"
+   ],
+   "k": 1,
+   "difficulty": 2,
+   "tip": "「鸟」共 5 画。",
+   "subject": "语文",
+   "level": "一年级",
+   "bank": "一年级-语文",
+   "language": "zh-CN"
+  },
+  {
+   "type": "boolean",
+   "q": "「手」读作 shǒu。",
+   "a": [
+    "正确",
+    "错误"
+   ],
+   "k": 0,
+   "difficulty": 1,
+   "tip": "「手」读 shǒu。",
+   "subject": "语文",
+   "level": "一年级",
+   "bank": "一年级-语文",
+   "language": "zh-CN"
+  },
+  {
+   "type": "boolean",
+   "q": "「鱼」字一共有 8 画。",
+   "a": [
+    "正确",
+    "错误"
+   ],
+   "k": 0,
+   "difficulty": 2,
+   "tip": "共 8 画。",
+   "subject": "语文",
+   "level": "一年级",
+   "bank": "一年级-语文",
+   "language": "zh-CN"
+  },
+  {
+   "type": "boolean",
+   "q": "一（只）画，这个量词用得对。",
+   "a": [
+    "正确",
+    "错误"
+   ],
+   "k": 1,
+   "difficulty": 2,
+   "tip": "画用「幅」，不用「只」。",
+   "subject": "语文",
+   "level": "一年级",
+   "bank": "一年级-语文",
+   "language": "zh-CN"
+  },
+  {
+   "type": "boolean",
+   "q": "「小」字一共有 3 画。",
+   "a": [
+    "正确",
+    "错误"
+   ],
+   "k": 0,
+   "difficulty": 2,
+   "tip": "共 3 画。",
+   "subject": "语文",
+   "level": "一年级",
+   "bank": "一年级-语文",
+   "language": "zh-CN"
+  },
+  {
+   "type": "boolean",
+   "q": "「大」读作 dà。",
+   "a": [
+    "正确",
+    "错误"
+   ],
+   "k": 0,
+   "difficulty": 1,
+   "tip": "「大」读 dà。",
+   "subject": "语文",
+   "level": "一年级",
+   "bank": "一年级-语文",
+   "language": "zh-CN"
+  },
+  {
+   "type": "boolean",
+   "q": "「石」读作 tiān。",
+   "a": [
+    "正确",
+    "错误"
+   ],
+   "k": 1,
+   "difficulty": 2,
+   "tip": "「石」读 shí。",
+   "subject": "语文",
+   "level": "一年级",
+   "bank": "一年级-语文",
+   "language": "zh-CN"
+  },
+  {
+   "type": "boolean",
+   "q": "「思」是左右结构的字。",
+   "a": [
+    "正确",
+    "错误"
+   ],
+   "k": 1,
+   "difficulty": 2,
+   "tip": "「思」是上下结构。",
+   "subject": "语文",
+   "level": "一年级",
+   "bank": "一年级-语文",
+   "language": "zh-CN"
+  },
+  {
+   "type": "boolean",
+   "q": "「江」是上下结构的字。",
+   "a": [
+    "正确",
+    "错误"
+   ],
+   "k": 1,
+   "difficulty": 2,
+   "tip": "「江」是左右结构。",
+   "subject": "语文",
+   "level": "一年级",
+   "bank": "一年级-语文",
+   "language": "zh-CN"
+  },
+  {
+   "type": "boolean",
+   "q": "一（封）信，这个量词用得对。",
+   "a": [
+    "正确",
+    "错误"
+   ],
+   "k": 0,
+   "difficulty": 2,
+   "tip": "信用「封」。",
+   "subject": "语文",
+   "level": "一年级",
+   "bank": "一年级-语文",
+   "language": "zh-CN"
+  },
+  {
+   "type": "boolean",
+   "q": "「花」字一共有 7 画。",
+   "a": [
+    "正确",
+    "错误"
+   ],
+   "k": 0,
+   "difficulty": 2,
+   "tip": "共 7 画。",
+   "subject": "语文",
+   "level": "一年级",
+   "bank": "一年级-语文",
+   "language": "zh-CN"
+  },
+  {
+   "type": "boolean",
+   "q": "「土」是左右结构的字。",
+   "a": [
+    "正确",
+    "错误"
+   ],
+   "k": 1,
+   "difficulty": 2,
+   "tip": "「土」是独体结构。",
+   "subject": "语文",
+   "level": "一年级",
+   "bank": "一年级-语文",
+   "language": "zh-CN"
+  },
+  {
+   "type": "boolean",
+   "q": "「球」字的部首是「王」。",
+   "a": [
+    "正确",
+    "错误"
+   ],
+   "k": 0,
+   "difficulty": 2,
+   "tip": "「球」的部首是「王」。",
+   "subject": "语文",
+   "level": "一年级",
+   "bank": "一年级-语文",
+   "language": "zh-CN"
+  },
+  {
+   "type": "boolean",
+   "q": "「一」字一共有 1 画。",
+   "a": [
+    "正确",
+    "错误"
+   ],
+   "k": 0,
+   "difficulty": 2,
+   "tip": "共 1 画。",
+   "subject": "语文",
+   "level": "一年级",
+   "bank": "一年级-语文",
+   "language": "zh-CN"
+  },
+  {
+   "type": "boolean",
+   "q": "一（片）叶子，这个量词用得对。",
+   "a": [
+    "正确",
+    "错误"
+   ],
+   "k": 0,
+   "difficulty": 2,
+   "tip": "叶子用「片」。",
+   "subject": "语文",
+   "level": "一年级",
+   "bank": "一年级-语文",
+   "language": "zh-CN"
+  },
+  {
+   "type": "boolean",
+   "q": "「跳」字的部首是「足」。",
+   "a": [
+    "正确",
+    "错误"
+   ],
+   "k": 0,
+   "difficulty": 2,
+   "tip": "「跳」的部首是「足」。",
+   "subject": "语文",
+   "level": "一年级",
+   "bank": "一年级-语文",
+   "language": "zh-CN"
+  },
+  {
+   "type": "boolean",
+   "q": "「泉眼无声惜细流」的下一句是「曲项向天歌」。",
+   "a": [
+    "正确",
+    "错误"
+   ],
+   "k": 1,
+   "difficulty": 2,
+   "tip": "「泉眼无声惜细流」的下一句是「树阴照水爱晴柔」。",
+   "subject": "语文",
+   "level": "一年级",
+   "bank": "一年级-语文",
+   "language": "zh-CN"
+  },
+  {
+   "type": "boolean",
+   "q": "一（只）衣服，这个量词用得对。",
+   "a": [
+    "正确",
+    "错误"
+   ],
+   "k": 1,
+   "difficulty": 2,
+   "tip": "衣服用「件」，不用「只」。",
+   "subject": "语文",
+   "level": "一年级",
+   "bank": "一年级-语文",
+   "language": "zh-CN"
+  },
+  {
+   "type": "boolean",
+   "q": "「早」是上下结构的字。",
+   "a": [
+    "正确",
+    "错误"
+   ],
+   "k": 0,
+   "difficulty": 2,
+   "tip": "「早」是上下结构。",
+   "subject": "语文",
+   "level": "一年级",
+   "bank": "一年级-语文",
+   "language": "zh-CN"
+  },
+  {
+   "type": "boolean",
+   "q": "「大」字一共有 4 画。",
+   "a": [
+    "正确",
+    "错误"
+   ],
+   "k": 1,
+   "difficulty": 2,
+   "tip": "「大」共 3 画。",
+   "subject": "语文",
+   "level": "一年级",
+   "bank": "一年级-语文",
+   "language": "zh-CN"
+  },
+  {
+   "type": "boolean",
+   "q": "「小时不识月」的下一句是「呼作白玉盘」。",
+   "a": [
+    "正确",
+    "错误"
+   ],
+   "k": 0,
+   "difficulty": 2,
+   "tip": "出自《古朗月行》。",
+   "subject": "语文",
+   "level": "一年级",
+   "bank": "一年级-语文",
+   "language": "zh-CN"
+  },
+  {
+   "type": "boolean",
+   "q": "「口」是独体结构的字。",
+   "a": [
+    "正确",
+    "错误"
+   ],
+   "k": 0,
+   "difficulty": 2,
+   "tip": "「口」是独体结构。",
+   "subject": "语文",
+   "level": "一年级",
+   "bank": "一年级-语文",
+   "language": "zh-CN"
+  },
+  {
+   "type": "boolean",
+   "q": "「人」读作 tiān。",
+   "a": [
+    "正确",
+    "错误"
+   ],
+   "k": 1,
+   "difficulty": 2,
+   "tip": "「人」读 rén。",
+   "subject": "语文",
+   "level": "一年级",
+   "bank": "一年级-语文",
+   "language": "zh-CN"
+  },
+  {
+   "type": "boolean",
+   "q": "「朋」是左右结构的字。",
+   "a": [
+    "正确",
+    "错误"
+   ],
+   "k": 0,
+   "difficulty": 2,
+   "tip": "「朋」是左右结构。",
+   "subject": "语文",
+   "level": "一年级",
+   "bank": "一年级-语文",
+   "language": "zh-CN"
+  },
+  {
+   "type": "boolean",
+   "q": "「月」读作 tiān。",
+   "a": [
+    "正确",
+    "错误"
+   ],
+   "k": 1,
+   "difficulty": 2,
+   "tip": "「月」读 yuè。",
+   "subject": "语文",
+   "level": "一年级",
+   "bank": "一年级-语文",
+   "language": "zh-CN"
+  },
+  {
+   "type": "boolean",
+   "q": "「我」读作 wǒ。",
+   "a": [
+    "正确",
+    "错误"
+   ],
+   "k": 0,
+   "difficulty": 1,
+   "tip": "「我」读 wǒ。",
+   "subject": "语文",
+   "level": "一年级",
+   "bank": "一年级-语文",
+   "language": "zh-CN"
+  },
+  {
+   "type": "boolean",
+   "q": "一（只）树，这个量词用得对。",
+   "a": [
+    "正确",
+    "错误"
+   ],
+   "k": 1,
+   "difficulty": 2,
+   "tip": "树用「棵」，不用「只」。",
+   "subject": "语文",
+   "level": "一年级",
+   "bank": "一年级-语文",
+   "language": "zh-CN"
+  },
+  {
+   "type": "boolean",
+   "q": "「十」字一共有 3 画。",
+   "a": [
+    "正确",
+    "错误"
+   ],
+   "k": 1,
+   "difficulty": 2,
+   "tip": "「十」共 2 画。",
+   "subject": "语文",
+   "level": "一年级",
+   "bank": "一年级-语文",
+   "language": "zh-CN"
+  },
+  {
+   "type": "boolean",
+   "q": "「姐」字的部首是「父」。",
+   "a": [
+    "正确",
+    "错误"
+   ],
+   "k": 1,
+   "difficulty": 2,
+   "tip": "「姐」的部首是「女」。",
+   "subject": "语文",
+   "level": "一年级",
+   "bank": "一年级-语文",
+   "language": "zh-CN"
+  },
+  {
+   "type": "boolean",
+   "q": "「快」的反义词是「小」。",
+   "a": [
+    "正确",
+    "错误"
+   ],
+   "k": 1,
+   "difficulty": 2,
+   "tip": "「快」的反义词是「慢」。",
+   "subject": "语文",
+   "level": "一年级",
+   "bank": "一年级-语文",
+   "language": "zh-CN"
+  },
+  {
+   "type": "boolean",
+   "q": "「日」读作 rì。",
+   "a": [
+    "正确",
+    "错误"
+   ],
+   "k": 0,
+   "difficulty": 1,
+   "tip": "「日」读 rì。",
+   "subject": "语文",
+   "level": "一年级",
+   "bank": "一年级-语文",
+   "language": "zh-CN"
+  },
+  {
+   "type": "boolean",
+   "q": "「牛」字一共有 5 画。",
+   "a": [
+    "正确",
+    "错误"
+   ],
+   "k": 1,
+   "difficulty": 2,
+   "tip": "「牛」共 4 画。",
+   "subject": "语文",
+   "level": "一年级",
+   "bank": "一年级-语文",
+   "language": "zh-CN"
+  },
+  {
+   "type": "boolean",
+   "q": "一（只）纸，这个量词用得对。",
+   "a": [
+    "正确",
+    "错误"
+   ],
+   "k": 1,
+   "difficulty": 2,
+   "tip": "纸用「张」，不用「只」。",
+   "subject": "语文",
+   "level": "一年级",
+   "bank": "一年级-语文",
+   "language": "zh-CN"
+  },
+  {
+   "type": "boolean",
+   "q": "「学」读作 tiān。",
+   "a": [
+    "正确",
+    "错误"
+   ],
+   "k": 1,
+   "difficulty": 2,
+   "tip": "「学」读 xué。",
+   "subject": "语文",
+   "level": "一年级",
+   "bank": "一年级-语文",
+   "language": "zh-CN"
+  },
+  {
+   "type": "boolean",
+   "q": "「目」读作 tiān。",
+   "a": [
+    "正确",
+    "错误"
+   ],
+   "k": 1,
+   "difficulty": 2,
+   "tip": "「目」读 mù。",
+   "subject": "语文",
+   "level": "一年级",
+   "bank": "一年级-语文",
+   "language": "zh-CN"
+  },
+  {
+   "type": "boolean",
+   "q": "「夜来风雨声」的下一句是「曲项向天歌」。",
+   "a": [
+    "正确",
+    "错误"
+   ],
+   "k": 1,
+   "difficulty": 2,
+   "tip": "「夜来风雨声」的下一句是「花落知多少」。",
+   "subject": "语文",
+   "level": "一年级",
+   "bank": "一年级-语文",
+   "language": "zh-CN"
+  },
+  {
+   "type": "boolean",
+   "q": "「水」字一共有 5 画。",
+   "a": [
+    "正确",
+    "错误"
+   ],
+   "k": 1,
+   "difficulty": 2,
+   "tip": "「水」共 4 画。",
+   "subject": "语文",
+   "level": "一年级",
+   "bank": "一年级-语文",
+   "language": "zh-CN"
+  },
+  {
+   "type": "boolean",
+   "q": "「鸟」读作 tiān。",
+   "a": [
+    "正确",
+    "错误"
+   ],
+   "k": 1,
+   "difficulty": 2,
+   "tip": "「鸟」读 niǎo。",
+   "subject": "语文",
+   "level": "一年级",
+   "bank": "一年级-语文",
+   "language": "zh-CN"
+  },
+  {
+   "type": "boolean",
+   "q": "「树」字的部首是「木」。",
+   "a": [
+    "正确",
+    "错误"
+   ],
+   "k": 0,
+   "difficulty": 2,
+   "tip": "「树」的部首是「木」。",
+   "subject": "语文",
+   "level": "一年级",
+   "bank": "一年级-语文",
+   "language": "zh-CN"
+  },
+  {
+   "type": "boolean",
+   "q": "「欲穷千里目」的下一句是「更上一层楼」。",
+   "a": [
+    "正确",
+    "错误"
+   ],
+   "k": 0,
+   "difficulty": 2,
+   "tip": "出自《登鹳雀楼》。",
+   "subject": "语文",
+   "level": "一年级",
+   "bank": "一年级-语文",
+   "language": "zh-CN"
+  },
+  {
+   "type": "boolean",
+   "q": "一（辆）车，这个量词用得对。",
+   "a": [
+    "正确",
+    "错误"
+   ],
+   "k": 0,
+   "difficulty": 2,
+   "tip": "车用「辆」。",
+   "subject": "语文",
+   "level": "一年级",
+   "bank": "一年级-语文",
+   "language": "zh-CN"
+  },
+  {
+   "type": "boolean",
+   "q": "「谁知盘中餐」的下一句是「曲项向天歌」。",
+   "a": [
+    "正确",
+    "错误"
+   ],
+   "k": 1,
+   "difficulty": 2,
+   "tip": "「谁知盘中餐」的下一句是「粒粒皆辛苦」。",
+   "subject": "语文",
+   "level": "一年级",
+   "bank": "一年级-语文",
+   "language": "zh-CN"
+  },
+  {
+   "type": "boolean",
+   "q": "「明」字的部首是「女」。",
+   "a": [
+    "正确",
+    "错误"
+   ],
+   "k": 1,
+   "difficulty": 2,
+   "tip": "「明」的部首是「日」。",
+   "subject": "语文",
+   "level": "一年级",
+   "bank": "一年级-语文",
+   "language": "zh-CN"
+  },
+  {
+   "type": "boolean",
+   "q": "「左」的反义词是「右」。",
+   "a": [
+    "正确",
+    "错误"
+   ],
+   "k": 0,
+   "difficulty": 2,
+   "tip": "「左」和「右」意思相反。",
+   "subject": "语文",
+   "level": "一年级",
+   "bank": "一年级-语文",
+   "language": "zh-CN"
+  },
+  {
+   "type": "boolean",
+   "q": "「雨」字一共有 9 画。",
+   "a": [
+    "正确",
+    "错误"
+   ],
+   "k": 1,
+   "difficulty": 2,
+   "tip": "「雨」共 8 画。",
+   "subject": "语文",
+   "level": "一年级",
+   "bank": "一年级-语文",
+   "language": "zh-CN"
+  },
+  {
+   "type": "boolean",
+   "q": "「心」字一共有 4 画。",
+   "a": [
+    "正确",
+    "错误"
+   ],
+   "k": 0,
+   "difficulty": 2,
+   "tip": "共 4 画。",
+   "subject": "语文",
+   "level": "一年级",
+   "bank": "一年级-语文",
+   "language": "zh-CN"
+  },
+  {
+   "type": "boolean",
+   "q": "「说」字的部首是「女」。",
+   "a": [
+    "正确",
+    "错误"
+   ],
+   "k": 1,
+   "difficulty": 2,
+   "tip": "「说」的部首是「讠」。",
+   "subject": "语文",
+   "level": "一年级",
+   "bank": "一年级-语文",
+   "language": "zh-CN"
+  },
+  {
+   "type": "boolean",
+   "q": "「林」是左右结构的字。",
+   "a": [
+    "正确",
+    "错误"
+   ],
+   "k": 0,
+   "difficulty": 2,
+   "tip": "「林」是左右结构。",
+   "subject": "语文",
+   "level": "一年级",
+   "bank": "一年级-语文",
+   "language": "zh-CN"
+  }
+ ]
+}

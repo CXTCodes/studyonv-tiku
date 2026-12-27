@@ -1,0 +1,5307 @@
+{
+ "version": 2,
+ "name": "二年级-英语",
+ "license": "CC BY 4.0",
+ "items": [
+  {
+   "type": "single",
+   "q": "「橙色」的英文是？",
+   "a": [
+    "desk",
+    "orange",
+    "rice",
+    "small"
+   ],
+   "k": 1,
+   "difficulty": 1,
+   "tip": "「橙色」的英文单词是 orange。",
+   "subject": "英语",
+   "level": "二年级",
+   "bank": "二年级-英语",
+   "language": "en-US"
+  },
+  {
+   "type": "single",
+   "q": "「orange」的中文意思是？",
+   "a": [
+    "橙色",
+    "鞋",
+    "鸡蛋",
+    "门"
+   ],
+   "k": 0,
+   "difficulty": 1,
+   "tip": "orange 的意思是「橙色」。",
+   "subject": "英语",
+   "level": "二年级",
+   "bank": "二年级-英语",
+   "language": "en-US"
+  },
+  {
+   "type": "single",
+   "q": "单词「orange」的首字母是？",
+   "a": [
+    "s",
+    "o",
+    "f",
+    "k"
+   ],
+   "k": 1,
+   "difficulty": 1,
+   "tip": "orange 以字母 o 开头。",
+   "subject": "英语",
+   "level": "二年级",
+   "bank": "二年级-英语",
+   "language": "en-US"
+  },
+  {
+   "type": "single",
+   "q": "「粉色」的英文是？",
+   "a": [
+    "nine",
+    "eat",
+    "pink",
+    "milk"
+   ],
+   "k": 2,
+   "difficulty": 1,
+   "tip": "「粉色」的英文单词是 pink。",
+   "subject": "英语",
+   "level": "二年级",
+   "bank": "二年级-英语",
+   "language": "en-US"
+  },
+  {
+   "type": "single",
+   "q": "「pink」的中文意思是？",
+   "a": [
+    "牛奶",
+    "粉色",
+    "黑色",
+    "玩"
+   ],
+   "k": 1,
+   "difficulty": 1,
+   "tip": "pink 的意思是「粉色」。",
+   "subject": "英语",
+   "level": "二年级",
+   "bank": "二年级-英语",
+   "language": "en-US"
+  },
+  {
+   "type": "single",
+   "q": "单词「pink」的首字母是？",
+   "a": [
+    "p",
+    "x",
+    "d",
+    "u"
+   ],
+   "k": 0,
+   "difficulty": 1,
+   "tip": "pink 以字母 p 开头。",
+   "subject": "英语",
+   "level": "二年级",
+   "bank": "二年级-英语",
+   "language": "en-US"
+  },
+  {
+   "type": "single",
+   "q": "「熊猫」的英文是？",
+   "a": [
+    "panda",
+    "mouth",
+    "water",
+    "four"
+   ],
+   "k": 0,
+   "difficulty": 1,
+   "tip": "「熊猫」的英文单词是 panda。",
+   "subject": "英语",
+   "level": "二年级",
+   "bank": "二年级-英语",
+   "language": "en-US"
+  },
+  {
+   "type": "single",
+   "q": "「panda」的中文意思是？",
+   "a": [
+    "鸭子",
+    "椅子",
+    "太阳",
+    "熊猫"
+   ],
+   "k": 3,
+   "difficulty": 1,
+   "tip": "panda 的意思是「熊猫」。",
+   "subject": "英语",
+   "level": "二年级",
+   "bank": "二年级-英语",
+   "language": "en-US"
+  },
+  {
+   "type": "single",
+   "q": "单词「panda」的首字母是？",
+   "a": [
+    "p",
+    "b",
+    "m",
+    "w"
+   ],
+   "k": 0,
+   "difficulty": 1,
+   "tip": "panda 以字母 p 开头。",
+   "subject": "英语",
+   "level": "二年级",
+   "bank": "二年级-英语",
+   "language": "en-US"
+  },
+  {
+   "type": "single",
+   "q": "「兔子」的英文是？",
+   "a": [
+    "pig",
+    "fish",
+    "rabbit",
+    "sister"
+   ],
+   "k": 2,
+   "difficulty": 1,
+   "tip": "「兔子」的英文单词是 rabbit。",
+   "subject": "英语",
+   "level": "二年级",
+   "bank": "二年级-英语",
+   "language": "en-US"
+  },
+  {
+   "type": "single",
+   "q": "「rabbit」的中文意思是？",
+   "a": [
+    "兔子",
+    "爷爷",
+    "猪",
+    "水"
+   ],
+   "k": 0,
+   "difficulty": 1,
+   "tip": "rabbit 的意思是「兔子」。",
+   "subject": "英语",
+   "level": "二年级",
+   "bank": "二年级-英语",
+   "language": "en-US"
+  },
+  {
+   "type": "single",
+   "q": "单词「rabbit」的首字母是？",
+   "a": [
+    "b",
+    "h",
+    "l",
+    "r"
+   ],
+   "k": 3,
+   "difficulty": 1,
+   "tip": "rabbit 以字母 r 开头。",
+   "subject": "英语",
+   "level": "二年级",
+   "bank": "二年级-英语",
+   "language": "en-US"
+  },
+  {
+   "type": "single",
+   "q": "「十一」的英文是？",
+   "a": [
+    "window",
+    "bread",
+    "eleven",
+    "ruler"
+   ],
+   "k": 2,
+   "difficulty": 1,
+   "tip": "「十一」的英文单词是 eleven。",
+   "subject": "英语",
+   "level": "二年级",
+   "bank": "二年级-英语",
+   "language": "en-US"
+  },
+  {
+   "type": "single",
+   "q": "「eleven」的中文意思是？",
+   "a": [
+    "树",
+    "香蕉",
+    "桌子",
+    "十一"
+   ],
+   "k": 3,
+   "difficulty": 1,
+   "tip": "eleven 的意思是「十一」。",
+   "subject": "英语",
+   "level": "二年级",
+   "bank": "二年级-英语",
+   "language": "en-US"
+  },
+  {
+   "type": "single",
+   "q": "单词「eleven」的首字母是？",
+   "a": [
+    "v",
+    "g",
+    "x",
+    "e"
+   ],
+   "k": 3,
+   "difficulty": 1,
+   "tip": "eleven 以字母 e 开头。",
+   "subject": "英语",
+   "level": "二年级",
+   "bank": "二年级-英语",
+   "language": "en-US"
+  },
+  {
+   "type": "single",
+   "q": "「十二」的英文是？",
+   "a": [
+    "twelve",
+    "bag",
+    "desk",
+    "pencil"
+   ],
+   "k": 0,
+   "difficulty": 1,
+   "tip": "「十二」的英文单词是 twelve。",
+   "subject": "英语",
+   "level": "二年级",
+   "bank": "二年级-英语",
+   "language": "en-US"
+  },
+  {
+   "type": "single",
+   "q": "「twelve」的中文意思是？",
+   "a": [
+    "兄弟",
+    "粉色",
+    "面包",
+    "十二"
+   ],
+   "k": 3,
+   "difficulty": 1,
+   "tip": "twelve 的意思是「十二」。",
+   "subject": "英语",
+   "level": "二年级",
+   "bank": "二年级-英语",
+   "language": "en-US"
+  },
+  {
+   "type": "single",
+   "q": "单词「twelve」的首字母是？",
+   "a": [
+    "k",
+    "t",
+    "y",
+    "p"
+   ],
+   "k": 1,
+   "difficulty": 1,
+   "tip": "twelve 以字母 t 开头。",
+   "subject": "英语",
+   "level": "二年级",
+   "bank": "二年级-英语",
+   "language": "en-US"
+  },
+  {
+   "type": "single",
+   "q": "「奶奶」的英文是？",
+   "a": [
+    "water",
+    "grandma",
+    "cup",
+    "one"
+   ],
+   "k": 1,
+   "difficulty": 1,
+   "tip": "「奶奶」的英文单词是 grandma。",
+   "subject": "英语",
+   "level": "二年级",
+   "bank": "二年级-英语",
+   "language": "en-US"
+  },
+  {
+   "type": "single",
+   "q": "「grandma」的中文意思是？",
+   "a": [
+    "花",
+    "奶奶",
+    "十一",
+    "吃"
+   ],
+   "k": 1,
+   "difficulty": 1,
+   "tip": "grandma 的意思是「奶奶」。",
+   "subject": "英语",
+   "level": "二年级",
+   "bank": "二年级-英语",
+   "language": "en-US"
+  },
+  {
+   "type": "single",
+   "q": "单词「grandma」的首字母是？",
+   "a": [
+    "b",
+    "h",
+    "x",
+    "g"
+   ],
+   "k": 3,
+   "difficulty": 1,
+   "tip": "grandma 以字母 g 开头。",
+   "subject": "英语",
+   "level": "二年级",
+   "bank": "二年级-英语",
+   "language": "en-US"
+  },
+  {
+   "type": "single",
+   "q": "「爷爷」的英文是？",
+   "a": [
+    "short",
+    "tall",
+    "grandpa",
+    "hand"
+   ],
+   "k": 2,
+   "difficulty": 1,
+   "tip": "「爷爷」的英文单词是 grandpa。",
+   "subject": "英语",
+   "level": "二年级",
+   "bank": "二年级-英语",
+   "language": "en-US"
+  },
+  {
+   "type": "single",
+   "q": "「grandpa」的中文意思是？",
+   "a": [
+    "三",
+    "跳",
+    "奶奶",
+    "爷爷"
+   ],
+   "k": 3,
+   "difficulty": 1,
+   "tip": "grandpa 的意思是「爷爷」。",
+   "subject": "英语",
+   "level": "二年级",
+   "bank": "二年级-英语",
+   "language": "en-US"
+  },
+  {
+   "type": "single",
+   "q": "单词「grandpa」的首字母是？",
+   "a": [
+    "a",
+    "g",
+    "f",
+    "p"
+   ],
+   "k": 1,
+   "difficulty": 1,
+   "tip": "grandpa 以字母 g 开头。",
+   "subject": "英语",
+   "level": "二年级",
+   "bank": "二年级-英语",
+   "language": "en-US"
+  },
+  {
+   "type": "single",
+   "q": "「尺子」的英文是？",
+   "a": [
+    "ruler",
+    "water",
+    "ball",
+    "bird"
+   ],
+   "k": 0,
+   "difficulty": 1,
+   "tip": "「尺子」的英文单词是 ruler。",
+   "subject": "英语",
+   "level": "二年级",
+   "bank": "二年级-英语",
+   "language": "en-US"
+  },
+  {
+   "type": "single",
+   "q": "「ruler」的中文意思是？",
+   "a": [
+    "蓝色",
+    "鸟",
+    "牛奶",
+    "尺子"
+   ],
+   "k": 3,
+   "difficulty": 1,
+   "tip": "ruler 的意思是「尺子」。",
+   "subject": "英语",
+   "level": "二年级",
+   "bank": "二年级-英语",
+   "language": "en-US"
+  },
+  {
+   "type": "single",
+   "q": "单词「ruler」的首字母是？",
+   "a": [
+    "k",
+    "r",
+    "y",
+    "l"
+   ],
+   "k": 1,
+   "difficulty": 1,
+   "tip": "ruler 以字母 r 开头。",
+   "subject": "英语",
+   "level": "二年级",
+   "bank": "二年级-英语",
+   "language": "en-US"
+  },
+  {
+   "type": "single",
+   "q": "「课桌」的英文是？",
+   "a": [
+    "door",
+    "ruler",
+    "desk",
+    "two"
+   ],
+   "k": 2,
+   "difficulty": 1,
+   "tip": "「课桌」的英文单词是 desk。",
+   "subject": "英语",
+   "level": "二年级",
+   "bank": "二年级-英语",
+   "language": "en-US"
+  },
+  {
+   "type": "single",
+   "q": "「desk」的中文意思是？",
+   "a": [
+    "苹果",
+    "课桌",
+    "十",
+    "白色"
+   ],
+   "k": 1,
+   "difficulty": 1,
+   "tip": "desk 的意思是「课桌」。",
+   "subject": "英语",
+   "level": "二年级",
+   "bank": "二年级-英语",
+   "language": "en-US"
+  },
+  {
+   "type": "single",
+   "q": "单词「desk」的首字母是？",
+   "a": [
+    "u",
+    "l",
+    "d",
+    "j"
+   ],
+   "k": 2,
+   "difficulty": 1,
+   "tip": "desk 以字母 d 开头。",
+   "subject": "英语",
+   "level": "二年级",
+   "bank": "二年级-英语",
+   "language": "en-US"
+  },
+  {
+   "type": "single",
+   "q": "「椅子」的英文是？",
+   "a": [
+    "read",
+    "chair",
+    "pig",
+    "bird"
+   ],
+   "k": 1,
+   "difficulty": 1,
+   "tip": "「椅子」的英文单词是 chair。",
+   "subject": "英语",
+   "level": "二年级",
+   "bank": "二年级-英语",
+   "language": "en-US"
+  },
+  {
+   "type": "single",
+   "q": "「chair」的中文意思是？",
+   "a": [
+    "玩具",
+    "十二",
+    "椅子",
+    "姐妹"
+   ],
+   "k": 2,
+   "difficulty": 1,
+   "tip": "chair 的意思是「椅子」。",
+   "subject": "英语",
+   "level": "二年级",
+   "bank": "二年级-英语",
+   "language": "en-US"
+  },
+  {
+   "type": "single",
+   "q": "单词「chair」的首字母是？",
+   "a": [
+    "l",
+    "d",
+    "h",
+    "c"
+   ],
+   "k": 3,
+   "difficulty": 1,
+   "tip": "chair 以字母 c 开头。",
+   "subject": "英语",
+   "level": "二年级",
+   "bank": "二年级-英语",
+   "language": "en-US"
+  },
+  {
+   "type": "single",
+   "q": "「面包」的英文是？",
+   "a": [
+    "bread",
+    "grandma",
+    "short",
+    "flower"
+   ],
+   "k": 0,
+   "difficulty": 1,
+   "tip": "「面包」的英文单词是 bread。",
+   "subject": "英语",
+   "level": "二年级",
+   "bank": "二年级-英语",
+   "language": "en-US"
+  },
+  {
+   "type": "single",
+   "q": "「bread」的中文意思是？",
+   "a": [
+    "猫",
+    "面包",
+    "帽子",
+    "读"
+   ],
+   "k": 1,
+   "difficulty": 1,
+   "tip": "bread 的意思是「面包」。",
+   "subject": "英语",
+   "level": "二年级",
+   "bank": "二年级-英语",
+   "language": "en-US"
+  },
+  {
+   "type": "single",
+   "q": "单词「bread」的首字母是？",
+   "a": [
+    "b",
+    "n",
+    "o",
+    "w"
+   ],
+   "k": 0,
+   "difficulty": 1,
+   "tip": "bread 以字母 b 开头。",
+   "subject": "英语",
+   "level": "二年级",
+   "bank": "二年级-英语",
+   "language": "en-US"
+  },
+  {
+   "type": "single",
+   "q": "「鸡蛋」的英文是？",
+   "a": [
+    "read",
+    "fish",
+    "egg",
+    "panda"
+   ],
+   "k": 2,
+   "difficulty": 1,
+   "tip": "「鸡蛋」的英文单词是 egg。",
+   "subject": "英语",
+   "level": "二年级",
+   "bank": "二年级-英语",
+   "language": "en-US"
+  },
+  {
+   "type": "single",
+   "q": "「egg」的中文意思是？",
+   "a": [
+    "课桌",
+    "鸡蛋",
+    "公共汽车",
+    "门"
+   ],
+   "k": 1,
+   "difficulty": 1,
+   "tip": "egg 的意思是「鸡蛋」。",
+   "subject": "英语",
+   "level": "二年级",
+   "bank": "二年级-英语",
+   "language": "en-US"
+  },
+  {
+   "type": "single",
+   "q": "单词「egg」的首字母是？",
+   "a": [
+    "l",
+    "e",
+    "y",
+    "d"
+   ],
+   "k": 1,
+   "difficulty": 1,
+   "tip": "egg 以字母 e 开头。",
+   "subject": "英语",
+   "level": "二年级",
+   "bank": "二年级-英语",
+   "language": "en-US"
+  },
+  {
+   "type": "single",
+   "q": "「米饭」的英文是？",
+   "a": [
+    "rice",
+    "fish",
+    "ear",
+    "bus"
+   ],
+   "k": 0,
+   "difficulty": 1,
+   "tip": "「米饭」的英文单词是 rice。",
+   "subject": "英语",
+   "level": "二年级",
+   "bank": "二年级-英语",
+   "language": "en-US"
+  },
+  {
+   "type": "single",
+   "q": "「rice」的中文意思是？",
+   "a": [
+    "水",
+    "太阳",
+    "米饭",
+    "鸟"
+   ],
+   "k": 2,
+   "difficulty": 1,
+   "tip": "rice 的意思是「米饭」。",
+   "subject": "英语",
+   "level": "二年级",
+   "bank": "二年级-英语",
+   "language": "en-US"
+  },
+  {
+   "type": "single",
+   "q": "单词「rice」的首字母是？",
+   "a": [
+    "r",
+    "o",
+    "z",
+    "l"
+   ],
+   "k": 0,
+   "difficulty": 1,
+   "tip": "rice 以字母 r 开头。",
+   "subject": "英语",
+   "level": "二年级",
+   "bank": "二年级-英语",
+   "language": "en-US"
+  },
+  {
+   "type": "single",
+   "q": "「鼻子」的英文是？",
+   "a": [
+    "pig",
+    "nose",
+    "door",
+    "black"
+   ],
+   "k": 1,
+   "difficulty": 1,
+   "tip": "「鼻子」的英文单词是 nose。",
+   "subject": "英语",
+   "level": "二年级",
+   "bank": "二年级-英语",
+   "language": "en-US"
+  },
+  {
+   "type": "single",
+   "q": "「nose」的中文意思是？",
+   "a": [
+    "高的",
+    "书包",
+    "鼻子",
+    "吃"
+   ],
+   "k": 2,
+   "difficulty": 1,
+   "tip": "nose 的意思是「鼻子」。",
+   "subject": "英语",
+   "level": "二年级",
+   "bank": "二年级-英语",
+   "language": "en-US"
+  },
+  {
+   "type": "single",
+   "q": "单词「nose」的首字母是？",
+   "a": [
+    "s",
+    "p",
+    "n",
+    "h"
+   ],
+   "k": 2,
+   "difficulty": 1,
+   "tip": "nose 以字母 n 开头。",
+   "subject": "英语",
+   "level": "二年级",
+   "bank": "二年级-英语",
+   "language": "en-US"
+  },
+  {
+   "type": "single",
+   "q": "「嘴」的英文是？",
+   "a": [
+    "read",
+    "toy",
+    "black",
+    "mouth"
+   ],
+   "k": 3,
+   "difficulty": 1,
+   "tip": "「嘴」的英文单词是 mouth。",
+   "subject": "英语",
+   "level": "二年级",
+   "bank": "二年级-英语",
+   "language": "en-US"
+  },
+  {
+   "type": "single",
+   "q": "「mouth」的中文意思是？",
+   "a": [
+    "帽子",
+    "唱歌",
+    "嘴",
+    "尺子"
+   ],
+   "k": 2,
+   "difficulty": 1,
+   "tip": "mouth 的意思是「嘴」。",
+   "subject": "英语",
+   "level": "二年级",
+   "bank": "二年级-英语",
+   "language": "en-US"
+  },
+  {
+   "type": "single",
+   "q": "单词「mouth」的首字母是？",
+   "a": [
+    "m",
+    "d",
+    "h",
+    "v"
+   ],
+   "k": 0,
+   "difficulty": 1,
+   "tip": "mouth 以字母 m 开头。",
+   "subject": "英语",
+   "level": "二年级",
+   "bank": "二年级-英语",
+   "language": "en-US"
+  },
+  {
+   "type": "single",
+   "q": "「唱歌」的英文是？",
+   "a": [
+    "brother",
+    "sing",
+    "apple",
+    "play"
+   ],
+   "k": 1,
+   "difficulty": 1,
+   "tip": "「唱歌」的英文单词是 sing。",
+   "subject": "英语",
+   "level": "二年级",
+   "bank": "二年级-英语",
+   "language": "en-US"
+  },
+  {
+   "type": "single",
+   "q": "「sing」的中文意思是？",
+   "a": [
+    "兄弟",
+    "门",
+    "唱歌",
+    "橙色"
+   ],
+   "k": 2,
+   "difficulty": 1,
+   "tip": "sing 的意思是「唱歌」。",
+   "subject": "英语",
+   "level": "二年级",
+   "bank": "二年级-英语",
+   "language": "en-US"
+  },
+  {
+   "type": "single",
+   "q": "单词「sing」的首字母是？",
+   "a": [
+    "m",
+    "s",
+    "c",
+    "r"
+   ],
+   "k": 1,
+   "difficulty": 1,
+   "tip": "sing 以字母 s 开头。",
+   "subject": "英语",
+   "level": "二年级",
+   "bank": "二年级-英语",
+   "language": "en-US"
+  },
+  {
+   "type": "single",
+   "q": "「读」的英文是？",
+   "a": [
+    "read",
+    "tall",
+    "water",
+    "window"
+   ],
+   "k": 0,
+   "difficulty": 1,
+   "tip": "「读」的英文单词是 read。",
+   "subject": "英语",
+   "level": "二年级",
+   "bank": "二年级-英语",
+   "language": "en-US"
+  },
+  {
+   "type": "single",
+   "q": "「read」的中文意思是？",
+   "a": [
+    "手",
+    "读",
+    "面包",
+    "玩"
+   ],
+   "k": 1,
+   "difficulty": 1,
+   "tip": "read 的意思是「读」。",
+   "subject": "英语",
+   "level": "二年级",
+   "bank": "二年级-英语",
+   "language": "en-US"
+  },
+  {
+   "type": "single",
+   "q": "单词「read」的首字母是？",
+   "a": [
+    "r",
+    "p",
+    "t",
+    "z"
+   ],
+   "k": 0,
+   "difficulty": 1,
+   "tip": "read 以字母 r 开头。",
+   "subject": "英语",
+   "level": "二年级",
+   "bank": "二年级-英语",
+   "language": "en-US"
+  },
+  {
+   "type": "single",
+   "q": "「高的」的英文是？",
+   "a": [
+    "blue",
+    "mouth",
+    "tall",
+    "toy"
+   ],
+   "k": 2,
+   "difficulty": 1,
+   "tip": "「高的」的英文单词是 tall。",
+   "subject": "英语",
+   "level": "二年级",
+   "bank": "二年级-英语",
+   "language": "en-US"
+  },
+  {
+   "type": "single",
+   "q": "「tall」的中文意思是？",
+   "a": [
+    "九",
+    "大的",
+    "帽子",
+    "高的"
+   ],
+   "k": 3,
+   "difficulty": 1,
+   "tip": "tall 的意思是「高的」。",
+   "subject": "英语",
+   "level": "二年级",
+   "bank": "二年级-英语",
+   "language": "en-US"
+  },
+  {
+   "type": "single",
+   "q": "单词「tall」的首字母是？",
+   "a": [
+    "d",
+    "t",
+    "s",
+    "a"
+   ],
+   "k": 1,
+   "difficulty": 1,
+   "tip": "tall 以字母 t 开头。",
+   "subject": "英语",
+   "level": "二年级",
+   "bank": "二年级-英语",
+   "language": "en-US"
+  },
+  {
+   "type": "single",
+   "q": "「矮的」的英文是？",
+   "a": [
+    "five",
+    "jump",
+    "small",
+    "short"
+   ],
+   "k": 3,
+   "difficulty": 1,
+   "tip": "「矮的」的英文单词是 short。",
+   "subject": "英语",
+   "level": "二年级",
+   "bank": "二年级-英语",
+   "language": "en-US"
+  },
+  {
+   "type": "single",
+   "q": "「short」的中文意思是？",
+   "a": [
+    "自行车",
+    "黄色",
+    "公共汽车",
+    "矮的"
+   ],
+   "k": 3,
+   "difficulty": 1,
+   "tip": "short 的意思是「矮的」。",
+   "subject": "英语",
+   "level": "二年级",
+   "bank": "二年级-英语",
+   "language": "en-US"
+  },
+  {
+   "type": "single",
+   "q": "单词「short」的首字母是？",
+   "a": [
+    "w",
+    "i",
+    "s",
+    "l"
+   ],
+   "k": 2,
+   "difficulty": 1,
+   "tip": "short 以字母 s 开头。",
+   "subject": "英语",
+   "level": "二年级",
+   "bank": "二年级-英语",
+   "language": "en-US"
+  },
+  {
+   "type": "single",
+   "q": "「高兴的」的英文是？",
+   "a": [
+    "tree",
+    "tall",
+    "happy",
+    "hat"
+   ],
+   "k": 2,
+   "difficulty": 1,
+   "tip": "「高兴的」的英文单词是 happy。",
+   "subject": "英语",
+   "level": "二年级",
+   "bank": "二年级-英语",
+   "language": "en-US"
+  },
+  {
+   "type": "single",
+   "q": "「happy」的中文意思是？",
+   "a": [
+    "读",
+    "花",
+    "狗",
+    "高兴的"
+   ],
+   "k": 3,
+   "difficulty": 1,
+   "tip": "happy 的意思是「高兴的」。",
+   "subject": "英语",
+   "level": "二年级",
+   "bank": "二年级-英语",
+   "language": "en-US"
+  },
+  {
+   "type": "single",
+   "q": "单词「happy」的首字母是？",
+   "a": [
+    "h",
+    "n",
+    "m",
+    "w"
+   ],
+   "k": 0,
+   "difficulty": 1,
+   "tip": "happy 以字母 h 开头。",
+   "subject": "英语",
+   "level": "二年级",
+   "bank": "二年级-英语",
+   "language": "en-US"
+  },
+  {
+   "type": "single",
+   "q": "「窗户」的英文是？",
+   "a": [
+    "rabbit",
+    "red",
+    "window",
+    "flower"
+   ],
+   "k": 2,
+   "difficulty": 1,
+   "tip": "「窗户」的英文单词是 window。",
+   "subject": "英语",
+   "level": "二年级",
+   "bank": "二年级-英语",
+   "language": "en-US"
+  },
+  {
+   "type": "single",
+   "q": "「window」的中文意思是？",
+   "a": [
+    "黄色",
+    "爸爸",
+    "矮的",
+    "窗户"
+   ],
+   "k": 3,
+   "difficulty": 1,
+   "tip": "window 的意思是「窗户」。",
+   "subject": "英语",
+   "level": "二年级",
+   "bank": "二年级-英语",
+   "language": "en-US"
+  },
+  {
+   "type": "single",
+   "q": "单词「window」的首字母是？",
+   "a": [
+    "q",
+    "g",
+    "l",
+    "w"
+   ],
+   "k": 3,
+   "difficulty": 1,
+   "tip": "window 以字母 w 开头。",
+   "subject": "英语",
+   "level": "二年级",
+   "bank": "二年级-英语",
+   "language": "en-US"
+  },
+  {
+   "type": "single",
+   "q": "「杯子」的英文是？",
+   "a": [
+    "pen",
+    "ball",
+    "cup",
+    "tall"
+   ],
+   "k": 2,
+   "difficulty": 1,
+   "tip": "「杯子」的英文单词是 cup。",
+   "subject": "英语",
+   "level": "二年级",
+   "bank": "二年级-英语",
+   "language": "en-US"
+  },
+  {
+   "type": "single",
+   "q": "「cup」的中文意思是？",
+   "a": [
+    "小的",
+    "七",
+    "猪",
+    "杯子"
+   ],
+   "k": 3,
+   "difficulty": 1,
+   "tip": "cup 的意思是「杯子」。",
+   "subject": "英语",
+   "level": "二年级",
+   "bank": "二年级-英语",
+   "language": "en-US"
+  },
+  {
+   "type": "single",
+   "q": "单词「cup」的首字母是？",
+   "a": [
+    "t",
+    "c",
+    "k",
+    "z"
+   ],
+   "k": 1,
+   "difficulty": 1,
+   "tip": "cup 以字母 c 开头。",
+   "subject": "英语",
+   "level": "二年级",
+   "bank": "二年级-英语",
+   "language": "en-US"
+  },
+  {
+   "type": "single",
+   "q": "「床」的英文是？",
+   "a": [
+    "cup",
+    "cake",
+    "bed",
+    "cat"
+   ],
+   "k": 2,
+   "difficulty": 1,
+   "tip": "「床」的英文单词是 bed。",
+   "subject": "英语",
+   "level": "二年级",
+   "bank": "二年级-英语",
+   "language": "en-US"
+  },
+  {
+   "type": "single",
+   "q": "「bed」的中文意思是？",
+   "a": [
+    "爸爸",
+    "十一",
+    "红色",
+    "床"
+   ],
+   "k": 3,
+   "difficulty": 1,
+   "tip": "bed 的意思是「床」。",
+   "subject": "英语",
+   "level": "二年级",
+   "bank": "二年级-英语",
+   "language": "en-US"
+  },
+  {
+   "type": "single",
+   "q": "单词「bed」的首字母是？",
+   "a": [
+    "d",
+    "v",
+    "b",
+    "t"
+   ],
+   "k": 2,
+   "difficulty": 1,
+   "tip": "bed 以字母 b 开头。",
+   "subject": "英语",
+   "level": "二年级",
+   "bank": "二年级-英语",
+   "language": "en-US"
+  },
+  {
+   "type": "single",
+   "q": "「桌子」的英文是？",
+   "a": [
+    "table",
+    "toy",
+    "ball",
+    "six"
+   ],
+   "k": 0,
+   "difficulty": 1,
+   "tip": "「桌子」的英文单词是 table。",
+   "subject": "英语",
+   "level": "二年级",
+   "bank": "二年级-英语",
+   "language": "en-US"
+  },
+  {
+   "type": "single",
+   "q": "「table」的中文意思是？",
+   "a": [
+    "二",
+    "桌子",
+    "鸡蛋",
+    "床"
+   ],
+   "k": 1,
+   "difficulty": 1,
+   "tip": "table 的意思是「桌子」。",
+   "subject": "英语",
+   "level": "二年级",
+   "bank": "二年级-英语",
+   "language": "en-US"
+  },
+  {
+   "type": "single",
+   "q": "单词「table」的首字母是？",
+   "a": [
+    "f",
+    "m",
+    "t",
+    "j"
+   ],
+   "k": 2,
+   "difficulty": 1,
+   "tip": "table 以字母 t 开头。",
+   "subject": "英语",
+   "level": "二年级",
+   "bank": "二年级-英语",
+   "language": "en-US"
+  },
+  {
+   "type": "single",
+   "q": "「鞋」的英文是？",
+   "a": [
+    "flower",
+    "shoe",
+    "four",
+    "sister"
+   ],
+   "k": 1,
+   "difficulty": 1,
+   "tip": "「鞋」的英文单词是 shoe。",
+   "subject": "英语",
+   "level": "二年级",
+   "bank": "二年级-英语",
+   "language": "en-US"
+  },
+  {
+   "type": "single",
+   "q": "「shoe」的中文意思是？",
+   "a": [
+    "读",
+    "耳朵",
+    "鞋",
+    "尺子"
+   ],
+   "k": 2,
+   "difficulty": 1,
+   "tip": "shoe 的意思是「鞋」。",
+   "subject": "英语",
+   "level": "二年级",
+   "bank": "二年级-英语",
+   "language": "en-US"
+  },
+  {
+   "type": "single",
+   "q": "单词「shoe」的首字母是？",
+   "a": [
+    "z",
+    "g",
+    "s",
+    "v"
+   ],
+   "k": 2,
+   "difficulty": 1,
+   "tip": "shoe 以字母 s 开头。",
+   "subject": "英语",
+   "level": "二年级",
+   "bank": "二年级-英语",
+   "language": "en-US"
+  },
+  {
+   "type": "single",
+   "q": "「树」的英文是？",
+   "a": [
+    "big",
+    "tree",
+    "pig",
+    "sing"
+   ],
+   "k": 1,
+   "difficulty": 1,
+   "tip": "「树」的英文单词是 tree。",
+   "subject": "英语",
+   "level": "二年级",
+   "bank": "二年级-英语",
+   "language": "en-US"
+  },
+  {
+   "type": "single",
+   "q": "「tree」的中文意思是？",
+   "a": [
+    "七",
+    "树",
+    "鱼",
+    "小汽车"
+   ],
+   "k": 1,
+   "difficulty": 1,
+   "tip": "tree 的意思是「树」。",
+   "subject": "英语",
+   "level": "二年级",
+   "bank": "二年级-英语",
+   "language": "en-US"
+  },
+  {
+   "type": "single",
+   "q": "单词「tree」的首字母是？",
+   "a": [
+    "a",
+    "t",
+    "q",
+    "o"
+   ],
+   "k": 1,
+   "difficulty": 1,
+   "tip": "tree 以字母 t 开头。",
+   "subject": "英语",
+   "level": "二年级",
+   "bank": "二年级-英语",
+   "language": "en-US"
+  },
+  {
+   "type": "single",
+   "q": "「花」的英文是？",
+   "a": [
+    "bed",
+    "bike",
+    "eye",
+    "flower"
+   ],
+   "k": 3,
+   "difficulty": 1,
+   "tip": "「花」的英文单词是 flower。",
+   "subject": "英语",
+   "level": "二年级",
+   "bank": "二年级-英语",
+   "language": "en-US"
+  },
+  {
+   "type": "single",
+   "q": "「flower」的中文意思是？",
+   "a": [
+    "花",
+    "公共汽车",
+    "红色",
+    "大的"
+   ],
+   "k": 0,
+   "difficulty": 1,
+   "tip": "flower 的意思是「花」。",
+   "subject": "英语",
+   "level": "二年级",
+   "bank": "二年级-英语",
+   "language": "en-US"
+  },
+  {
+   "type": "single",
+   "q": "单词「flower」的首字母是？",
+   "a": [
+    "f",
+    "b",
+    "t",
+    "l"
+   ],
+   "k": 0,
+   "difficulty": 1,
+   "tip": "flower 以字母 f 开头。",
+   "subject": "英语",
+   "level": "二年级",
+   "bank": "二年级-英语",
+   "language": "en-US"
+  },
+  {
+   "type": "single",
+   "q": "「太阳」的英文是？",
+   "a": [
+    "sun",
+    "bird",
+    "seven",
+    "six"
+   ],
+   "k": 0,
+   "difficulty": 1,
+   "tip": "「太阳」的英文单词是 sun。",
+   "subject": "英语",
+   "level": "二年级",
+   "bank": "二年级-英语",
+   "language": "en-US"
+  },
+  {
+   "type": "single",
+   "q": "「sun」的中文意思是？",
+   "a": [
+    "高的",
+    "帽子",
+    "太阳",
+    "熊猫"
+   ],
+   "k": 2,
+   "difficulty": 1,
+   "tip": "sun 的意思是「太阳」。",
+   "subject": "英语",
+   "level": "二年级",
+   "bank": "二年级-英语",
+   "language": "en-US"
+  },
+  {
+   "type": "single",
+   "q": "单词「sun」的首字母是？",
+   "a": [
+    "s",
+    "y",
+    "r",
+    "a"
+   ],
+   "k": 0,
+   "difficulty": 1,
+   "tip": "sun 以字母 s 开头。",
+   "subject": "英语",
+   "level": "二年级",
+   "bank": "二年级-英语",
+   "language": "en-US"
+  },
+  {
+   "type": "single",
+   "q": "「公共汽车」的英文是？",
+   "a": [
+    "bus",
+    "eat",
+    "six",
+    "eleven"
+   ],
+   "k": 0,
+   "difficulty": 1,
+   "tip": "「公共汽车」的英文单词是 bus。",
+   "subject": "英语",
+   "level": "二年级",
+   "bank": "二年级-英语",
+   "language": "en-US"
+  },
+  {
+   "type": "single",
+   "q": "「bus」的中文意思是？",
+   "a": [
+    "公共汽车",
+    "读",
+    "鸡蛋",
+    "一"
+   ],
+   "k": 0,
+   "difficulty": 1,
+   "tip": "bus 的意思是「公共汽车」。",
+   "subject": "英语",
+   "level": "二年级",
+   "bank": "二年级-英语",
+   "language": "en-US"
+  },
+  {
+   "type": "single",
+   "q": "单词「bus」的首字母是？",
+   "a": [
+    "m",
+    "i",
+    "u",
+    "b"
+   ],
+   "k": 3,
+   "difficulty": 1,
+   "tip": "bus 以字母 b 开头。",
+   "subject": "英语",
+   "level": "二年级",
+   "bank": "二年级-英语",
+   "language": "en-US"
+  },
+  {
+   "type": "single",
+   "q": "「自行车」的英文是？",
+   "a": [
+    "bike",
+    "pencil",
+    "ear",
+    "eye"
+   ],
+   "k": 0,
+   "difficulty": 1,
+   "tip": "「自行车」的英文单词是 bike。",
+   "subject": "英语",
+   "level": "二年级",
+   "bank": "二年级-英语",
+   "language": "en-US"
+  },
+  {
+   "type": "single",
+   "q": "「bike」的中文意思是？",
+   "a": [
+    "自行车",
+    "玩",
+    "鸟",
+    "兄弟"
+   ],
+   "k": 0,
+   "difficulty": 1,
+   "tip": "bike 的意思是「自行车」。",
+   "subject": "英语",
+   "level": "二年级",
+   "bank": "二年级-英语",
+   "language": "en-US"
+  },
+  {
+   "type": "single",
+   "q": "单词「bike」的首字母是？",
+   "a": [
+    "e",
+    "w",
+    "b",
+    "n"
+   ],
+   "k": 2,
+   "difficulty": 1,
+   "tip": "bike 以字母 b 开头。",
+   "subject": "英语",
+   "level": "二年级",
+   "bank": "二年级-英语",
+   "language": "en-US"
+  },
+  {
+   "type": "single",
+   "q": "「milk」的中文意思是？",
+   "a": [
+    "八",
+    "猫",
+    "牛奶",
+    "铅笔"
+   ],
+   "k": 2,
+   "difficulty": 1,
+   "tip": "milk 的意思是「牛奶」。",
+   "subject": "英语",
+   "level": "二年级",
+   "bank": "二年级-英语",
+   "language": "en-US"
+  },
+  {
+   "type": "single",
+   "q": "单词「milk」的首字母是？",
+   "a": [
+    "r",
+    "m",
+    "e",
+    "b"
+   ],
+   "k": 1,
+   "difficulty": 1,
+   "tip": "milk 以字母 m 开头。",
+   "subject": "英语",
+   "level": "二年级",
+   "bank": "二年级-英语",
+   "language": "en-US"
+  },
+  {
+   "type": "single",
+   "q": "「水」的英文是？",
+   "a": [
+    "hand",
+    "big",
+    "apple",
+    "water"
+   ],
+   "k": 3,
+   "difficulty": 1,
+   "tip": "「水」的英文单词是 water。",
+   "subject": "英语",
+   "level": "二年级",
+   "bank": "二年级-英语",
+   "language": "en-US"
+  },
+  {
+   "type": "single",
+   "q": "「water」的中文意思是？",
+   "a": [
+    "水",
+    "兄弟",
+    "鱼",
+    "白色"
+   ],
+   "k": 0,
+   "difficulty": 1,
+   "tip": "water 的意思是「水」。",
+   "subject": "英语",
+   "level": "二年级",
+   "bank": "二年级-英语",
+   "language": "en-US"
+  },
+  {
+   "type": "single",
+   "q": "单词「water」的首字母是？",
+   "a": [
+    "j",
+    "h",
+    "x",
+    "w"
+   ],
+   "k": 3,
+   "difficulty": 1,
+   "tip": "water 以字母 w 开头。",
+   "subject": "英语",
+   "level": "二年级",
+   "bank": "二年级-英语",
+   "language": "en-US"
+  },
+  {
+   "type": "single",
+   "q": "「手」的英文是？",
+   "a": [
+    "apple",
+    "two",
+    "hand",
+    "jump"
+   ],
+   "k": 2,
+   "difficulty": 1,
+   "tip": "「手」的英文单词是 hand。",
+   "subject": "英语",
+   "level": "二年级",
+   "bank": "二年级-英语",
+   "language": "en-US"
+  },
+  {
+   "type": "single",
+   "q": "「hand」的中文意思是？",
+   "a": [
+    "球",
+    "猫",
+    "鱼",
+    "手"
+   ],
+   "k": 3,
+   "difficulty": 1,
+   "tip": "hand 的意思是「手」。",
+   "subject": "英语",
+   "level": "二年级",
+   "bank": "二年级-英语",
+   "language": "en-US"
+  },
+  {
+   "type": "multiple",
+   "q": "下面哪些单词和「orange」属于同一类（颜色）？",
+   "a": [
+    "red",
+    "blue",
+    "clock",
+    "yellow"
+   ],
+   "correctIndices": [
+    0,
+    1,
+    3
+   ],
+   "difficulty": 2,
+   "tip": "red、blue、yellow 都属于「颜色」类。",
+   "subject": "英语",
+   "level": "二年级",
+   "bank": "二年级-英语",
+   "language": "en-US"
+  },
+  {
+   "type": "multiple",
+   "q": "下面哪些单词和「orange」的结尾字母相同？",
+   "a": [
+    "blue",
+    "red",
+    "one",
+    "white"
+   ],
+   "correctIndices": [
+    0,
+    2,
+    3
+   ],
+   "difficulty": 3,
+   "tip": "blue、white、one 的结尾字母都是 e。",
+   "subject": "英语",
+   "level": "二年级",
+   "bank": "二年级-英语",
+   "language": "en-US"
+  },
+  {
+   "type": "multiple",
+   "q": "下面哪些单词和「orange」的字母个数相同？",
+   "a": [
+    "yellow",
+    "red",
+    "eleven",
+    "rabbit"
+   ],
+   "correctIndices": [
+    0,
+    2,
+    3
+   ],
+   "difficulty": 3,
+   "tip": "yellow、rabbit、eleven 都由 6 个字母组成。",
+   "subject": "英语",
+   "level": "二年级",
+   "bank": "二年级-英语",
+   "language": "en-US"
+  },
+  {
+   "type": "multiple",
+   "q": "下面哪些单词和「pink」属于同一类（颜色）？",
+   "a": [
+    "blue",
+    "yellow",
+    "speak",
+    "red"
+   ],
+   "correctIndices": [
+    0,
+    1,
+    3
+   ],
+   "difficulty": 2,
+   "tip": "red、blue、yellow 都属于「颜色」类。",
+   "subject": "英语",
+   "level": "二年级",
+   "bank": "二年级-英语",
+   "language": "en-US"
+  },
+  {
+   "type": "multiple",
+   "q": "下面哪些单词和「pink」的首字母相同？",
+   "a": [
+    "pen",
+    "red",
+    "pig",
+    "panda"
+   ],
+   "correctIndices": [
+    0,
+    2,
+    3
+   ],
+   "difficulty": 2,
+   "tip": "pig、panda、pen 的首字母都是 p。",
+   "subject": "英语",
+   "level": "二年级",
+   "bank": "二年级-英语",
+   "language": "en-US"
+  },
+  {
+   "type": "multiple",
+   "q": "下面哪些单词和「pink」的结尾字母相同？",
+   "a": [
+    "book",
+    "black",
+    "duck",
+    "red"
+   ],
+   "correctIndices": [
+    0,
+    1,
+    2
+   ],
+   "difficulty": 3,
+   "tip": "black、duck、book 的结尾字母都是 k。",
+   "subject": "英语",
+   "level": "二年级",
+   "bank": "二年级-英语",
+   "language": "en-US"
+  },
+  {
+   "type": "multiple",
+   "q": "下面哪些单词和「pink」的字母个数相同？",
+   "a": [
+    "bird",
+    "duck",
+    "blue",
+    "red"
+   ],
+   "correctIndices": [
+    0,
+    1,
+    2
+   ],
+   "difficulty": 3,
+   "tip": "blue、duck、bird 都由 4 个字母组成。",
+   "subject": "英语",
+   "level": "二年级",
+   "bank": "二年级-英语",
+   "language": "en-US"
+  },
+  {
+   "type": "multiple",
+   "q": "下面哪些单词和「panda」属于同一类（动物）？",
+   "a": [
+    "dog",
+    "cat",
+    "small",
+    "pig"
+   ],
+   "correctIndices": [
+    0,
+    1,
+    3
+   ],
+   "difficulty": 2,
+   "tip": "cat、dog、pig 都属于「动物」类。",
+   "subject": "英语",
+   "level": "二年级",
+   "bank": "二年级-英语",
+   "language": "en-US"
+  },
+  {
+   "type": "multiple",
+   "q": "下面哪些单词和「panda」的首字母相同？",
+   "a": [
+    "pig",
+    "pen",
+    "red",
+    "pink"
+   ],
+   "correctIndices": [
+    0,
+    1,
+    3
+   ],
+   "difficulty": 2,
+   "tip": "pink、pig、pen 的首字母都是 p。",
+   "subject": "英语",
+   "level": "二年级",
+   "bank": "二年级-英语",
+   "language": "en-US"
+  },
+  {
+   "type": "multiple",
+   "q": "下面哪些单词和「panda」的结尾字母相同？",
+   "a": [
+    "grandpa",
+    "red",
+    "grandma",
+    "banana"
+   ],
+   "correctIndices": [
+    0,
+    2,
+    3
+   ],
+   "difficulty": 3,
+   "tip": "grandma、grandpa、banana 的结尾字母都是 a。",
+   "subject": "英语",
+   "level": "二年级",
+   "bank": "二年级-英语",
+   "language": "en-US"
+  },
+  {
+   "type": "multiple",
+   "q": "下面哪些单词和「panda」的字母个数相同？",
+   "a": [
+    "red",
+    "green",
+    "black",
+    "white"
+   ],
+   "correctIndices": [
+    1,
+    2,
+    3
+   ],
+   "difficulty": 3,
+   "tip": "green、black、white 都由 5 个字母组成。",
+   "subject": "英语",
+   "level": "二年级",
+   "bank": "二年级-英语",
+   "language": "en-US"
+  },
+  {
+   "type": "multiple",
+   "q": "下面哪些单词和「rabbit」属于同一类（动物）？",
+   "a": [
+    "pig",
+    "cat",
+    "dog",
+    "tall"
+   ],
+   "correctIndices": [
+    0,
+    1,
+    2
+   ],
+   "difficulty": 2,
+   "tip": "cat、dog、pig 都属于「动物」类。",
+   "subject": "英语",
+   "level": "二年级",
+   "bank": "二年级-英语",
+   "language": "en-US"
+  },
+  {
+   "type": "multiple",
+   "q": "下面哪些单词和「rabbit」的首字母相同？",
+   "a": [
+    "rice",
+    "blue",
+    "ruler",
+    "red"
+   ],
+   "correctIndices": [
+    0,
+    2,
+    3
+   ],
+   "difficulty": 2,
+   "tip": "red、ruler、rice 的首字母都是 r。",
+   "subject": "英语",
+   "level": "二年级",
+   "bank": "二年级-英语",
+   "language": "en-US"
+  },
+  {
+   "type": "multiple",
+   "q": "下面哪些单词和「rabbit」的结尾字母相同？",
+   "a": [
+    "eat",
+    "eight",
+    "cat",
+    "red"
+   ],
+   "correctIndices": [
+    0,
+    1,
+    2
+   ],
+   "difficulty": 3,
+   "tip": "cat、eight、eat 的结尾字母都是 t。",
+   "subject": "英语",
+   "level": "二年级",
+   "bank": "二年级-英语",
+   "language": "en-US"
+  },
+  {
+   "type": "multiple",
+   "q": "下面哪些单词和「rabbit」的字母个数相同？",
+   "a": [
+    "red",
+    "yellow",
+    "orange",
+    "eleven"
+   ],
+   "correctIndices": [
+    1,
+    2,
+    3
+   ],
+   "difficulty": 3,
+   "tip": "yellow、orange、eleven 都由 6 个字母组成。",
+   "subject": "英语",
+   "level": "二年级",
+   "bank": "二年级-英语",
+   "language": "en-US"
+  },
+  {
+   "type": "multiple",
+   "q": "下面哪些单词和「eleven」属于同一类（数字）？",
+   "a": [
+    "fish",
+    "two",
+    "one",
+    "three"
+   ],
+   "correctIndices": [
+    1,
+    2,
+    3
+   ],
+   "difficulty": 2,
+   "tip": "one、two、three 都属于「数字」类。",
+   "subject": "英语",
+   "level": "二年级",
+   "bank": "二年级-英语",
+   "language": "en-US"
+  },
+  {
+   "type": "multiple",
+   "q": "下面哪些单词和「eleven」的首字母相同？",
+   "a": [
+    "eye",
+    "egg",
+    "red",
+    "eight"
+   ],
+   "correctIndices": [
+    0,
+    1,
+    3
+   ],
+   "difficulty": 2,
+   "tip": "eight、egg、eye 的首字母都是 e。",
+   "subject": "英语",
+   "level": "二年级",
+   "bank": "二年级-英语",
+   "language": "en-US"
+  },
+  {
+   "type": "multiple",
+   "q": "下面哪些单词和「eleven」的结尾字母相同？",
+   "a": [
+    "seven",
+    "red",
+    "green",
+    "ten"
+   ],
+   "correctIndices": [
+    0,
+    2,
+    3
+   ],
+   "difficulty": 3,
+   "tip": "green、seven、ten 的结尾字母都是 n。",
+   "subject": "英语",
+   "level": "二年级",
+   "bank": "二年级-英语",
+   "language": "en-US"
+  },
+  {
+   "type": "multiple",
+   "q": "下面哪些单词和「eleven」的字母个数相同？",
+   "a": [
+    "orange",
+    "yellow",
+    "red",
+    "rabbit"
+   ],
+   "correctIndices": [
+    0,
+    1,
+    3
+   ],
+   "difficulty": 3,
+   "tip": "yellow、orange、rabbit 都由 6 个字母组成。",
+   "subject": "英语",
+   "level": "二年级",
+   "bank": "二年级-英语",
+   "language": "en-US"
+  },
+  {
+   "type": "multiple",
+   "q": "下面哪些单词和「twelve」属于同一类（数字）？",
+   "a": [
+    "eat",
+    "two",
+    "three",
+    "one"
+   ],
+   "correctIndices": [
+    1,
+    2,
+    3
+   ],
+   "difficulty": 2,
+   "tip": "one、two、three 都属于「数字」类。",
+   "subject": "英语",
+   "level": "二年级",
+   "bank": "二年级-英语",
+   "language": "en-US"
+  },
+  {
+   "type": "multiple",
+   "q": "下面哪些单词和「twelve」的首字母相同？",
+   "a": [
+    "ten",
+    "two",
+    "red",
+    "three"
+   ],
+   "correctIndices": [
+    0,
+    1,
+    3
+   ],
+   "difficulty": 2,
+   "tip": "two、three、ten 的首字母都是 t。",
+   "subject": "英语",
+   "level": "二年级",
+   "bank": "二年级-英语",
+   "language": "en-US"
+  },
+  {
+   "type": "multiple",
+   "q": "下面哪些单词和「twelve」的结尾字母相同？",
+   "a": [
+    "white",
+    "blue",
+    "red",
+    "orange"
+   ],
+   "correctIndices": [
+    0,
+    1,
+    3
+   ],
+   "difficulty": 3,
+   "tip": "blue、white、orange 的结尾字母都是 e。",
+   "subject": "英语",
+   "level": "二年级",
+   "bank": "二年级-英语",
+   "language": "en-US"
+  },
+  {
+   "type": "multiple",
+   "q": "下面哪些单词和「twelve」的字母个数相同？",
+   "a": [
+    "red",
+    "rabbit",
+    "yellow",
+    "orange"
+   ],
+   "correctIndices": [
+    1,
+    2,
+    3
+   ],
+   "difficulty": 3,
+   "tip": "yellow、orange、rabbit 都由 6 个字母组成。",
+   "subject": "英语",
+   "level": "二年级",
+   "bank": "二年级-英语",
+   "language": "en-US"
+  },
+  {
+   "type": "multiple",
+   "q": "下面哪些单词和「grandma」属于同一类（家人）？",
+   "a": [
+    "hand",
+    "father",
+    "sister",
+    "mother"
+   ],
+   "correctIndices": [
+    1,
+    2,
+    3
+   ],
+   "difficulty": 2,
+   "tip": "mother、father、sister 都属于「家人」类。",
+   "subject": "英语",
+   "level": "二年级",
+   "bank": "二年级-英语",
+   "language": "en-US"
+  },
+  {
+   "type": "multiple",
+   "q": "下面哪些单词和「grandma」的结尾字母相同？",
+   "a": [
+    "grandpa",
+    "banana",
+    "panda",
+    "red"
+   ],
+   "correctIndices": [
+    0,
+    1,
+    2
+   ],
+   "difficulty": 3,
+   "tip": "panda、grandpa、banana 的结尾字母都是 a。",
+   "subject": "英语",
+   "level": "二年级",
+   "bank": "二年级-英语",
+   "language": "en-US"
+  },
+  {
+   "type": "multiple",
+   "q": "下面哪些单词和「grandpa」属于同一类（家人）？",
+   "a": [
+    "mother",
+    "sister",
+    "father",
+    "one"
+   ],
+   "correctIndices": [
+    0,
+    1,
+    2
+   ],
+   "difficulty": 2,
+   "tip": "mother、father、sister 都属于「家人」类。",
+   "subject": "英语",
+   "level": "二年级",
+   "bank": "二年级-英语",
+   "language": "en-US"
+  },
+  {
+   "type": "multiple",
+   "q": "下面哪些单词和「grandpa」的结尾字母相同？",
+   "a": [
+    "banana",
+    "grandma",
+    "panda",
+    "red"
+   ],
+   "correctIndices": [
+    0,
+    1,
+    2
+   ],
+   "difficulty": 3,
+   "tip": "panda、grandma、banana 的结尾字母都是 a。",
+   "subject": "英语",
+   "level": "二年级",
+   "bank": "二年级-英语",
+   "language": "en-US"
+  },
+  {
+   "type": "multiple",
+   "q": "下面哪些单词和「ruler」属于同一类（学习用品）？",
+   "a": [
+    "pen",
+    "book",
+    "pencil",
+    "apple"
+   ],
+   "correctIndices": [
+    0,
+    1,
+    2
+   ],
+   "difficulty": 2,
+   "tip": "book、pen、pencil 都属于「学习用品」类。",
+   "subject": "英语",
+   "level": "二年级",
+   "bank": "二年级-英语",
+   "language": "en-US"
+  },
+  {
+   "type": "multiple",
+   "q": "下面哪些单词和「ruler」的首字母相同？",
+   "a": [
+    "blue",
+    "rabbit",
+    "rice",
+    "red"
+   ],
+   "correctIndices": [
+    1,
+    2,
+    3
+   ],
+   "difficulty": 2,
+   "tip": "red、rabbit、rice 的首字母都是 r。",
+   "subject": "英语",
+   "level": "二年级",
+   "bank": "二年级-英语",
+   "language": "en-US"
+  },
+  {
+   "type": "multiple",
+   "q": "下面哪些单词和「ruler」的结尾字母相同？",
+   "a": [
+    "four",
+    "father",
+    "red",
+    "mother"
+   ],
+   "correctIndices": [
+    0,
+    1,
+    3
+   ],
+   "difficulty": 3,
+   "tip": "four、mother、father 的结尾字母都是 r。",
+   "subject": "英语",
+   "level": "二年级",
+   "bank": "二年级-英语",
+   "language": "en-US"
+  },
+  {
+   "type": "multiple",
+   "q": "下面哪些单词和「ruler」的字母个数相同？",
+   "a": [
+    "white",
+    "black",
+    "green",
+    "red"
+   ],
+   "correctIndices": [
+    0,
+    1,
+    2
+   ],
+   "difficulty": 3,
+   "tip": "green、black、white 都由 5 个字母组成。",
+   "subject": "英语",
+   "level": "二年级",
+   "bank": "二年级-英语",
+   "language": "en-US"
+  },
+  {
+   "type": "multiple",
+   "q": "下面哪些单词和「desk」属于同一类（学习用品）？",
+   "a": [
+    "pen",
+    "pencil",
+    "thirty",
+    "book"
+   ],
+   "correctIndices": [
+    0,
+    1,
+    3
+   ],
+   "difficulty": 2,
+   "tip": "book、pen、pencil 都属于「学习用品」类。",
+   "subject": "英语",
+   "level": "二年级",
+   "bank": "二年级-英语",
+   "language": "en-US"
+  },
+  {
+   "type": "multiple",
+   "q": "下面哪些单词和「desk」的首字母相同？",
+   "a": [
+    "door",
+    "duck",
+    "dog",
+    "red"
+   ],
+   "correctIndices": [
+    0,
+    1,
+    2
+   ],
+   "difficulty": 2,
+   "tip": "dog、duck、door 的首字母都是 d。",
+   "subject": "英语",
+   "level": "二年级",
+   "bank": "二年级-英语",
+   "language": "en-US"
+  },
+  {
+   "type": "multiple",
+   "q": "下面哪些单词和「desk」的结尾字母相同？",
+   "a": [
+    "duck",
+    "pink",
+    "black",
+    "red"
+   ],
+   "correctIndices": [
+    0,
+    1,
+    2
+   ],
+   "difficulty": 3,
+   "tip": "black、pink、duck 的结尾字母都是 k。",
+   "subject": "英语",
+   "level": "二年级",
+   "bank": "二年级-英语",
+   "language": "en-US"
+  },
+  {
+   "type": "multiple",
+   "q": "下面哪些单词和「desk」的字母个数相同？",
+   "a": [
+    "duck",
+    "blue",
+    "pink",
+    "red"
+   ],
+   "correctIndices": [
+    0,
+    1,
+    2
+   ],
+   "difficulty": 3,
+   "tip": "blue、pink、duck 都由 4 个字母组成。",
+   "subject": "英语",
+   "level": "二年级",
+   "bank": "二年级-英语",
+   "language": "en-US"
+  },
+  {
+   "type": "multiple",
+   "q": "下面哪些单词和「chair」属于同一类（学习用品）？",
+   "a": [
+    "happy",
+    "pencil",
+    "pen",
+    "book"
+   ],
+   "correctIndices": [
+    1,
+    2,
+    3
+   ],
+   "difficulty": 2,
+   "tip": "book、pen、pencil 都属于「学习用品」类。",
+   "subject": "英语",
+   "level": "二年级",
+   "bank": "二年级-英语",
+   "language": "en-US"
+  },
+  {
+   "type": "multiple",
+   "q": "下面哪些单词和「chair」的首字母相同？",
+   "a": [
+    "cat",
+    "cake",
+    "red",
+    "car"
+   ],
+   "correctIndices": [
+    0,
+    1,
+    3
+   ],
+   "difficulty": 2,
+   "tip": "cat、cake、car 的首字母都是 c。",
+   "subject": "英语",
+   "level": "二年级",
+   "bank": "二年级-英语",
+   "language": "en-US"
+  },
+  {
+   "type": "multiple",
+   "q": "下面哪些单词和「chair」的结尾字母相同？",
+   "a": [
+    "red",
+    "four",
+    "mother",
+    "father"
+   ],
+   "correctIndices": [
+    1,
+    2,
+    3
+   ],
+   "difficulty": 3,
+   "tip": "four、mother、father 的结尾字母都是 r。",
+   "subject": "英语",
+   "level": "二年级",
+   "bank": "二年级-英语",
+   "language": "en-US"
+  },
+  {
+   "type": "multiple",
+   "q": "下面哪些单词和「chair」的字母个数相同？",
+   "a": [
+    "white",
+    "black",
+    "green",
+    "red"
+   ],
+   "correctIndices": [
+    0,
+    1,
+    2
+   ],
+   "difficulty": 3,
+   "tip": "green、black、white 都由 5 个字母组成。",
+   "subject": "英语",
+   "level": "二年级",
+   "bank": "二年级-英语",
+   "language": "en-US"
+  },
+  {
+   "type": "multiple",
+   "q": "下面哪些单词和「bread」属于同一类（食物）？",
+   "a": [
+    "apple",
+    "white",
+    "cake",
+    "banana"
+   ],
+   "correctIndices": [
+    0,
+    2,
+    3
+   ],
+   "difficulty": 2,
+   "tip": "apple、banana、cake 都属于「食物」类。",
+   "subject": "英语",
+   "level": "二年级",
+   "bank": "二年级-英语",
+   "language": "en-US"
+  },
+  {
+   "type": "multiple",
+   "q": "下面哪些单词和「bread」的首字母相同？",
+   "a": [
+    "black",
+    "blue",
+    "red",
+    "bird"
+   ],
+   "correctIndices": [
+    0,
+    1,
+    3
+   ],
+   "difficulty": 2,
+   "tip": "blue、black、bird 的首字母都是 b。",
+   "subject": "英语",
+   "level": "二年级",
+   "bank": "二年级-英语",
+   "language": "en-US"
+  },
+  {
+   "type": "multiple",
+   "q": "下面哪些单词和「bread」的结尾字母相同？",
+   "a": [
+    "bird",
+    "blue",
+    "hand",
+    "red"
+   ],
+   "correctIndices": [
+    0,
+    2,
+    3
+   ],
+   "difficulty": 3,
+   "tip": "red、bird、hand 的结尾字母都是 d。",
+   "subject": "英语",
+   "level": "二年级",
+   "bank": "二年级-英语",
+   "language": "en-US"
+  },
+  {
+   "type": "multiple",
+   "q": "下面哪些单词和「bread」的字母个数相同？",
+   "a": [
+    "black",
+    "green",
+    "red",
+    "white"
+   ],
+   "correctIndices": [
+    0,
+    1,
+    3
+   ],
+   "difficulty": 3,
+   "tip": "green、black、white 都由 5 个字母组成。",
+   "subject": "英语",
+   "level": "二年级",
+   "bank": "二年级-英语",
+   "language": "en-US"
+  },
+  {
+   "type": "multiple",
+   "q": "下面哪些单词和「egg」属于同一类（食物）？",
+   "a": [
+    "apple",
+    "cake",
+    "desk",
+    "banana"
+   ],
+   "correctIndices": [
+    0,
+    1,
+    3
+   ],
+   "difficulty": 2,
+   "tip": "apple、banana、cake 都属于「食物」类。",
+   "subject": "英语",
+   "level": "二年级",
+   "bank": "二年级-英语",
+   "language": "en-US"
+  },
+  {
+   "type": "multiple",
+   "q": "下面哪些单词和「egg」的首字母相同？",
+   "a": [
+    "red",
+    "eight",
+    "eleven",
+    "eye"
+   ],
+   "correctIndices": [
+    1,
+    2,
+    3
+   ],
+   "difficulty": 2,
+   "tip": "eight、eleven、eye 的首字母都是 e。",
+   "subject": "英语",
+   "level": "二年级",
+   "bank": "二年级-英语",
+   "language": "en-US"
+  },
+  {
+   "type": "multiple",
+   "q": "下面哪些单词和「egg」的结尾字母相同？",
+   "a": [
+    "pig",
+    "red",
+    "dog",
+    "bag"
+   ],
+   "correctIndices": [
+    0,
+    2,
+    3
+   ],
+   "difficulty": 3,
+   "tip": "dog、pig、bag 的结尾字母都是 g。",
+   "subject": "英语",
+   "level": "二年级",
+   "bank": "二年级-英语",
+   "language": "en-US"
+  },
+  {
+   "type": "multiple",
+   "q": "下面哪些单词和「egg」的字母个数相同？",
+   "a": [
+    "blue",
+    "red",
+    "cat",
+    "dog"
+   ],
+   "correctIndices": [
+    1,
+    2,
+    3
+   ],
+   "difficulty": 3,
+   "tip": "red、cat、dog 都由 3 个字母组成。",
+   "subject": "英语",
+   "level": "二年级",
+   "bank": "二年级-英语",
+   "language": "en-US"
+  },
+  {
+   "type": "multiple",
+   "q": "下面哪些单词和「rice」属于同一类（食物）？",
+   "a": [
+    "cake",
+    "white",
+    "banana",
+    "apple"
+   ],
+   "correctIndices": [
+    0,
+    2,
+    3
+   ],
+   "difficulty": 2,
+   "tip": "apple、banana、cake 都属于「食物」类。",
+   "subject": "英语",
+   "level": "二年级",
+   "bank": "二年级-英语",
+   "language": "en-US"
+  },
+  {
+   "type": "multiple",
+   "q": "下面哪些单词和「rice」的首字母相同？",
+   "a": [
+    "red",
+    "blue",
+    "rabbit",
+    "ruler"
+   ],
+   "correctIndices": [
+    0,
+    2,
+    3
+   ],
+   "difficulty": 2,
+   "tip": "red、rabbit、ruler 的首字母都是 r。",
+   "subject": "英语",
+   "level": "二年级",
+   "bank": "二年级-英语",
+   "language": "en-US"
+  },
+  {
+   "type": "multiple",
+   "q": "下面哪些单词和「rice」的结尾字母相同？",
+   "a": [
+    "blue",
+    "orange",
+    "red",
+    "white"
+   ],
+   "correctIndices": [
+    0,
+    1,
+    3
+   ],
+   "difficulty": 3,
+   "tip": "blue、white、orange 的结尾字母都是 e。",
+   "subject": "英语",
+   "level": "二年级",
+   "bank": "二年级-英语",
+   "language": "en-US"
+  },
+  {
+   "type": "multiple",
+   "q": "下面哪些单词和「rice」的字母个数相同？",
+   "a": [
+    "red",
+    "duck",
+    "pink",
+    "blue"
+   ],
+   "correctIndices": [
+    1,
+    2,
+    3
+   ],
+   "difficulty": 3,
+   "tip": "blue、pink、duck 都由 4 个字母组成。",
+   "subject": "英语",
+   "level": "二年级",
+   "bank": "二年级-英语",
+   "language": "en-US"
+  },
+  {
+   "type": "multiple",
+   "q": "下面哪些单词和「nose」属于同一类（身体部位）？",
+   "a": [
+    "ear",
+    "hand",
+    "hamburger",
+    "eye"
+   ],
+   "correctIndices": [
+    0,
+    1,
+    3
+   ],
+   "difficulty": 2,
+   "tip": "hand、eye、ear 都属于「身体部位」类。",
+   "subject": "英语",
+   "level": "二年级",
+   "bank": "二年级-英语",
+   "language": "en-US"
+  },
+  {
+   "type": "multiple",
+   "q": "下面哪些单词和「nose」的结尾字母相同？",
+   "a": [
+    "orange",
+    "blue",
+    "red",
+    "white"
+   ],
+   "correctIndices": [
+    0,
+    1,
+    3
+   ],
+   "difficulty": 3,
+   "tip": "blue、white、orange 的结尾字母都是 e。",
+   "subject": "英语",
+   "level": "二年级",
+   "bank": "二年级-英语",
+   "language": "en-US"
+  },
+  {
+   "type": "multiple",
+   "q": "下面哪些单词和「nose」的字母个数相同？",
+   "a": [
+    "red",
+    "duck",
+    "pink",
+    "blue"
+   ],
+   "correctIndices": [
+    1,
+    2,
+    3
+   ],
+   "difficulty": 3,
+   "tip": "blue、pink、duck 都由 4 个字母组成。",
+   "subject": "英语",
+   "level": "二年级",
+   "bank": "二年级-英语",
+   "language": "en-US"
+  },
+  {
+   "type": "multiple",
+   "q": "下面哪些单词和「mouth」属于同一类（身体部位）？",
+   "a": [
+    "eye",
+    "ear",
+    "hand",
+    "panda"
+   ],
+   "correctIndices": [
+    0,
+    1,
+    2
+   ],
+   "difficulty": 2,
+   "tip": "hand、eye、ear 都属于「身体部位」类。",
+   "subject": "英语",
+   "level": "二年级",
+   "bank": "二年级-英语",
+   "language": "en-US"
+  },
+  {
+   "type": "multiple",
+   "q": "下面哪些单词和「mouth」的字母个数相同？",
+   "a": [
+    "red",
+    "green",
+    "black",
+    "white"
+   ],
+   "correctIndices": [
+    1,
+    2,
+    3
+   ],
+   "difficulty": 3,
+   "tip": "green、black、white 都由 5 个字母组成。",
+   "subject": "英语",
+   "level": "二年级",
+   "bank": "二年级-英语",
+   "language": "en-US"
+  },
+  {
+   "type": "multiple",
+   "q": "下面哪些单词和「sing」属于同一类（动作）？",
+   "a": [
+    "bread",
+    "play",
+    "run",
+    "jump"
+   ],
+   "correctIndices": [
+    1,
+    2,
+    3
+   ],
+   "difficulty": 2,
+   "tip": "run、jump、play 都属于「动作」类。",
+   "subject": "英语",
+   "level": "二年级",
+   "bank": "二年级-英语",
+   "language": "en-US"
+  },
+  {
+   "type": "multiple",
+   "q": "下面哪些单词和「sing」的首字母相同？",
+   "a": [
+    "red",
+    "sister",
+    "six",
+    "seven"
+   ],
+   "correctIndices": [
+    1,
+    2,
+    3
+   ],
+   "difficulty": 2,
+   "tip": "six、seven、sister 的首字母都是 s。",
+   "subject": "英语",
+   "level": "二年级",
+   "bank": "二年级-英语",
+   "language": "en-US"
+  },
+  {
+   "type": "multiple",
+   "q": "下面哪些单词和「sing」的结尾字母相同？",
+   "a": [
+    "red",
+    "dog",
+    "bag",
+    "pig"
+   ],
+   "correctIndices": [
+    1,
+    2,
+    3
+   ],
+   "difficulty": 3,
+   "tip": "dog、pig、bag 的结尾字母都是 g。",
+   "subject": "英语",
+   "level": "二年级",
+   "bank": "二年级-英语",
+   "language": "en-US"
+  },
+  {
+   "type": "multiple",
+   "q": "下面哪些单词和「sing」的字母个数相同？",
+   "a": [
+    "pink",
+    "red",
+    "duck",
+    "blue"
+   ],
+   "correctIndices": [
+    0,
+    2,
+    3
+   ],
+   "difficulty": 3,
+   "tip": "blue、pink、duck 都由 4 个字母组成。",
+   "subject": "英语",
+   "level": "二年级",
+   "bank": "二年级-英语",
+   "language": "en-US"
+  },
+  {
+   "type": "multiple",
+   "q": "下面哪些单词和「read」属于同一类（动作）？",
+   "a": [
+    "play",
+    "happy",
+    "jump",
+    "run"
+   ],
+   "correctIndices": [
+    0,
+    2,
+    3
+   ],
+   "difficulty": 2,
+   "tip": "run、jump、play 都属于「动作」类。",
+   "subject": "英语",
+   "level": "二年级",
+   "bank": "二年级-英语",
+   "language": "en-US"
+  },
+  {
+   "type": "multiple",
+   "q": "下面哪些单词和「read」的首字母相同？",
+   "a": [
+    "red",
+    "ruler",
+    "blue",
+    "rabbit"
+   ],
+   "correctIndices": [
+    0,
+    1,
+    3
+   ],
+   "difficulty": 2,
+   "tip": "red、rabbit、ruler 的首字母都是 r。",
+   "subject": "英语",
+   "level": "二年级",
+   "bank": "二年级-英语",
+   "language": "en-US"
+  },
+  {
+   "type": "multiple",
+   "q": "下面哪些单词和「read」的结尾字母相同？",
+   "a": [
+    "red",
+    "bread",
+    "bird",
+    "blue"
+   ],
+   "correctIndices": [
+    0,
+    1,
+    2
+   ],
+   "difficulty": 3,
+   "tip": "red、bird、bread 的结尾字母都是 d。",
+   "subject": "英语",
+   "level": "二年级",
+   "bank": "二年级-英语",
+   "language": "en-US"
+  },
+  {
+   "type": "multiple",
+   "q": "下面哪些单词和「read」的字母个数相同？",
+   "a": [
+    "red",
+    "blue",
+    "pink",
+    "duck"
+   ],
+   "correctIndices": [
+    1,
+    2,
+    3
+   ],
+   "difficulty": 3,
+   "tip": "blue、pink、duck 都由 4 个字母组成。",
+   "subject": "英语",
+   "level": "二年级",
+   "bank": "二年级-英语",
+   "language": "en-US"
+  },
+  {
+   "type": "multiple",
+   "q": "下面哪些单词和「tall」属于同一类（形容词）？",
+   "a": [
+    "black",
+    "big",
+    "short",
+    "small"
+   ],
+   "correctIndices": [
+    1,
+    2,
+    3
+   ],
+   "difficulty": 2,
+   "tip": "big、small、short 都属于「形容词」类。",
+   "subject": "英语",
+   "level": "二年级",
+   "bank": "二年级-英语",
+   "language": "en-US"
+  },
+  {
+   "type": "multiple",
+   "q": "下面哪些单词和「tall」的首字母相同？",
+   "a": [
+    "two",
+    "ten",
+    "red",
+    "three"
+   ],
+   "correctIndices": [
+    0,
+    1,
+    3
+   ],
+   "difficulty": 2,
+   "tip": "two、three、ten 的首字母都是 t。",
+   "subject": "英语",
+   "level": "二年级",
+   "bank": "二年级-英语",
+   "language": "en-US"
+  },
+  {
+   "type": "multiple",
+   "q": "下面哪些单词和「tall」的结尾字母相同？",
+   "a": [
+    "small",
+    "pencil",
+    "red",
+    "ball"
+   ],
+   "correctIndices": [
+    0,
+    1,
+    3
+   ],
+   "difficulty": 3,
+   "tip": "pencil、small、ball 的结尾字母都是 l。",
+   "subject": "英语",
+   "level": "二年级",
+   "bank": "二年级-英语",
+   "language": "en-US"
+  },
+  {
+   "type": "multiple",
+   "q": "下面哪些单词和「tall」的字母个数相同？",
+   "a": [
+    "blue",
+    "red",
+    "duck",
+    "pink"
+   ],
+   "correctIndices": [
+    0,
+    2,
+    3
+   ],
+   "difficulty": 3,
+   "tip": "blue、pink、duck 都由 4 个字母组成。",
+   "subject": "英语",
+   "level": "二年级",
+   "bank": "二年级-英语",
+   "language": "en-US"
+  },
+  {
+   "type": "multiple",
+   "q": "下面哪些单词和「short」属于同一类（形容词）？",
+   "a": [
+    "write",
+    "tall",
+    "big",
+    "small"
+   ],
+   "correctIndices": [
+    1,
+    2,
+    3
+   ],
+   "difficulty": 2,
+   "tip": "big、small、tall 都属于「形容词」类。",
+   "subject": "英语",
+   "level": "二年级",
+   "bank": "二年级-英语",
+   "language": "en-US"
+  },
+  {
+   "type": "multiple",
+   "q": "下面哪些单词和「short」的首字母相同？",
+   "a": [
+    "six",
+    "sister",
+    "red",
+    "seven"
+   ],
+   "correctIndices": [
+    0,
+    1,
+    3
+   ],
+   "difficulty": 2,
+   "tip": "six、seven、sister 的首字母都是 s。",
+   "subject": "英语",
+   "level": "二年级",
+   "bank": "二年级-英语",
+   "language": "en-US"
+  },
+  {
+   "type": "multiple",
+   "q": "下面哪些单词和「short」的结尾字母相同？",
+   "a": [
+    "eight",
+    "cat",
+    "rabbit",
+    "red"
+   ],
+   "correctIndices": [
+    0,
+    1,
+    2
+   ],
+   "difficulty": 3,
+   "tip": "cat、rabbit、eight 的结尾字母都是 t。",
+   "subject": "英语",
+   "level": "二年级",
+   "bank": "二年级-英语",
+   "language": "en-US"
+  },
+  {
+   "type": "multiple",
+   "q": "下面哪些单词和「short」的字母个数相同？",
+   "a": [
+    "black",
+    "red",
+    "green",
+    "white"
+   ],
+   "correctIndices": [
+    0,
+    2,
+    3
+   ],
+   "difficulty": 3,
+   "tip": "green、black、white 都由 5 个字母组成。",
+   "subject": "英语",
+   "level": "二年级",
+   "bank": "二年级-英语",
+   "language": "en-US"
+  },
+  {
+   "type": "multiple",
+   "q": "下面哪些单词和「happy」属于同一类（形容词）？",
+   "a": [
+    "small",
+    "tall",
+    "big",
+    "clock"
+   ],
+   "correctIndices": [
+    0,
+    1,
+    2
+   ],
+   "difficulty": 2,
+   "tip": "big、small、tall 都属于「形容词」类。",
+   "subject": "英语",
+   "level": "二年级",
+   "bank": "二年级-英语",
+   "language": "en-US"
+  },
+  {
+   "type": "multiple",
+   "q": "下面哪些单词和「happy」的字母个数相同？",
+   "a": [
+    "red",
+    "white",
+    "black",
+    "green"
+   ],
+   "correctIndices": [
+    1,
+    2,
+    3
+   ],
+   "difficulty": 3,
+   "tip": "green、black、white 都由 5 个字母组成。",
+   "subject": "英语",
+   "level": "二年级",
+   "bank": "二年级-英语",
+   "language": "en-US"
+  },
+  {
+   "type": "multiple",
+   "q": "下面哪些单词和「window」属于同一类（物品）？",
+   "a": [
+    "grandma",
+    "hat",
+    "ball",
+    "door"
+   ],
+   "correctIndices": [
+    1,
+    2,
+    3
+   ],
+   "difficulty": 2,
+   "tip": "door、ball、hat 都属于「物品」类。",
+   "subject": "英语",
+   "level": "二年级",
+   "bank": "二年级-英语",
+   "language": "en-US"
+  },
+  {
+   "type": "multiple",
+   "q": "下面哪些单词和「window」的字母个数相同？",
+   "a": [
+    "yellow",
+    "rabbit",
+    "red",
+    "orange"
+   ],
+   "correctIndices": [
+    0,
+    1,
+    3
+   ],
+   "difficulty": 3,
+   "tip": "yellow、orange、rabbit 都由 6 个字母组成。",
+   "subject": "英语",
+   "level": "二年级",
+   "bank": "二年级-英语",
+   "language": "en-US"
+  },
+  {
+   "type": "multiple",
+   "q": "下面哪些单词和「cup」属于同一类（物品）？",
+   "a": [
+    "ball",
+    "hat",
+    "door",
+    "fifty"
+   ],
+   "correctIndices": [
+    0,
+    1,
+    2
+   ],
+   "difficulty": 2,
+   "tip": "door、ball、hat 都属于「物品」类。",
+   "subject": "英语",
+   "level": "二年级",
+   "bank": "二年级-英语",
+   "language": "en-US"
+  },
+  {
+   "type": "multiple",
+   "q": "下面哪些单词和「cup」的首字母相同？",
+   "a": [
+    "red",
+    "chair",
+    "cat",
+    "cake"
+   ],
+   "correctIndices": [
+    1,
+    2,
+    3
+   ],
+   "difficulty": 2,
+   "tip": "cat、chair、cake 的首字母都是 c。",
+   "subject": "英语",
+   "level": "二年级",
+   "bank": "二年级-英语",
+   "language": "en-US"
+  },
+  {
+   "type": "multiple",
+   "q": "下面哪些单词和「cup」的字母个数相同？",
+   "a": [
+    "dog",
+    "cat",
+    "blue",
+    "red"
+   ],
+   "correctIndices": [
+    0,
+    1,
+    3
+   ],
+   "difficulty": 3,
+   "tip": "red、cat、dog 都由 3 个字母组成。",
+   "subject": "英语",
+   "level": "二年级",
+   "bank": "二年级-英语",
+   "language": "en-US"
+  },
+  {
+   "type": "multiple",
+   "q": "下面哪些单词和「bed」属于同一类（物品）？",
+   "a": [
+    "ball",
+    "hat",
+    "sister",
+    "door"
+   ],
+   "correctIndices": [
+    0,
+    1,
+    3
+   ],
+   "difficulty": 2,
+   "tip": "door、ball、hat 都属于「物品」类。",
+   "subject": "英语",
+   "level": "二年级",
+   "bank": "二年级-英语",
+   "language": "en-US"
+  },
+  {
+   "type": "multiple",
+   "q": "下面哪些单词和「bed」的首字母相同？",
+   "a": [
+    "red",
+    "black",
+    "bird",
+    "blue"
+   ],
+   "correctIndices": [
+    1,
+    2,
+    3
+   ],
+   "difficulty": 2,
+   "tip": "blue、black、bird 的首字母都是 b。",
+   "subject": "英语",
+   "level": "二年级",
+   "bank": "二年级-英语",
+   "language": "en-US"
+  },
+  {
+   "type": "multiple",
+   "q": "下面哪些单词和「bed」的结尾字母相同？",
+   "a": [
+    "bread",
+    "blue",
+    "red",
+    "bird"
+   ],
+   "correctIndices": [
+    0,
+    2,
+    3
+   ],
+   "difficulty": 3,
+   "tip": "red、bird、bread 的结尾字母都是 d。",
+   "subject": "英语",
+   "level": "二年级",
+   "bank": "二年级-英语",
+   "language": "en-US"
+  },
+  {
+   "type": "multiple",
+   "q": "下面哪些单词和「bed」的字母个数相同？",
+   "a": [
+    "dog",
+    "cat",
+    "red",
+    "blue"
+   ],
+   "correctIndices": [
+    0,
+    1,
+    2
+   ],
+   "difficulty": 3,
+   "tip": "red、cat、dog 都由 3 个字母组成。",
+   "subject": "英语",
+   "level": "二年级",
+   "bank": "二年级-英语",
+   "language": "en-US"
+  },
+  {
+   "type": "multiple",
+   "q": "下面哪些单词和「table」属于同一类（物品）？",
+   "a": [
+    "hat",
+    "hot",
+    "door",
+    "ball"
+   ],
+   "correctIndices": [
+    0,
+    2,
+    3
+   ],
+   "difficulty": 2,
+   "tip": "door、ball、hat 都属于「物品」类。",
+   "subject": "英语",
+   "level": "二年级",
+   "bank": "二年级-英语",
+   "language": "en-US"
+  },
+  {
+   "type": "multiple",
+   "q": "下面哪些单词和「table」的首字母相同？",
+   "a": [
+    "ten",
+    "two",
+    "three",
+    "red"
+   ],
+   "correctIndices": [
+    0,
+    1,
+    2
+   ],
+   "difficulty": 2,
+   "tip": "two、three、ten 的首字母都是 t。",
+   "subject": "英语",
+   "level": "二年级",
+   "bank": "二年级-英语",
+   "language": "en-US"
+  },
+  {
+   "type": "multiple",
+   "q": "下面哪些单词和「table」的结尾字母相同？",
+   "a": [
+    "red",
+    "blue",
+    "white",
+    "orange"
+   ],
+   "correctIndices": [
+    1,
+    2,
+    3
+   ],
+   "difficulty": 3,
+   "tip": "blue、white、orange 的结尾字母都是 e。",
+   "subject": "英语",
+   "level": "二年级",
+   "bank": "二年级-英语",
+   "language": "en-US"
+  },
+  {
+   "type": "multiple",
+   "q": "下面哪些单词和「table」的字母个数相同？",
+   "a": [
+    "green",
+    "black",
+    "red",
+    "white"
+   ],
+   "correctIndices": [
+    0,
+    1,
+    3
+   ],
+   "difficulty": 3,
+   "tip": "green、black、white 都由 5 个字母组成。",
+   "subject": "英语",
+   "level": "二年级",
+   "bank": "二年级-英语",
+   "language": "en-US"
+  },
+  {
+   "type": "multiple",
+   "q": "下面哪些单词和「shoe」属于同一类（物品）？",
+   "a": [
+    "hat",
+    "door",
+    "three",
+    "ball"
+   ],
+   "correctIndices": [
+    0,
+    1,
+    3
+   ],
+   "difficulty": 2,
+   "tip": "door、ball、hat 都属于「物品」类。",
+   "subject": "英语",
+   "level": "二年级",
+   "bank": "二年级-英语",
+   "language": "en-US"
+  },
+  {
+   "type": "multiple",
+   "q": "下面哪些单词和「shoe」的首字母相同？",
+   "a": [
+    "seven",
+    "red",
+    "sister",
+    "six"
+   ],
+   "correctIndices": [
+    0,
+    2,
+    3
+   ],
+   "difficulty": 2,
+   "tip": "six、seven、sister 的首字母都是 s。",
+   "subject": "英语",
+   "level": "二年级",
+   "bank": "二年级-英语",
+   "language": "en-US"
+  },
+  {
+   "type": "multiple",
+   "q": "下面哪些单词和「shoe」的结尾字母相同？",
+   "a": [
+    "red",
+    "white",
+    "orange",
+    "blue"
+   ],
+   "correctIndices": [
+    1,
+    2,
+    3
+   ],
+   "difficulty": 3,
+   "tip": "blue、white、orange 的结尾字母都是 e。",
+   "subject": "英语",
+   "level": "二年级",
+   "bank": "二年级-英语",
+   "language": "en-US"
+  },
+  {
+   "type": "multiple",
+   "q": "下面哪些单词和「shoe」的字母个数相同？",
+   "a": [
+    "blue",
+    "duck",
+    "red",
+    "pink"
+   ],
+   "correctIndices": [
+    0,
+    1,
+    3
+   ],
+   "difficulty": 3,
+   "tip": "blue、pink、duck 都由 4 个字母组成。",
+   "subject": "英语",
+   "level": "二年级",
+   "bank": "二年级-英语",
+   "language": "en-US"
+  },
+  {
+   "type": "multiple",
+   "q": "下面哪些单词和「tree」属于同一类（物品）？",
+   "a": [
+    "door",
+    "hat",
+    "ball",
+    "twelve"
+   ],
+   "correctIndices": [
+    0,
+    1,
+    2
+   ],
+   "difficulty": 2,
+   "tip": "door、ball、hat 都属于「物品」类。",
+   "subject": "英语",
+   "level": "二年级",
+   "bank": "二年级-英语",
+   "language": "en-US"
+  },
+  {
+   "type": "multiple",
+   "q": "下面哪些单词和「tree」的首字母相同？",
+   "a": [
+    "three",
+    "ten",
+    "two",
+    "red"
+   ],
+   "correctIndices": [
+    0,
+    1,
+    2
+   ],
+   "difficulty": 2,
+   "tip": "two、three、ten 的首字母都是 t。",
+   "subject": "英语",
+   "level": "二年级",
+   "bank": "二年级-英语",
+   "language": "en-US"
+  },
+  {
+   "type": "multiple",
+   "q": "下面哪些单词和「tree」的结尾字母相同？",
+   "a": [
+    "orange",
+    "red",
+    "white",
+    "blue"
+   ],
+   "correctIndices": [
+    0,
+    2,
+    3
+   ],
+   "difficulty": 3,
+   "tip": "blue、white、orange 的结尾字母都是 e。",
+   "subject": "英语",
+   "level": "二年级",
+   "bank": "二年级-英语",
+   "language": "en-US"
+  },
+  {
+   "type": "multiple",
+   "q": "下面哪些单词和「tree」的字母个数相同？",
+   "a": [
+    "blue",
+    "duck",
+    "red",
+    "pink"
+   ],
+   "correctIndices": [
+    0,
+    1,
+    3
+   ],
+   "difficulty": 3,
+   "tip": "blue、pink、duck 都由 4 个字母组成。",
+   "subject": "英语",
+   "level": "二年级",
+   "bank": "二年级-英语",
+   "language": "en-US"
+  },
+  {
+   "type": "multiple",
+   "q": "下面哪些单词和「flower」属于同一类（物品）？",
+   "a": [
+    "forty",
+    "ball",
+    "hat",
+    "door"
+   ],
+   "correctIndices": [
+    1,
+    2,
+    3
+   ],
+   "difficulty": 2,
+   "tip": "door、ball、hat 都属于「物品」类。",
+   "subject": "英语",
+   "level": "二年级",
+   "bank": "二年级-英语",
+   "language": "en-US"
+  },
+  {
+   "type": "multiple",
+   "q": "下面哪些单词和「flower」的首字母相同？",
+   "a": [
+    "red",
+    "four",
+    "five",
+    "fish"
+   ],
+   "correctIndices": [
+    1,
+    2,
+    3
+   ],
+   "difficulty": 2,
+   "tip": "fish、four、five 的首字母都是 f。",
+   "subject": "英语",
+   "level": "二年级",
+   "bank": "二年级-英语",
+   "language": "en-US"
+  },
+  {
+   "type": "multiple",
+   "q": "下面哪些单词和「flower」的结尾字母相同？",
+   "a": [
+    "mother",
+    "father",
+    "four",
+    "red"
+   ],
+   "correctIndices": [
+    0,
+    1,
+    2
+   ],
+   "difficulty": 3,
+   "tip": "four、mother、father 的结尾字母都是 r。",
+   "subject": "英语",
+   "level": "二年级",
+   "bank": "二年级-英语",
+   "language": "en-US"
+  },
+  {
+   "type": "multiple",
+   "q": "下面哪些单词和「flower」的字母个数相同？",
+   "a": [
+    "red",
+    "yellow",
+    "orange",
+    "rabbit"
+   ],
+   "correctIndices": [
+    1,
+    2,
+    3
+   ],
+   "difficulty": 3,
+   "tip": "yellow、orange、rabbit 都由 6 个字母组成。",
+   "subject": "英语",
+   "level": "二年级",
+   "bank": "二年级-英语",
+   "language": "en-US"
+  },
+  {
+   "type": "multiple",
+   "q": "下面哪些单词和「sun」属于同一类（物品）？",
+   "a": [
+    "door",
+    "ten",
+    "hat",
+    "ball"
+   ],
+   "correctIndices": [
+    0,
+    2,
+    3
+   ],
+   "difficulty": 2,
+   "tip": "door、ball、hat 都属于「物品」类。",
+   "subject": "英语",
+   "level": "二年级",
+   "bank": "二年级-英语",
+   "language": "en-US"
+  },
+  {
+   "type": "boolean",
+   "q": "「orange」的中文意思是「橙色」。",
+   "a": [
+    "正确",
+    "错误"
+   ],
+   "k": 0,
+   "difficulty": 1,
+   "tip": "orange 的意思是「橙色」。",
+   "subject": "英语",
+   "level": "二年级",
+   "bank": "二年级-英语",
+   "language": "en-US"
+  },
+  {
+   "type": "boolean",
+   "q": "单词「orange」的首字母是「g」。",
+   "a": [
+    "正确",
+    "错误"
+   ],
+   "k": 1,
+   "difficulty": 1,
+   "tip": "orange 的首字母是 o。",
+   "subject": "英语",
+   "level": "二年级",
+   "bank": "二年级-英语",
+   "language": "en-US"
+  },
+  {
+   "type": "boolean",
+   "q": "「orange」这个单词由 6 个字母组成。",
+   "a": [
+    "正确",
+    "错误"
+   ],
+   "k": 0,
+   "difficulty": 2,
+   "tip": "orange 由 6 个字母组成。",
+   "subject": "英语",
+   "level": "二年级",
+   "bank": "二年级-英语",
+   "language": "en-US"
+  },
+  {
+   "type": "boolean",
+   "q": "「pink」的中文意思是「大的」。",
+   "a": [
+    "正确",
+    "错误"
+   ],
+   "k": 1,
+   "difficulty": 1,
+   "tip": "pink 的意思是「粉色」，不是「大的」。",
+   "subject": "英语",
+   "level": "二年级",
+   "bank": "二年级-英语",
+   "language": "en-US"
+  },
+  {
+   "type": "boolean",
+   "q": "单词「pink」的首字母是「p」。",
+   "a": [
+    "正确",
+    "错误"
+   ],
+   "k": 0,
+   "difficulty": 1,
+   "tip": "pink 的首字母是 p。",
+   "subject": "英语",
+   "level": "二年级",
+   "bank": "二年级-英语",
+   "language": "en-US"
+  },
+  {
+   "type": "boolean",
+   "q": "「pink」这个单词由 5 个字母组成。",
+   "a": [
+    "正确",
+    "错误"
+   ],
+   "k": 1,
+   "difficulty": 2,
+   "tip": "pink 由 4 个字母组成。",
+   "subject": "英语",
+   "level": "二年级",
+   "bank": "二年级-英语",
+   "language": "en-US"
+  },
+  {
+   "type": "boolean",
+   "q": "「panda」的中文意思是「熊猫」。",
+   "a": [
+    "正确",
+    "错误"
+   ],
+   "k": 0,
+   "difficulty": 1,
+   "tip": "panda 的意思是「熊猫」。",
+   "subject": "英语",
+   "level": "二年级",
+   "bank": "二年级-英语",
+   "language": "en-US"
+  },
+  {
+   "type": "boolean",
+   "q": "单词「panda」的首字母是「u」。",
+   "a": [
+    "正确",
+    "错误"
+   ],
+   "k": 1,
+   "difficulty": 1,
+   "tip": "panda 的首字母是 p。",
+   "subject": "英语",
+   "level": "二年级",
+   "bank": "二年级-英语",
+   "language": "en-US"
+  },
+  {
+   "type": "boolean",
+   "q": "「panda」这个单词由 5 个字母组成。",
+   "a": [
+    "正确",
+    "错误"
+   ],
+   "k": 0,
+   "difficulty": 2,
+   "tip": "panda 由 5 个字母组成。",
+   "subject": "英语",
+   "level": "二年级",
+   "bank": "二年级-英语",
+   "language": "en-US"
+  },
+  {
+   "type": "boolean",
+   "q": "「a panda」这个短语的冠词使用正确。",
+   "a": [
+    "正确",
+    "错误"
+   ],
+   "k": 0,
+   "difficulty": 2,
+   "tip": "panda 前要用 a。",
+   "subject": "英语",
+   "level": "二年级",
+   "bank": "二年级-英语",
+   "language": "en-US"
+  },
+  {
+   "type": "boolean",
+   "q": "「panda」的复数形式是「pandas」。",
+   "a": [
+    "正确",
+    "错误"
+   ],
+   "k": 0,
+   "difficulty": 2,
+   "tip": "panda 的复数形式是 pandas。",
+   "subject": "英语",
+   "level": "二年级",
+   "bank": "二年级-英语",
+   "language": "en-US"
+  },
+  {
+   "type": "boolean",
+   "q": "「rabbit」的中文意思是「杯子」。",
+   "a": [
+    "正确",
+    "错误"
+   ],
+   "k": 1,
+   "difficulty": 1,
+   "tip": "rabbit 的意思是「兔子」，不是「杯子」。",
+   "subject": "英语",
+   "level": "二年级",
+   "bank": "二年级-英语",
+   "language": "en-US"
+  },
+  {
+   "type": "boolean",
+   "q": "单词「rabbit」的首字母是「r」。",
+   "a": [
+    "正确",
+    "错误"
+   ],
+   "k": 0,
+   "difficulty": 1,
+   "tip": "rabbit 的首字母是 r。",
+   "subject": "英语",
+   "level": "二年级",
+   "bank": "二年级-英语",
+   "language": "en-US"
+  },
+  {
+   "type": "boolean",
+   "q": "「rabbit」这个单词由 7 个字母组成。",
+   "a": [
+    "正确",
+    "错误"
+   ],
+   "k": 1,
+   "difficulty": 2,
+   "tip": "rabbit 由 6 个字母组成。",
+   "subject": "英语",
+   "level": "二年级",
+   "bank": "二年级-英语",
+   "language": "en-US"
+  },
+  {
+   "type": "boolean",
+   "q": "「an rabbit」这个短语的冠词使用正确。",
+   "a": [
+    "正确",
+    "错误"
+   ],
+   "k": 1,
+   "difficulty": 2,
+   "tip": "rabbit 前要用 a。",
+   "subject": "英语",
+   "level": "二年级",
+   "bank": "二年级-英语",
+   "language": "en-US"
+  },
+  {
+   "type": "boolean",
+   "q": "「rabbit」的复数形式是「rabbites」。",
+   "a": [
+    "正确",
+    "错误"
+   ],
+   "k": 1,
+   "difficulty": 2,
+   "tip": "rabbit 的复数形式是 rabbits。",
+   "subject": "英语",
+   "level": "二年级",
+   "bank": "二年级-英语",
+   "language": "en-US"
+  },
+  {
+   "type": "boolean",
+   "q": "「eleven」的中文意思是「十一」。",
+   "a": [
+    "正确",
+    "错误"
+   ],
+   "k": 0,
+   "difficulty": 1,
+   "tip": "eleven 的意思是「十一」。",
+   "subject": "英语",
+   "level": "二年级",
+   "bank": "二年级-英语",
+   "language": "en-US"
+  },
+  {
+   "type": "boolean",
+   "q": "单词「eleven」的首字母是「p」。",
+   "a": [
+    "正确",
+    "错误"
+   ],
+   "k": 1,
+   "difficulty": 1,
+   "tip": "eleven 的首字母是 e。",
+   "subject": "英语",
+   "level": "二年级",
+   "bank": "二年级-英语",
+   "language": "en-US"
+  },
+  {
+   "type": "boolean",
+   "q": "「eleven」这个单词由 6 个字母组成。",
+   "a": [
+    "正确",
+    "错误"
+   ],
+   "k": 0,
+   "difficulty": 2,
+   "tip": "eleven 由 6 个字母组成。",
+   "subject": "英语",
+   "level": "二年级",
+   "bank": "二年级-英语",
+   "language": "en-US"
+  },
+  {
+   "type": "boolean",
+   "q": "「twelve」的中文意思是「书包」。",
+   "a": [
+    "正确",
+    "错误"
+   ],
+   "k": 1,
+   "difficulty": 1,
+   "tip": "twelve 的意思是「十二」，不是「书包」。",
+   "subject": "英语",
+   "level": "二年级",
+   "bank": "二年级-英语",
+   "language": "en-US"
+  },
+  {
+   "type": "boolean",
+   "q": "单词「twelve」的首字母是「t」。",
+   "a": [
+    "正确",
+    "错误"
+   ],
+   "k": 0,
+   "difficulty": 1,
+   "tip": "twelve 的首字母是 t。",
+   "subject": "英语",
+   "level": "二年级",
+   "bank": "二年级-英语",
+   "language": "en-US"
+  },
+  {
+   "type": "boolean",
+   "q": "「twelve」这个单词由 7 个字母组成。",
+   "a": [
+    "正确",
+    "错误"
+   ],
+   "k": 1,
+   "difficulty": 2,
+   "tip": "twelve 由 6 个字母组成。",
+   "subject": "英语",
+   "level": "二年级",
+   "bank": "二年级-英语",
+   "language": "en-US"
+  },
+  {
+   "type": "boolean",
+   "q": "「grandma」的中文意思是「奶奶」。",
+   "a": [
+    "正确",
+    "错误"
+   ],
+   "k": 0,
+   "difficulty": 1,
+   "tip": "grandma 的意思是「奶奶」。",
+   "subject": "英语",
+   "level": "二年级",
+   "bank": "二年级-英语",
+   "language": "en-US"
+  },
+  {
+   "type": "boolean",
+   "q": "单词「grandma」的首字母是「h」。",
+   "a": [
+    "正确",
+    "错误"
+   ],
+   "k": 1,
+   "difficulty": 1,
+   "tip": "grandma 的首字母是 g。",
+   "subject": "英语",
+   "level": "二年级",
+   "bank": "二年级-英语",
+   "language": "en-US"
+  },
+  {
+   "type": "boolean",
+   "q": "「grandma」这个单词由 7 个字母组成。",
+   "a": [
+    "正确",
+    "错误"
+   ],
+   "k": 0,
+   "difficulty": 2,
+   "tip": "grandma 由 7 个字母组成。",
+   "subject": "英语",
+   "level": "二年级",
+   "bank": "二年级-英语",
+   "language": "en-US"
+  },
+  {
+   "type": "boolean",
+   "q": "「a grandma」这个短语的冠词使用正确。",
+   "a": [
+    "正确",
+    "错误"
+   ],
+   "k": 0,
+   "difficulty": 2,
+   "tip": "grandma 前要用 a。",
+   "subject": "英语",
+   "level": "二年级",
+   "bank": "二年级-英语",
+   "language": "en-US"
+  },
+  {
+   "type": "boolean",
+   "q": "「grandma」的复数形式是「grandmas」。",
+   "a": [
+    "正确",
+    "错误"
+   ],
+   "k": 0,
+   "difficulty": 2,
+   "tip": "grandma 的复数形式是 grandmas。",
+   "subject": "英语",
+   "level": "二年级",
+   "bank": "二年级-英语",
+   "language": "en-US"
+  },
+  {
+   "type": "boolean",
+   "q": "「grandpa」的中文意思是「鸟」。",
+   "a": [
+    "正确",
+    "错误"
+   ],
+   "k": 1,
+   "difficulty": 1,
+   "tip": "grandpa 的意思是「爷爷」，不是「鸟」。",
+   "subject": "英语",
+   "level": "二年级",
+   "bank": "二年级-英语",
+   "language": "en-US"
+  },
+  {
+   "type": "boolean",
+   "q": "单词「grandpa」的首字母是「g」。",
+   "a": [
+    "正确",
+    "错误"
+   ],
+   "k": 0,
+   "difficulty": 1,
+   "tip": "grandpa 的首字母是 g。",
+   "subject": "英语",
+   "level": "二年级",
+   "bank": "二年级-英语",
+   "language": "en-US"
+  },
+  {
+   "type": "boolean",
+   "q": "「grandpa」这个单词由 8 个字母组成。",
+   "a": [
+    "正确",
+    "错误"
+   ],
+   "k": 1,
+   "difficulty": 2,
+   "tip": "grandpa 由 7 个字母组成。",
+   "subject": "英语",
+   "level": "二年级",
+   "bank": "二年级-英语",
+   "language": "en-US"
+  },
+  {
+   "type": "boolean",
+   "q": "「an grandpa」这个短语的冠词使用正确。",
+   "a": [
+    "正确",
+    "错误"
+   ],
+   "k": 1,
+   "difficulty": 2,
+   "tip": "grandpa 前要用 a。",
+   "subject": "英语",
+   "level": "二年级",
+   "bank": "二年级-英语",
+   "language": "en-US"
+  },
+  {
+   "type": "boolean",
+   "q": "「grandpa」的复数形式是「grandpaes」。",
+   "a": [
+    "正确",
+    "错误"
+   ],
+   "k": 1,
+   "difficulty": 2,
+   "tip": "grandpa 的复数形式是 grandpas。",
+   "subject": "英语",
+   "level": "二年级",
+   "bank": "二年级-英语",
+   "language": "en-US"
+  },
+  {
+   "type": "boolean",
+   "q": "「ruler」的中文意思是「尺子」。",
+   "a": [
+    "正确",
+    "错误"
+   ],
+   "k": 0,
+   "difficulty": 1,
+   "tip": "ruler 的意思是「尺子」。",
+   "subject": "英语",
+   "level": "二年级",
+   "bank": "二年级-英语",
+   "language": "en-US"
+  },
+  {
+   "type": "boolean",
+   "q": "单词「ruler」的首字母是「o」。",
+   "a": [
+    "正确",
+    "错误"
+   ],
+   "k": 1,
+   "difficulty": 1,
+   "tip": "ruler 的首字母是 r。",
+   "subject": "英语",
+   "level": "二年级",
+   "bank": "二年级-英语",
+   "language": "en-US"
+  },
+  {
+   "type": "boolean",
+   "q": "「ruler」这个单词由 5 个字母组成。",
+   "a": [
+    "正确",
+    "错误"
+   ],
+   "k": 0,
+   "difficulty": 2,
+   "tip": "ruler 由 5 个字母组成。",
+   "subject": "英语",
+   "level": "二年级",
+   "bank": "二年级-英语",
+   "language": "en-US"
+  },
+  {
+   "type": "boolean",
+   "q": "「a ruler」这个短语的冠词使用正确。",
+   "a": [
+    "正确",
+    "错误"
+   ],
+   "k": 0,
+   "difficulty": 2,
+   "tip": "ruler 前要用 a。",
+   "subject": "英语",
+   "level": "二年级",
+   "bank": "二年级-英语",
+   "language": "en-US"
+  },
+  {
+   "type": "boolean",
+   "q": "「ruler」的复数形式是「rulers」。",
+   "a": [
+    "正确",
+    "错误"
+   ],
+   "k": 0,
+   "difficulty": 2,
+   "tip": "ruler 的复数形式是 rulers。",
+   "subject": "英语",
+   "level": "二年级",
+   "bank": "二年级-英语",
+   "language": "en-US"
+  },
+  {
+   "type": "boolean",
+   "q": "「desk」的中文意思是「三」。",
+   "a": [
+    "正确",
+    "错误"
+   ],
+   "k": 1,
+   "difficulty": 1,
+   "tip": "desk 的意思是「课桌」，不是「三」。",
+   "subject": "英语",
+   "level": "二年级",
+   "bank": "二年级-英语",
+   "language": "en-US"
+  },
+  {
+   "type": "boolean",
+   "q": "单词「desk」的首字母是「d」。",
+   "a": [
+    "正确",
+    "错误"
+   ],
+   "k": 0,
+   "difficulty": 1,
+   "tip": "desk 的首字母是 d。",
+   "subject": "英语",
+   "level": "二年级",
+   "bank": "二年级-英语",
+   "language": "en-US"
+  },
+  {
+   "type": "boolean",
+   "q": "「desk」这个单词由 5 个字母组成。",
+   "a": [
+    "正确",
+    "错误"
+   ],
+   "k": 1,
+   "difficulty": 2,
+   "tip": "desk 由 4 个字母组成。",
+   "subject": "英语",
+   "level": "二年级",
+   "bank": "二年级-英语",
+   "language": "en-US"
+  },
+  {
+   "type": "boolean",
+   "q": "「an desk」这个短语的冠词使用正确。",
+   "a": [
+    "正确",
+    "错误"
+   ],
+   "k": 1,
+   "difficulty": 2,
+   "tip": "desk 前要用 a。",
+   "subject": "英语",
+   "level": "二年级",
+   "bank": "二年级-英语",
+   "language": "en-US"
+  },
+  {
+   "type": "boolean",
+   "q": "「desk」的复数形式是「deskes」。",
+   "a": [
+    "正确",
+    "错误"
+   ],
+   "k": 1,
+   "difficulty": 2,
+   "tip": "desk 的复数形式是 desks。",
+   "subject": "英语",
+   "level": "二年级",
+   "bank": "二年级-英语",
+   "language": "en-US"
+  },
+  {
+   "type": "boolean",
+   "q": "「chair」的中文意思是「椅子」。",
+   "a": [
+    "正确",
+    "错误"
+   ],
+   "k": 0,
+   "difficulty": 1,
+   "tip": "chair 的意思是「椅子」。",
+   "subject": "英语",
+   "level": "二年级",
+   "bank": "二年级-英语",
+   "language": "en-US"
+  },
+  {
+   "type": "boolean",
+   "q": "单词「chair」的首字母是「n」。",
+   "a": [
+    "正确",
+    "错误"
+   ],
+   "k": 1,
+   "difficulty": 1,
+   "tip": "chair 的首字母是 c。",
+   "subject": "英语",
+   "level": "二年级",
+   "bank": "二年级-英语",
+   "language": "en-US"
+  },
+  {
+   "type": "boolean",
+   "q": "「chair」这个单词由 5 个字母组成。",
+   "a": [
+    "正确",
+    "错误"
+   ],
+   "k": 0,
+   "difficulty": 2,
+   "tip": "chair 由 5 个字母组成。",
+   "subject": "英语",
+   "level": "二年级",
+   "bank": "二年级-英语",
+   "language": "en-US"
+  },
+  {
+   "type": "boolean",
+   "q": "「a chair」这个短语的冠词使用正确。",
+   "a": [
+    "正确",
+    "错误"
+   ],
+   "k": 0,
+   "difficulty": 2,
+   "tip": "chair 前要用 a。",
+   "subject": "英语",
+   "level": "二年级",
+   "bank": "二年级-英语",
+   "language": "en-US"
+  },
+  {
+   "type": "boolean",
+   "q": "「chair」的复数形式是「chairs」。",
+   "a": [
+    "正确",
+    "错误"
+   ],
+   "k": 0,
+   "difficulty": 2,
+   "tip": "chair 的复数形式是 chairs。",
+   "subject": "英语",
+   "level": "二年级",
+   "bank": "二年级-英语",
+   "language": "en-US"
+  },
+  {
+   "type": "boolean",
+   "q": "「bread」的中文意思是「爷爷」。",
+   "a": [
+    "正确",
+    "错误"
+   ],
+   "k": 1,
+   "difficulty": 1,
+   "tip": "bread 的意思是「面包」，不是「爷爷」。",
+   "subject": "英语",
+   "level": "二年级",
+   "bank": "二年级-英语",
+   "language": "en-US"
+  },
+  {
+   "type": "boolean",
+   "q": "单词「bread」的首字母是「b」。",
+   "a": [
+    "正确",
+    "错误"
+   ],
+   "k": 0,
+   "difficulty": 1,
+   "tip": "bread 的首字母是 b。",
+   "subject": "英语",
+   "level": "二年级",
+   "bank": "二年级-英语",
+   "language": "en-US"
+  },
+  {
+   "type": "boolean",
+   "q": "「bread」这个单词由 6 个字母组成。",
+   "a": [
+    "正确",
+    "错误"
+   ],
+   "k": 1,
+   "difficulty": 2,
+   "tip": "bread 由 5 个字母组成。",
+   "subject": "英语",
+   "level": "二年级",
+   "bank": "二年级-英语",
+   "language": "en-US"
+  },
+  {
+   "type": "boolean",
+   "q": "「egg」的中文意思是「鸡蛋」。",
+   "a": [
+    "正确",
+    "错误"
+   ],
+   "k": 0,
+   "difficulty": 1,
+   "tip": "egg 的意思是「鸡蛋」。",
+   "subject": "英语",
+   "level": "二年级",
+   "bank": "二年级-英语",
+   "language": "en-US"
+  },
+  {
+   "type": "boolean",
+   "q": "单词「egg」的首字母是「g」。",
+   "a": [
+    "正确",
+    "错误"
+   ],
+   "k": 1,
+   "difficulty": 1,
+   "tip": "egg 的首字母是 e。",
+   "subject": "英语",
+   "level": "二年级",
+   "bank": "二年级-英语",
+   "language": "en-US"
+  },
+  {
+   "type": "boolean",
+   "q": "「egg」这个单词由 3 个字母组成。",
+   "a": [
+    "正确",
+    "错误"
+   ],
+   "k": 0,
+   "difficulty": 2,
+   "tip": "egg 由 3 个字母组成。",
+   "subject": "英语",
+   "level": "二年级",
+   "bank": "二年级-英语",
+   "language": "en-US"
+  },
+  {
+   "type": "boolean",
+   "q": "「an egg」这个短语的冠词使用正确。",
+   "a": [
+    "正确",
+    "错误"
+   ],
+   "k": 0,
+   "difficulty": 2,
+   "tip": "egg 前要用 an。",
+   "subject": "英语",
+   "level": "二年级",
+   "bank": "二年级-英语",
+   "language": "en-US"
+  },
+  {
+   "type": "boolean",
+   "q": "「egg」的复数形式是「eggs」。",
+   "a": [
+    "正确",
+    "错误"
+   ],
+   "k": 0,
+   "difficulty": 2,
+   "tip": "egg 的复数形式是 eggs。",
+   "subject": "英语",
+   "level": "二年级",
+   "bank": "二年级-英语",
+   "language": "en-US"
+  },
+  {
+   "type": "boolean",
+   "q": "「rice」的中文意思是「粉色」。",
+   "a": [
+    "正确",
+    "错误"
+   ],
+   "k": 1,
+   "difficulty": 1,
+   "tip": "rice 的意思是「米饭」，不是「粉色」。",
+   "subject": "英语",
+   "level": "二年级",
+   "bank": "二年级-英语",
+   "language": "en-US"
+  },
+  {
+   "type": "boolean",
+   "q": "单词「rice」的首字母是「r」。",
+   "a": [
+    "正确",
+    "错误"
+   ],
+   "k": 0,
+   "difficulty": 1,
+   "tip": "rice 的首字母是 r。",
+   "subject": "英语",
+   "level": "二年级",
+   "bank": "二年级-英语",
+   "language": "en-US"
+  },
+  {
+   "type": "boolean",
+   "q": "「rice」这个单词由 5 个字母组成。",
+   "a": [
+    "正确",
+    "错误"
+   ],
+   "k": 1,
+   "difficulty": 2,
+   "tip": "rice 由 4 个字母组成。",
+   "subject": "英语",
+   "level": "二年级",
+   "bank": "二年级-英语",
+   "language": "en-US"
+  },
+  {
+   "type": "boolean",
+   "q": "「nose」的中文意思是「鼻子」。",
+   "a": [
+    "正确",
+    "错误"
+   ],
+   "k": 0,
+   "difficulty": 1,
+   "tip": "nose 的意思是「鼻子」。",
+   "subject": "英语",
+   "level": "二年级",
+   "bank": "二年级-英语",
+   "language": "en-US"
+  },
+  {
+   "type": "boolean",
+   "q": "单词「nose」的首字母是「v」。",
+   "a": [
+    "正确",
+    "错误"
+   ],
+   "k": 1,
+   "difficulty": 1,
+   "tip": "nose 的首字母是 n。",
+   "subject": "英语",
+   "level": "二年级",
+   "bank": "二年级-英语",
+   "language": "en-US"
+  },
+  {
+   "type": "boolean",
+   "q": "「nose」这个单词由 4 个字母组成。",
+   "a": [
+    "正确",
+    "错误"
+   ],
+   "k": 0,
+   "difficulty": 2,
+   "tip": "nose 由 4 个字母组成。",
+   "subject": "英语",
+   "level": "二年级",
+   "bank": "二年级-英语",
+   "language": "en-US"
+  },
+  {
+   "type": "boolean",
+   "q": "「a nose」这个短语的冠词使用正确。",
+   "a": [
+    "正确",
+    "错误"
+   ],
+   "k": 0,
+   "difficulty": 2,
+   "tip": "nose 前要用 a。",
+   "subject": "英语",
+   "level": "二年级",
+   "bank": "二年级-英语",
+   "language": "en-US"
+  },
+  {
+   "type": "boolean",
+   "q": "「nose」的复数形式是「noses」。",
+   "a": [
+    "正确",
+    "错误"
+   ],
+   "k": 0,
+   "difficulty": 2,
+   "tip": "nose 的复数形式是 noses。",
+   "subject": "英语",
+   "level": "二年级",
+   "bank": "二年级-英语",
+   "language": "en-US"
+  },
+  {
+   "type": "boolean",
+   "q": "「mouth」的中文意思是「门」。",
+   "a": [
+    "正确",
+    "错误"
+   ],
+   "k": 1,
+   "difficulty": 1,
+   "tip": "mouth 的意思是「嘴」，不是「门」。",
+   "subject": "英语",
+   "level": "二年级",
+   "bank": "二年级-英语",
+   "language": "en-US"
+  },
+  {
+   "type": "boolean",
+   "q": "单词「mouth」的首字母是「m」。",
+   "a": [
+    "正确",
+    "错误"
+   ],
+   "k": 0,
+   "difficulty": 1,
+   "tip": "mouth 的首字母是 m。",
+   "subject": "英语",
+   "level": "二年级",
+   "bank": "二年级-英语",
+   "language": "en-US"
+  },
+  {
+   "type": "boolean",
+   "q": "「mouth」这个单词由 6 个字母组成。",
+   "a": [
+    "正确",
+    "错误"
+   ],
+   "k": 1,
+   "difficulty": 2,
+   "tip": "mouth 由 5 个字母组成。",
+   "subject": "英语",
+   "level": "二年级",
+   "bank": "二年级-英语",
+   "language": "en-US"
+  },
+  {
+   "type": "boolean",
+   "q": "「an mouth」这个短语的冠词使用正确。",
+   "a": [
+    "正确",
+    "错误"
+   ],
+   "k": 1,
+   "difficulty": 2,
+   "tip": "mouth 前要用 a。",
+   "subject": "英语",
+   "level": "二年级",
+   "bank": "二年级-英语",
+   "language": "en-US"
+  },
+  {
+   "type": "boolean",
+   "q": "「mouth」的复数形式是「mouthes」。",
+   "a": [
+    "正确",
+    "错误"
+   ],
+   "k": 1,
+   "difficulty": 2,
+   "tip": "mouth 的复数形式是 mouths。",
+   "subject": "英语",
+   "level": "二年级",
+   "bank": "二年级-英语",
+   "language": "en-US"
+  },
+  {
+   "type": "boolean",
+   "q": "「sing」的中文意思是「唱歌」。",
+   "a": [
+    "正确",
+    "错误"
+   ],
+   "k": 0,
+   "difficulty": 1,
+   "tip": "sing 的意思是「唱歌」。",
+   "subject": "英语",
+   "level": "二年级",
+   "bank": "二年级-英语",
+   "language": "en-US"
+  },
+  {
+   "type": "boolean",
+   "q": "单词「sing」的首字母是「w」。",
+   "a": [
+    "正确",
+    "错误"
+   ],
+   "k": 1,
+   "difficulty": 1,
+   "tip": "sing 的首字母是 s。",
+   "subject": "英语",
+   "level": "二年级",
+   "bank": "二年级-英语",
+   "language": "en-US"
+  },
+  {
+   "type": "boolean",
+   "q": "「sing」这个单词由 4 个字母组成。",
+   "a": [
+    "正确",
+    "错误"
+   ],
+   "k": 0,
+   "difficulty": 2,
+   "tip": "sing 由 4 个字母组成。",
+   "subject": "英语",
+   "level": "二年级",
+   "bank": "二年级-英语",
+   "language": "en-US"
+  },
+  {
+   "type": "boolean",
+   "q": "「read」的中文意思是「二」。",
+   "a": [
+    "正确",
+    "错误"
+   ],
+   "k": 1,
+   "difficulty": 1,
+   "tip": "read 的意思是「读」，不是「二」。",
+   "subject": "英语",
+   "level": "二年级",
+   "bank": "二年级-英语",
+   "language": "en-US"
+  },
+  {
+   "type": "boolean",
+   "q": "单词「read」的首字母是「r」。",
+   "a": [
+    "正确",
+    "错误"
+   ],
+   "k": 0,
+   "difficulty": 1,
+   "tip": "read 的首字母是 r。",
+   "subject": "英语",
+   "level": "二年级",
+   "bank": "二年级-英语",
+   "language": "en-US"
+  },
+  {
+   "type": "boolean",
+   "q": "「read」这个单词由 5 个字母组成。",
+   "a": [
+    "正确",
+    "错误"
+   ],
+   "k": 1,
+   "difficulty": 2,
+   "tip": "read 由 4 个字母组成。",
+   "subject": "英语",
+   "level": "二年级",
+   "bank": "二年级-英语",
+   "language": "en-US"
+  },
+  {
+   "type": "boolean",
+   "q": "「tall」的中文意思是「兔子」。",
+   "a": [
+    "正确",
+    "错误"
+   ],
+   "k": 1,
+   "difficulty": 1,
+   "tip": "tall 的意思是「高的」，不是「兔子」。",
+   "subject": "英语",
+   "level": "二年级",
+   "bank": "二年级-英语",
+   "language": "en-US"
+  },
+  {
+   "type": "boolean",
+   "q": "单词「tall」的首字母是「t」。",
+   "a": [
+    "正确",
+    "错误"
+   ],
+   "k": 0,
+   "difficulty": 1,
+   "tip": "tall 的首字母是 t。",
+   "subject": "英语",
+   "level": "二年级",
+   "bank": "二年级-英语",
+   "language": "en-US"
+  },
+  {
+   "type": "boolean",
+   "q": "「tall」这个单词由 5 个字母组成。",
+   "a": [
+    "正确",
+    "错误"
+   ],
+   "k": 1,
+   "difficulty": 2,
+   "tip": "tall 由 4 个字母组成。",
+   "subject": "英语",
+   "level": "二年级",
+   "bank": "二年级-英语",
+   "language": "en-US"
+  },
+  {
+   "type": "boolean",
+   "q": "「short」的中文意思是「矮的」。",
+   "a": [
+    "正确",
+    "错误"
+   ],
+   "k": 0,
+   "difficulty": 1,
+   "tip": "short 的意思是「矮的」。",
+   "subject": "英语",
+   "level": "二年级",
+   "bank": "二年级-英语",
+   "language": "en-US"
+  },
+  {
+   "type": "boolean",
+   "q": "单词「short」的首字母是「q」。",
+   "a": [
+    "正确",
+    "错误"
+   ],
+   "k": 1,
+   "difficulty": 1,
+   "tip": "short 的首字母是 s。",
+   "subject": "英语",
+   "level": "二年级",
+   "bank": "二年级-英语",
+   "language": "en-US"
+  },
+  {
+   "type": "boolean",
+   "q": "「short」这个单词由 5 个字母组成。",
+   "a": [
+    "正确",
+    "错误"
+   ],
+   "k": 0,
+   "difficulty": 2,
+   "tip": "short 由 5 个字母组成。",
+   "subject": "英语",
+   "level": "二年级",
+   "bank": "二年级-英语",
+   "language": "en-US"
+  },
+  {
+   "type": "boolean",
+   "q": "「happy」的中文意思是「黑色」。",
+   "a": [
+    "正确",
+    "错误"
+   ],
+   "k": 1,
+   "difficulty": 1,
+   "tip": "happy 的意思是「高兴的」，不是「黑色」。",
+   "subject": "英语",
+   "level": "二年级",
+   "bank": "二年级-英语",
+   "language": "en-US"
+  },
+  {
+   "type": "boolean",
+   "q": "单词「happy」的首字母是「h」。",
+   "a": [
+    "正确",
+    "错误"
+   ],
+   "k": 0,
+   "difficulty": 1,
+   "tip": "happy 的首字母是 h。",
+   "subject": "英语",
+   "level": "二年级",
+   "bank": "二年级-英语",
+   "language": "en-US"
+  },
+  {
+   "type": "boolean",
+   "q": "「happy」这个单词由 6 个字母组成。",
+   "a": [
+    "正确",
+    "错误"
+   ],
+   "k": 1,
+   "difficulty": 2,
+   "tip": "happy 由 5 个字母组成。",
+   "subject": "英语",
+   "level": "二年级",
+   "bank": "二年级-英语",
+   "language": "en-US"
+  },
+  {
+   "type": "boolean",
+   "q": "「window」的中文意思是「兔子」。",
+   "a": [
+    "正确",
+    "错误"
+   ],
+   "k": 1,
+   "difficulty": 1,
+   "tip": "window 的意思是「窗户」，不是「兔子」。",
+   "subject": "英语",
+   "level": "二年级",
+   "bank": "二年级-英语",
+   "language": "en-US"
+  },
+  {
+   "type": "boolean",
+   "q": "单词「window」的首字母是「w」。",
+   "a": [
+    "正确",
+    "错误"
+   ],
+   "k": 0,
+   "difficulty": 1,
+   "tip": "window 的首字母是 w。",
+   "subject": "英语",
+   "level": "二年级",
+   "bank": "二年级-英语",
+   "language": "en-US"
+  },
+  {
+   "type": "boolean",
+   "q": "「window」这个单词由 7 个字母组成。",
+   "a": [
+    "正确",
+    "错误"
+   ],
+   "k": 1,
+   "difficulty": 2,
+   "tip": "window 由 6 个字母组成。",
+   "subject": "英语",
+   "level": "二年级",
+   "bank": "二年级-英语",
+   "language": "en-US"
+  },
+  {
+   "type": "boolean",
+   "q": "「an window」这个短语的冠词使用正确。",
+   "a": [
+    "正确",
+    "错误"
+   ],
+   "k": 1,
+   "difficulty": 2,
+   "tip": "window 前要用 a。",
+   "subject": "英语",
+   "level": "二年级",
+   "bank": "二年级-英语",
+   "language": "en-US"
+  },
+  {
+   "type": "boolean",
+   "q": "「window」的复数形式是「windowes」。",
+   "a": [
+    "正确",
+    "错误"
+   ],
+   "k": 1,
+   "difficulty": 2,
+   "tip": "window 的复数形式是 windows。",
+   "subject": "英语",
+   "level": "二年级",
+   "bank": "二年级-英语",
+   "language": "en-US"
+  },
+  {
+   "type": "boolean",
+   "q": "「cup」的中文意思是「杯子」。",
+   "a": [
+    "正确",
+    "错误"
+   ],
+   "k": 0,
+   "difficulty": 1,
+   "tip": "cup 的意思是「杯子」。",
+   "subject": "英语",
+   "level": "二年级",
+   "bank": "二年级-英语",
+   "language": "en-US"
+  },
+  {
+   "type": "boolean",
+   "q": "单词「cup」的首字母是「n」。",
+   "a": [
+    "正确",
+    "错误"
+   ],
+   "k": 1,
+   "difficulty": 1,
+   "tip": "cup 的首字母是 c。",
+   "subject": "英语",
+   "level": "二年级",
+   "bank": "二年级-英语",
+   "language": "en-US"
+  },
+  {
+   "type": "boolean",
+   "q": "「cup」这个单词由 3 个字母组成。",
+   "a": [
+    "正确",
+    "错误"
+   ],
+   "k": 0,
+   "difficulty": 2,
+   "tip": "cup 由 3 个字母组成。",
+   "subject": "英语",
+   "level": "二年级",
+   "bank": "二年级-英语",
+   "language": "en-US"
+  },
+  {
+   "type": "boolean",
+   "q": "「a cup」这个短语的冠词使用正确。",
+   "a": [
+    "正确",
+    "错误"
+   ],
+   "k": 0,
+   "difficulty": 2,
+   "tip": "cup 前要用 a。",
+   "subject": "英语",
+   "level": "二年级",
+   "bank": "二年级-英语",
+   "language": "en-US"
+  },
+  {
+   "type": "boolean",
+   "q": "「cup」的复数形式是「cups」。",
+   "a": [
+    "正确",
+    "错误"
+   ],
+   "k": 0,
+   "difficulty": 2,
+   "tip": "cup 的复数形式是 cups。",
+   "subject": "英语",
+   "level": "二年级",
+   "bank": "二年级-英语",
+   "language": "en-US"
+  },
+  {
+   "type": "boolean",
+   "q": "「bed」的中文意思是「七」。",
+   "a": [
+    "正确",
+    "错误"
+   ],
+   "k": 1,
+   "difficulty": 1,
+   "tip": "bed 的意思是「床」，不是「七」。",
+   "subject": "英语",
+   "level": "二年级",
+   "bank": "二年级-英语",
+   "language": "en-US"
+  },
+  {
+   "type": "boolean",
+   "q": "单词「bed」的首字母是「b」。",
+   "a": [
+    "正确",
+    "错误"
+   ],
+   "k": 0,
+   "difficulty": 1,
+   "tip": "bed 的首字母是 b。",
+   "subject": "英语",
+   "level": "二年级",
+   "bank": "二年级-英语",
+   "language": "en-US"
+  },
+  {
+   "type": "boolean",
+   "q": "「bed」这个单词由 4 个字母组成。",
+   "a": [
+    "正确",
+    "错误"
+   ],
+   "k": 1,
+   "difficulty": 2,
+   "tip": "bed 由 3 个字母组成。",
+   "subject": "英语",
+   "level": "二年级",
+   "bank": "二年级-英语",
+   "language": "en-US"
+  },
+  {
+   "type": "boolean",
+   "q": "「an bed」这个短语的冠词使用正确。",
+   "a": [
+    "正确",
+    "错误"
+   ],
+   "k": 1,
+   "difficulty": 2,
+   "tip": "bed 前要用 a。",
+   "subject": "英语",
+   "level": "二年级",
+   "bank": "二年级-英语",
+   "language": "en-US"
+  },
+  {
+   "type": "boolean",
+   "q": "「bed」的复数形式是「bedes」。",
+   "a": [
+    "正确",
+    "错误"
+   ],
+   "k": 1,
+   "difficulty": 2,
+   "tip": "bed 的复数形式是 beds。",
+   "subject": "英语",
+   "level": "二年级",
+   "bank": "二年级-英语",
+   "language": "en-US"
+  },
+  {
+   "type": "boolean",
+   "q": "「table」的中文意思是「桌子」。",
+   "a": [
+    "正确",
+    "错误"
+   ],
+   "k": 0,
+   "difficulty": 1,
+   "tip": "table 的意思是「桌子」。",
+   "subject": "英语",
+   "level": "二年级",
+   "bank": "二年级-英语",
+   "language": "en-US"
+  },
+  {
+   "type": "boolean",
+   "q": "单词「table」的首字母是「f」。",
+   "a": [
+    "正确",
+    "错误"
+   ],
+   "k": 1,
+   "difficulty": 1,
+   "tip": "table 的首字母是 t。",
+   "subject": "英语",
+   "level": "二年级",
+   "bank": "二年级-英语",
+   "language": "en-US"
+  }
+ ]
+}

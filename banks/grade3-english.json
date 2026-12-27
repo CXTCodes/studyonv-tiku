@@ -1,0 +1,5307 @@
+{
+ "version": 2,
+ "name": "三年级-英语",
+ "license": "CC BY 4.0",
+ "items": [
+  {
+   "type": "single",
+   "q": "「猴子」的英文是？",
+   "a": [
+    "rabbit",
+    "monkey",
+    "ball",
+    "foot"
+   ],
+   "k": 1,
+   "difficulty": 1,
+   "tip": "「猴子」的英文单词是 monkey。",
+   "subject": "英语",
+   "level": "三年级",
+   "bank": "三年级-英语",
+   "language": "en-US"
+  },
+  {
+   "type": "single",
+   "q": "「monkey」的中文意思是？",
+   "a": [
+    "写",
+    "二十",
+    "大的",
+    "猴子"
+   ],
+   "k": 3,
+   "difficulty": 1,
+   "tip": "monkey 的意思是「猴子」。",
+   "subject": "英语",
+   "level": "三年级",
+   "bank": "三年级-英语",
+   "language": "en-US"
+  },
+  {
+   "type": "single",
+   "q": "单词「monkey」的首字母是？",
+   "a": [
+    "q",
+    "n",
+    "w",
+    "m"
+   ],
+   "k": 3,
+   "difficulty": 1,
+   "tip": "monkey 以字母 m 开头。",
+   "subject": "英语",
+   "level": "三年级",
+   "bank": "三年级-英语",
+   "language": "en-US"
+  },
+  {
+   "type": "single",
+   "q": "「老虎」的英文是？",
+   "a": [
+    "sleep",
+    "tiger",
+    "Saturday",
+    "moon"
+   ],
+   "k": 1,
+   "difficulty": 1,
+   "tip": "「老虎」的英文单词是 tiger。",
+   "subject": "英语",
+   "level": "三年级",
+   "bank": "三年级-英语",
+   "language": "en-US"
+  },
+  {
+   "type": "single",
+   "q": "「tiger」的中文意思是？",
+   "a": [
+    "花",
+    "老虎",
+    "桌子",
+    "爷爷"
+   ],
+   "k": 1,
+   "difficulty": 1,
+   "tip": "tiger 的意思是「老虎」。",
+   "subject": "英语",
+   "level": "三年级",
+   "bank": "三年级-英语",
+   "language": "en-US"
+  },
+  {
+   "type": "single",
+   "q": "单词「tiger」的首字母是？",
+   "a": [
+    "t",
+    "k",
+    "r",
+    "l"
+   ],
+   "k": 0,
+   "difficulty": 1,
+   "tip": "tiger 以字母 t 开头。",
+   "subject": "英语",
+   "level": "三年级",
+   "bank": "三年级-英语",
+   "language": "en-US"
+  },
+  {
+   "type": "single",
+   "q": "「大象」的英文是？",
+   "a": [
+    "hand",
+    "mother",
+    "elephant",
+    "cake"
+   ],
+   "k": 2,
+   "difficulty": 1,
+   "tip": "「大象」的英文单词是 elephant。",
+   "subject": "英语",
+   "level": "三年级",
+   "bank": "三年级-英语",
+   "language": "en-US"
+  },
+  {
+   "type": "single",
+   "q": "「elephant」的中文意思是？",
+   "a": [
+    "橙色",
+    "九",
+    "树",
+    "大象"
+   ],
+   "k": 3,
+   "difficulty": 1,
+   "tip": "elephant 的意思是「大象」。",
+   "subject": "英语",
+   "level": "三年级",
+   "bank": "三年级-英语",
+   "language": "en-US"
+  },
+  {
+   "type": "single",
+   "q": "单词「elephant」的首字母是？",
+   "a": [
+    "r",
+    "z",
+    "e",
+    "h"
+   ],
+   "k": 2,
+   "difficulty": 1,
+   "tip": "elephant 以字母 e 开头。",
+   "subject": "英语",
+   "level": "三年级",
+   "bank": "三年级-英语",
+   "language": "en-US"
+  },
+  {
+   "type": "single",
+   "q": "「二十」的英文是？",
+   "a": [
+    "bread",
+    "big",
+    "twenty",
+    "sister"
+   ],
+   "k": 2,
+   "difficulty": 1,
+   "tip": "「二十」的英文单词是 twenty。",
+   "subject": "英语",
+   "level": "三年级",
+   "bank": "三年级-英语",
+   "language": "en-US"
+  },
+  {
+   "type": "single",
+   "q": "「twenty」的中文意思是？",
+   "a": [
+    "二十",
+    "书",
+    "星期五",
+    "晴朗的"
+   ],
+   "k": 0,
+   "difficulty": 1,
+   "tip": "twenty 的意思是「二十」。",
+   "subject": "英语",
+   "level": "三年级",
+   "bank": "三年级-英语",
+   "language": "en-US"
+  },
+  {
+   "type": "single",
+   "q": "单词「twenty」的首字母是？",
+   "a": [
+    "x",
+    "t",
+    "w",
+    "g"
+   ],
+   "k": 1,
+   "difficulty": 1,
+   "tip": "twenty 以字母 t 开头。",
+   "subject": "英语",
+   "level": "三年级",
+   "bank": "三年级-英语",
+   "language": "en-US"
+  },
+  {
+   "type": "single",
+   "q": "「三十」的英文是？",
+   "a": [
+    "thirty",
+    "door",
+    "sing",
+    "mouth"
+   ],
+   "k": 0,
+   "difficulty": 1,
+   "tip": "「三十」的英文单词是 thirty。",
+   "subject": "英语",
+   "level": "三年级",
+   "bank": "三年级-英语",
+   "language": "en-US"
+  },
+  {
+   "type": "single",
+   "q": "「thirty」的中文意思是？",
+   "a": [
+    "鼻子",
+    "苹果",
+    "书包",
+    "三十"
+   ],
+   "k": 3,
+   "difficulty": 1,
+   "tip": "thirty 的意思是「三十」。",
+   "subject": "英语",
+   "level": "三年级",
+   "bank": "三年级-英语",
+   "language": "en-US"
+  },
+  {
+   "type": "single",
+   "q": "单词「thirty」的首字母是？",
+   "a": [
+    "w",
+    "t",
+    "r",
+    "d"
+   ],
+   "k": 1,
+   "difficulty": 1,
+   "tip": "thirty 以字母 t 开头。",
+   "subject": "英语",
+   "level": "三年级",
+   "bank": "三年级-英语",
+   "language": "en-US"
+  },
+  {
+   "type": "single",
+   "q": "「橡皮」的英文是？",
+   "a": [
+    "white",
+    "mouth",
+    "shoe",
+    "eraser"
+   ],
+   "k": 3,
+   "difficulty": 1,
+   "tip": "「橡皮」的英文单词是 eraser。",
+   "subject": "英语",
+   "level": "三年级",
+   "bank": "三年级-英语",
+   "language": "en-US"
+  },
+  {
+   "type": "single",
+   "q": "「eraser」的中文意思是？",
+   "a": [
+    "白色",
+    "钢笔",
+    "橡皮",
+    "公共汽车"
+   ],
+   "k": 2,
+   "difficulty": 1,
+   "tip": "eraser 的意思是「橡皮」。",
+   "subject": "英语",
+   "level": "三年级",
+   "bank": "三年级-英语",
+   "language": "en-US"
+  },
+  {
+   "type": "single",
+   "q": "单词「eraser」的首字母是？",
+   "a": [
+    "i",
+    "j",
+    "f",
+    "e"
+   ],
+   "k": 3,
+   "difficulty": 1,
+   "tip": "eraser 以字母 e 开头。",
+   "subject": "英语",
+   "level": "三年级",
+   "bank": "三年级-英语",
+   "language": "en-US"
+  },
+  {
+   "type": "single",
+   "q": "「蜡笔」的英文是？",
+   "a": [
+    "nine",
+    "shoe",
+    "crayon",
+    "bus"
+   ],
+   "k": 2,
+   "difficulty": 1,
+   "tip": "「蜡笔」的英文单词是 crayon。",
+   "subject": "英语",
+   "level": "三年级",
+   "bank": "三年级-英语",
+   "language": "en-US"
+  },
+  {
+   "type": "single",
+   "q": "「crayon」的中文意思是？",
+   "a": [
+    "嘴",
+    "兄弟",
+    "玩",
+    "蜡笔"
+   ],
+   "k": 3,
+   "difficulty": 1,
+   "tip": "crayon 的意思是「蜡笔」。",
+   "subject": "英语",
+   "level": "三年级",
+   "bank": "三年级-英语",
+   "language": "en-US"
+  },
+  {
+   "type": "single",
+   "q": "单词「crayon」的首字母是？",
+   "a": [
+    "b",
+    "n",
+    "g",
+    "c"
+   ],
+   "k": 3,
+   "difficulty": 1,
+   "tip": "crayon 以字母 c 开头。",
+   "subject": "英语",
+   "level": "三年级",
+   "bank": "三年级-英语",
+   "language": "en-US"
+  },
+  {
+   "type": "single",
+   "q": "「盒子」的英文是？",
+   "a": [
+    "Saturday",
+    "long",
+    "box",
+    "car"
+   ],
+   "k": 2,
+   "difficulty": 1,
+   "tip": "「盒子」的英文单词是 box。",
+   "subject": "英语",
+   "level": "三年级",
+   "bank": "三年级-英语",
+   "language": "en-US"
+  },
+  {
+   "type": "single",
+   "q": "「box」的中文意思是？",
+   "a": [
+    "下雨的",
+    "姐妹",
+    "跳舞",
+    "盒子"
+   ],
+   "k": 3,
+   "difficulty": 1,
+   "tip": "box 的意思是「盒子」。",
+   "subject": "英语",
+   "level": "三年级",
+   "bank": "三年级-英语",
+   "language": "en-US"
+  },
+  {
+   "type": "single",
+   "q": "单词「box」的首字母是？",
+   "a": [
+    "f",
+    "n",
+    "b",
+    "g"
+   ],
+   "k": 2,
+   "difficulty": 1,
+   "tip": "box 以字母 b 开头。",
+   "subject": "英语",
+   "level": "三年级",
+   "bank": "三年级-英语",
+   "language": "en-US"
+  },
+  {
+   "type": "single",
+   "q": "「果汁」的英文是？",
+   "a": [
+    "swim",
+    "draw",
+    "juice",
+    "three"
+   ],
+   "k": 2,
+   "difficulty": 1,
+   "tip": "「果汁」的英文单词是 juice。",
+   "subject": "英语",
+   "level": "三年级",
+   "bank": "三年级-英语",
+   "language": "en-US"
+  },
+  {
+   "type": "single",
+   "q": "「juice」的中文意思是？",
+   "a": [
+    "七",
+    "果汁",
+    "花",
+    "牛奶"
+   ],
+   "k": 1,
+   "difficulty": 1,
+   "tip": "juice 的意思是「果汁」。",
+   "subject": "英语",
+   "level": "三年级",
+   "bank": "三年级-英语",
+   "language": "en-US"
+  },
+  {
+   "type": "single",
+   "q": "单词「juice」的首字母是？",
+   "a": [
+    "s",
+    "o",
+    "j",
+    "i"
+   ],
+   "k": 2,
+   "difficulty": 1,
+   "tip": "juice 以字母 j 开头。",
+   "subject": "英语",
+   "level": "三年级",
+   "bank": "三年级-英语",
+   "language": "en-US"
+  },
+  {
+   "type": "single",
+   "q": "「面条」的英文是？",
+   "a": [
+    "shoe",
+    "head",
+    "noodles",
+    "bike"
+   ],
+   "k": 2,
+   "difficulty": 1,
+   "tip": "「面条」的英文单词是 noodles。",
+   "subject": "英语",
+   "level": "三年级",
+   "bank": "三年级-英语",
+   "language": "en-US"
+  },
+  {
+   "type": "single",
+   "q": "「noodles」的中文意思是？",
+   "a": [
+    "爷爷",
+    "面条",
+    "晴朗的",
+    "奶奶"
+   ],
+   "k": 1,
+   "difficulty": 1,
+   "tip": "noodles 的意思是「面条」。",
+   "subject": "英语",
+   "level": "三年级",
+   "bank": "三年级-英语",
+   "language": "en-US"
+  },
+  {
+   "type": "single",
+   "q": "单词「noodles」的首字母是？",
+   "a": [
+    "n",
+    "x",
+    "v",
+    "w"
+   ],
+   "k": 0,
+   "difficulty": 1,
+   "tip": "noodles 以字母 n 开头。",
+   "subject": "英语",
+   "level": "三年级",
+   "bank": "三年级-英语",
+   "language": "en-US"
+  },
+  {
+   "type": "single",
+   "q": "「脚」的英文是？",
+   "a": [
+    "apple",
+    "window",
+    "foot",
+    "ten"
+   ],
+   "k": 2,
+   "difficulty": 1,
+   "tip": "「脚」的英文单词是 foot。",
+   "subject": "英语",
+   "level": "三年级",
+   "bank": "三年级-英语",
+   "language": "en-US"
+  },
+  {
+   "type": "single",
+   "q": "「foot」的中文意思是？",
+   "a": [
+    "红色",
+    "脚",
+    "香蕉",
+    "伤心的"
+   ],
+   "k": 1,
+   "difficulty": 1,
+   "tip": "foot 的意思是「脚」。",
+   "subject": "英语",
+   "level": "三年级",
+   "bank": "三年级-英语",
+   "language": "en-US"
+  },
+  {
+   "type": "single",
+   "q": "单词「foot」的首字母是？",
+   "a": [
+    "f",
+    "d",
+    "o",
+    "g"
+   ],
+   "k": 0,
+   "difficulty": 1,
+   "tip": "foot 以字母 f 开头。",
+   "subject": "英语",
+   "level": "三年级",
+   "bank": "三年级-英语",
+   "language": "en-US"
+  },
+  {
+   "type": "single",
+   "q": "「头」的英文是？",
+   "a": [
+    "head",
+    "sunny",
+    "kite",
+    "six"
+   ],
+   "k": 0,
+   "difficulty": 1,
+   "tip": "「头」的英文单词是 head。",
+   "subject": "英语",
+   "level": "三年级",
+   "bank": "三年级-英语",
+   "language": "en-US"
+  },
+  {
+   "type": "single",
+   "q": "「head」的中文意思是？",
+   "a": [
+    "狗",
+    "头",
+    "玩具",
+    "星期一"
+   ],
+   "k": 1,
+   "difficulty": 1,
+   "tip": "head 的意思是「头」。",
+   "subject": "英语",
+   "level": "三年级",
+   "bank": "三年级-英语",
+   "language": "en-US"
+  },
+  {
+   "type": "single",
+   "q": "单词「head」的首字母是？",
+   "a": [
+    "e",
+    "h",
+    "x",
+    "t"
+   ],
+   "k": 1,
+   "difficulty": 1,
+   "tip": "head 以字母 h 开头。",
+   "subject": "英语",
+   "level": "三年级",
+   "bank": "三年级-英语",
+   "language": "en-US"
+  },
+  {
+   "type": "single",
+   "q": "「晴朗的」的英文是？",
+   "a": [
+    "sunny",
+    "ear",
+    "car",
+    "kite"
+   ],
+   "k": 0,
+   "difficulty": 1,
+   "tip": "「晴朗的」的英文单词是 sunny。",
+   "subject": "英语",
+   "level": "三年级",
+   "bank": "三年级-英语",
+   "language": "en-US"
+  },
+  {
+   "type": "single",
+   "q": "「sunny」的中文意思是？",
+   "a": [
+    "星期日",
+    "六",
+    "晴朗的",
+    "十一"
+   ],
+   "k": 2,
+   "difficulty": 1,
+   "tip": "sunny 的意思是「晴朗的」。",
+   "subject": "英语",
+   "level": "三年级",
+   "bank": "三年级-英语",
+   "language": "en-US"
+  },
+  {
+   "type": "single",
+   "q": "单词「sunny」的首字母是？",
+   "a": [
+    "s",
+    "b",
+    "h",
+    "w"
+   ],
+   "k": 0,
+   "difficulty": 1,
+   "tip": "sunny 以字母 s 开头。",
+   "subject": "英语",
+   "level": "三年级",
+   "bank": "三年级-英语",
+   "language": "en-US"
+  },
+  {
+   "type": "single",
+   "q": "「下雨的」的英文是？",
+   "a": [
+    "nine",
+    "rainy",
+    "milk",
+    "table"
+   ],
+   "k": 1,
+   "difficulty": 1,
+   "tip": "「下雨的」的英文单词是 rainy。",
+   "subject": "英语",
+   "level": "三年级",
+   "bank": "三年级-英语",
+   "language": "en-US"
+  },
+  {
+   "type": "single",
+   "q": "「rainy」的中文意思是？",
+   "a": [
+    "下雨的",
+    "七",
+    "跑",
+    "矮的"
+   ],
+   "k": 0,
+   "difficulty": 1,
+   "tip": "rainy 的意思是「下雨的」。",
+   "subject": "英语",
+   "level": "三年级",
+   "bank": "三年级-英语",
+   "language": "en-US"
+  },
+  {
+   "type": "single",
+   "q": "单词「rainy」的首字母是？",
+   "a": [
+    "r",
+    "o",
+    "s",
+    "u"
+   ],
+   "k": 0,
+   "difficulty": 1,
+   "tip": "rainy 以字母 r 开头。",
+   "subject": "英语",
+   "level": "三年级",
+   "bank": "三年级-英语",
+   "language": "en-US"
+  },
+  {
+   "type": "single",
+   "q": "「星期一」的英文是？",
+   "a": [
+    "bike",
+    "Monday",
+    "Sunday",
+    "read"
+   ],
+   "k": 1,
+   "difficulty": 1,
+   "tip": "「星期一」的英文单词是 Monday。",
+   "subject": "英语",
+   "level": "三年级",
+   "bank": "三年级-英语",
+   "language": "en-US"
+  },
+  {
+   "type": "single",
+   "q": "「Monday」的中文意思是？",
+   "a": [
+    "画画",
+    "星期一",
+    "大象",
+    "十二"
+   ],
+   "k": 1,
+   "difficulty": 1,
+   "tip": "Monday 的意思是「星期一」。",
+   "subject": "英语",
+   "level": "三年级",
+   "bank": "三年级-英语",
+   "language": "en-US"
+  },
+  {
+   "type": "single",
+   "q": "单词「Monday」的首字母是？",
+   "a": [
+    "b",
+    "d",
+    "m",
+    "v"
+   ],
+   "k": 2,
+   "difficulty": 1,
+   "tip": "Monday 以字母 m 开头。",
+   "subject": "英语",
+   "level": "三年级",
+   "bank": "三年级-英语",
+   "language": "en-US"
+  },
+  {
+   "type": "single",
+   "q": "「星期二」的英文是？",
+   "a": [
+    "nine",
+    "ten",
+    "Tuesday",
+    "dance"
+   ],
+   "k": 2,
+   "difficulty": 1,
+   "tip": "「星期二」的英文单词是 Tuesday。",
+   "subject": "英语",
+   "level": "三年级",
+   "bank": "三年级-英语",
+   "language": "en-US"
+  },
+  {
+   "type": "single",
+   "q": "「Tuesday」的中文意思是？",
+   "a": [
+    "黑色",
+    "星期二",
+    "星星",
+    "红色"
+   ],
+   "k": 1,
+   "difficulty": 1,
+   "tip": "Tuesday 的意思是「星期二」。",
+   "subject": "英语",
+   "level": "三年级",
+   "bank": "三年级-英语",
+   "language": "en-US"
+  },
+  {
+   "type": "single",
+   "q": "单词「Tuesday」的首字母是？",
+   "a": [
+    "f",
+    "k",
+    "t",
+    "j"
+   ],
+   "k": 2,
+   "difficulty": 1,
+   "tip": "Tuesday 以字母 t 开头。",
+   "subject": "英语",
+   "level": "三年级",
+   "bank": "三年级-英语",
+   "language": "en-US"
+  },
+  {
+   "type": "single",
+   "q": "「星期五」的英文是？",
+   "a": [
+    "rainy",
+    "ten",
+    "big",
+    "Friday"
+   ],
+   "k": 3,
+   "difficulty": 1,
+   "tip": "「星期五」的英文单词是 Friday。",
+   "subject": "英语",
+   "level": "三年级",
+   "bank": "三年级-英语",
+   "language": "en-US"
+  },
+  {
+   "type": "single",
+   "q": "「Friday」的中文意思是？",
+   "a": [
+    "猴子",
+    "画画",
+    "钢笔",
+    "星期五"
+   ],
+   "k": 3,
+   "difficulty": 1,
+   "tip": "Friday 的意思是「星期五」。",
+   "subject": "英语",
+   "level": "三年级",
+   "bank": "三年级-英语",
+   "language": "en-US"
+  },
+  {
+   "type": "single",
+   "q": "单词「Friday」的首字母是？",
+   "a": [
+    "s",
+    "c",
+    "g",
+    "f"
+   ],
+   "k": 3,
+   "difficulty": 1,
+   "tip": "Friday 以字母 f 开头。",
+   "subject": "英语",
+   "level": "三年级",
+   "bank": "三年级-英语",
+   "language": "en-US"
+  },
+  {
+   "type": "single",
+   "q": "「星期六」的英文是？",
+   "a": [
+    "clock",
+    "cup",
+    "Saturday",
+    "ruler"
+   ],
+   "k": 2,
+   "difficulty": 1,
+   "tip": "「星期六」的英文单词是 Saturday。",
+   "subject": "英语",
+   "level": "三年级",
+   "bank": "三年级-英语",
+   "language": "en-US"
+  },
+  {
+   "type": "single",
+   "q": "「Saturday」的中文意思是？",
+   "a": [
+    "跑",
+    "绿色",
+    "钟",
+    "星期六"
+   ],
+   "k": 3,
+   "difficulty": 1,
+   "tip": "Saturday 的意思是「星期六」。",
+   "subject": "英语",
+   "level": "三年级",
+   "bank": "三年级-英语",
+   "language": "en-US"
+  },
+  {
+   "type": "single",
+   "q": "单词「Saturday」的首字母是？",
+   "a": [
+    "t",
+    "s",
+    "j",
+    "p"
+   ],
+   "k": 1,
+   "difficulty": 1,
+   "tip": "Saturday 以字母 s 开头。",
+   "subject": "英语",
+   "level": "三年级",
+   "bank": "三年级-英语",
+   "language": "en-US"
+  },
+  {
+   "type": "single",
+   "q": "「星期日」的英文是？",
+   "a": [
+    "bed",
+    "Sunday",
+    "mother",
+    "rabbit"
+   ],
+   "k": 1,
+   "difficulty": 1,
+   "tip": "「星期日」的英文单词是 Sunday。",
+   "subject": "英语",
+   "level": "三年级",
+   "bank": "三年级-英语",
+   "language": "en-US"
+  },
+  {
+   "type": "single",
+   "q": "「Sunday」的中文意思是？",
+   "a": [
+    "鼻子",
+    "奶奶",
+    "星期日",
+    "鞋"
+   ],
+   "k": 2,
+   "difficulty": 1,
+   "tip": "Sunday 的意思是「星期日」。",
+   "subject": "英语",
+   "level": "三年级",
+   "bank": "三年级-英语",
+   "language": "en-US"
+  },
+  {
+   "type": "single",
+   "q": "单词「Sunday」的首字母是？",
+   "a": [
+    "e",
+    "f",
+    "s",
+    "g"
+   ],
+   "k": 2,
+   "difficulty": 1,
+   "tip": "Sunday 以字母 s 开头。",
+   "subject": "英语",
+   "level": "三年级",
+   "bank": "三年级-英语",
+   "language": "en-US"
+  },
+  {
+   "type": "single",
+   "q": "「游泳」的英文是？",
+   "a": [
+    "water",
+    "milk",
+    "swim",
+    "hat"
+   ],
+   "k": 2,
+   "difficulty": 1,
+   "tip": "「游泳」的英文单词是 swim。",
+   "subject": "英语",
+   "level": "三年级",
+   "bank": "三年级-英语",
+   "language": "en-US"
+  },
+  {
+   "type": "single",
+   "q": "「swim」的中文意思是？",
+   "a": [
+    "游泳",
+    "六",
+    "伤心的",
+    "耳朵"
+   ],
+   "k": 0,
+   "difficulty": 1,
+   "tip": "swim 的意思是「游泳」。",
+   "subject": "英语",
+   "level": "三年级",
+   "bank": "三年级-英语",
+   "language": "en-US"
+  },
+  {
+   "type": "single",
+   "q": "单词「swim」的首字母是？",
+   "a": [
+    "k",
+    "s",
+    "g",
+    "l"
+   ],
+   "k": 1,
+   "difficulty": 1,
+   "tip": "swim 以字母 s 开头。",
+   "subject": "英语",
+   "level": "三年级",
+   "bank": "三年级-英语",
+   "language": "en-US"
+  },
+  {
+   "type": "single",
+   "q": "「跳舞」的英文是？",
+   "a": [
+    "dance",
+    "twenty",
+    "cup",
+    "run"
+   ],
+   "k": 0,
+   "difficulty": 1,
+   "tip": "「跳舞」的英文单词是 dance。",
+   "subject": "英语",
+   "level": "三年级",
+   "bank": "三年级-英语",
+   "language": "en-US"
+  },
+  {
+   "type": "single",
+   "q": "「dance」的中文意思是？",
+   "a": [
+    "星期一",
+    "头",
+    "面包",
+    "跳舞"
+   ],
+   "k": 3,
+   "difficulty": 1,
+   "tip": "dance 的意思是「跳舞」。",
+   "subject": "英语",
+   "level": "三年级",
+   "bank": "三年级-英语",
+   "language": "en-US"
+  },
+  {
+   "type": "single",
+   "q": "单词「dance」的首字母是？",
+   "a": [
+    "d",
+    "o",
+    "m",
+    "g"
+   ],
+   "k": 0,
+   "difficulty": 1,
+   "tip": "dance 以字母 d 开头。",
+   "subject": "英语",
+   "level": "三年级",
+   "bank": "三年级-英语",
+   "language": "en-US"
+  },
+  {
+   "type": "single",
+   "q": "「写」的英文是？",
+   "a": [
+    "egg",
+    "write",
+    "cat",
+    "rainy"
+   ],
+   "k": 1,
+   "difficulty": 1,
+   "tip": "「写」的英文单词是 write。",
+   "subject": "英语",
+   "level": "三年级",
+   "bank": "三年级-英语",
+   "language": "en-US"
+  },
+  {
+   "type": "single",
+   "q": "「write」的中文意思是？",
+   "a": [
+    "奶奶",
+    "写",
+    "桌子",
+    "耳朵"
+   ],
+   "k": 1,
+   "difficulty": 1,
+   "tip": "write 的意思是「写」。",
+   "subject": "英语",
+   "level": "三年级",
+   "bank": "三年级-英语",
+   "language": "en-US"
+  },
+  {
+   "type": "single",
+   "q": "单词「write」的首字母是？",
+   "a": [
+    "a",
+    "w",
+    "e",
+    "h"
+   ],
+   "k": 1,
+   "difficulty": 1,
+   "tip": "write 以字母 w 开头。",
+   "subject": "英语",
+   "level": "三年级",
+   "bank": "三年级-英语",
+   "language": "en-US"
+  },
+  {
+   "type": "single",
+   "q": "「画画」的英文是？",
+   "a": [
+    "Saturday",
+    "draw",
+    "thirty",
+    "car"
+   ],
+   "k": 1,
+   "difficulty": 1,
+   "tip": "「画画」的英文单词是 draw。",
+   "subject": "英语",
+   "level": "三年级",
+   "bank": "三年级-英语",
+   "language": "en-US"
+  },
+  {
+   "type": "single",
+   "q": "「draw」的中文意思是？",
+   "a": [
+    "蜡笔",
+    "画画",
+    "米饭",
+    "门"
+   ],
+   "k": 1,
+   "difficulty": 1,
+   "tip": "draw 的意思是「画画」。",
+   "subject": "英语",
+   "level": "三年级",
+   "bank": "三年级-英语",
+   "language": "en-US"
+  },
+  {
+   "type": "single",
+   "q": "单词「draw」的首字母是？",
+   "a": [
+    "s",
+    "d",
+    "m",
+    "x"
+   ],
+   "k": 1,
+   "difficulty": 1,
+   "tip": "draw 以字母 d 开头。",
+   "subject": "英语",
+   "level": "三年级",
+   "bank": "三年级-英语",
+   "language": "en-US"
+  },
+  {
+   "type": "single",
+   "q": "「睡觉」的英文是？",
+   "a": [
+    "ruler",
+    "pink",
+    "sleep",
+    "kite"
+   ],
+   "k": 2,
+   "difficulty": 1,
+   "tip": "「睡觉」的英文单词是 sleep。",
+   "subject": "英语",
+   "level": "三年级",
+   "bank": "三年级-英语",
+   "language": "en-US"
+  },
+  {
+   "type": "single",
+   "q": "「sleep」的中文意思是？",
+   "a": [
+    "八",
+    "铅笔",
+    "大象",
+    "睡觉"
+   ],
+   "k": 3,
+   "difficulty": 1,
+   "tip": "sleep 的意思是「睡觉」。",
+   "subject": "英语",
+   "level": "三年级",
+   "bank": "三年级-英语",
+   "language": "en-US"
+  },
+  {
+   "type": "single",
+   "q": "单词「sleep」的首字母是？",
+   "a": [
+    "s",
+    "v",
+    "d",
+    "w"
+   ],
+   "k": 0,
+   "difficulty": 1,
+   "tip": "sleep 以字母 s 开头。",
+   "subject": "英语",
+   "level": "三年级",
+   "bank": "三年级-英语",
+   "language": "en-US"
+  },
+  {
+   "type": "single",
+   "q": "「长的」的英文是？",
+   "a": [
+    "long",
+    "father",
+    "read",
+    "pencil"
+   ],
+   "k": 0,
+   "difficulty": 1,
+   "tip": "「长的」的英文单词是 long。",
+   "subject": "英语",
+   "level": "三年级",
+   "bank": "三年级-英语",
+   "language": "en-US"
+  },
+  {
+   "type": "single",
+   "q": "「long」的中文意思是？",
+   "a": [
+    "四",
+    "长的",
+    "橡皮",
+    "小的"
+   ],
+   "k": 1,
+   "difficulty": 1,
+   "tip": "long 的意思是「长的」。",
+   "subject": "英语",
+   "level": "三年级",
+   "bank": "三年级-英语",
+   "language": "en-US"
+  },
+  {
+   "type": "single",
+   "q": "单词「long」的首字母是？",
+   "a": [
+    "k",
+    "l",
+    "d",
+    "p"
+   ],
+   "k": 1,
+   "difficulty": 1,
+   "tip": "long 以字母 l 开头。",
+   "subject": "英语",
+   "level": "三年级",
+   "bank": "三年级-英语",
+   "language": "en-US"
+  },
+  {
+   "type": "single",
+   "q": "「伤心的」的英文是？",
+   "a": [
+    "sad",
+    "toy",
+    "short",
+    "small"
+   ],
+   "k": 0,
+   "difficulty": 1,
+   "tip": "「伤心的」的英文单词是 sad。",
+   "subject": "英语",
+   "level": "三年级",
+   "bank": "三年级-英语",
+   "language": "en-US"
+  },
+  {
+   "type": "single",
+   "q": "「sad」的中文意思是？",
+   "a": [
+    "月亮",
+    "伤心的",
+    "香蕉",
+    "书包"
+   ],
+   "k": 1,
+   "difficulty": 1,
+   "tip": "sad 的意思是「伤心的」。",
+   "subject": "英语",
+   "level": "三年级",
+   "bank": "三年级-英语",
+   "language": "en-US"
+  },
+  {
+   "type": "single",
+   "q": "单词「sad」的首字母是？",
+   "a": [
+    "s",
+    "t",
+    "b",
+    "h"
+   ],
+   "k": 0,
+   "difficulty": 1,
+   "tip": "sad 以字母 s 开头。",
+   "subject": "英语",
+   "level": "三年级",
+   "bank": "三年级-英语",
+   "language": "en-US"
+  },
+  {
+   "type": "single",
+   "q": "「热的」的英文是？",
+   "a": [
+    "juice",
+    "hot",
+    "tiger",
+    "duck"
+   ],
+   "k": 1,
+   "difficulty": 1,
+   "tip": "「热的」的英文单词是 hot。",
+   "subject": "英语",
+   "level": "三年级",
+   "bank": "三年级-英语",
+   "language": "en-US"
+  },
+  {
+   "type": "single",
+   "q": "「hot」的中文意思是？",
+   "a": [
+    "长的",
+    "大象",
+    "书包",
+    "热的"
+   ],
+   "k": 3,
+   "difficulty": 1,
+   "tip": "hot 的意思是「热的」。",
+   "subject": "英语",
+   "level": "三年级",
+   "bank": "三年级-英语",
+   "language": "en-US"
+  },
+  {
+   "type": "single",
+   "q": "单词「hot」的首字母是？",
+   "a": [
+    "h",
+    "f",
+    "a",
+    "y"
+   ],
+   "k": 0,
+   "difficulty": 1,
+   "tip": "hot 以字母 h 开头。",
+   "subject": "英语",
+   "level": "三年级",
+   "bank": "三年级-英语",
+   "language": "en-US"
+  },
+  {
+   "type": "single",
+   "q": "「冷的」的英文是？",
+   "a": [
+    "door",
+    "cold",
+    "five",
+    "twelve"
+   ],
+   "k": 1,
+   "difficulty": 1,
+   "tip": "「冷的」的英文单词是 cold。",
+   "subject": "英语",
+   "level": "三年级",
+   "bank": "三年级-英语",
+   "language": "en-US"
+  },
+  {
+   "type": "single",
+   "q": "「cold」的中文意思是？",
+   "a": [
+    "杯子",
+    "冷的",
+    "长的",
+    "星星"
+   ],
+   "k": 1,
+   "difficulty": 1,
+   "tip": "cold 的意思是「冷的」。",
+   "subject": "英语",
+   "level": "三年级",
+   "bank": "三年级-英语",
+   "language": "en-US"
+  },
+  {
+   "type": "single",
+   "q": "单词「cold」的首字母是？",
+   "a": [
+    "t",
+    "c",
+    "y",
+    "v"
+   ],
+   "k": 1,
+   "difficulty": 1,
+   "tip": "cold 以字母 c 开头。",
+   "subject": "英语",
+   "level": "三年级",
+   "bank": "三年级-英语",
+   "language": "en-US"
+  },
+  {
+   "type": "single",
+   "q": "「月亮」的英文是？",
+   "a": [
+    "Monday",
+    "seven",
+    "thirty",
+    "moon"
+   ],
+   "k": 3,
+   "difficulty": 1,
+   "tip": "「月亮」的英文单词是 moon。",
+   "subject": "英语",
+   "level": "三年级",
+   "bank": "三年级-英语",
+   "language": "en-US"
+  },
+  {
+   "type": "single",
+   "q": "「moon」的中文意思是？",
+   "a": [
+    "鸭子",
+    "蓝色",
+    "风筝",
+    "月亮"
+   ],
+   "k": 3,
+   "difficulty": 1,
+   "tip": "moon 的意思是「月亮」。",
+   "subject": "英语",
+   "level": "三年级",
+   "bank": "三年级-英语",
+   "language": "en-US"
+  },
+  {
+   "type": "single",
+   "q": "单词「moon」的首字母是？",
+   "a": [
+    "e",
+    "m",
+    "j",
+    "w"
+   ],
+   "k": 1,
+   "difficulty": 1,
+   "tip": "moon 以字母 m 开头。",
+   "subject": "英语",
+   "level": "三年级",
+   "bank": "三年级-英语",
+   "language": "en-US"
+  },
+  {
+   "type": "single",
+   "q": "「星星」的英文是？",
+   "a": [
+    "thirty",
+    "rice",
+    "star",
+    "desk"
+   ],
+   "k": 2,
+   "difficulty": 1,
+   "tip": "「星星」的英文单词是 star。",
+   "subject": "英语",
+   "level": "三年级",
+   "bank": "三年级-英语",
+   "language": "en-US"
+  },
+  {
+   "type": "single",
+   "q": "「star」的中文意思是？",
+   "a": [
+    "钟",
+    "小的",
+    "自行车",
+    "星星"
+   ],
+   "k": 3,
+   "difficulty": 1,
+   "tip": "star 的意思是「星星」。",
+   "subject": "英语",
+   "level": "三年级",
+   "bank": "三年级-英语",
+   "language": "en-US"
+  },
+  {
+   "type": "single",
+   "q": "单词「star」的首字母是？",
+   "a": [
+    "s",
+    "h",
+    "g",
+    "q"
+   ],
+   "k": 0,
+   "difficulty": 1,
+   "tip": "star 以字母 s 开头。",
+   "subject": "英语",
+   "level": "三年级",
+   "bank": "三年级-英语",
+   "language": "en-US"
+  },
+  {
+   "type": "single",
+   "q": "「风筝」的英文是？",
+   "a": [
+    "kite",
+    "bed",
+    "two",
+    "fish"
+   ],
+   "k": 0,
+   "difficulty": 1,
+   "tip": "「风筝」的英文单词是 kite。",
+   "subject": "英语",
+   "level": "三年级",
+   "bank": "三年级-英语",
+   "language": "en-US"
+  },
+  {
+   "type": "single",
+   "q": "「kite」的中文意思是？",
+   "a": [
+    "唱歌",
+    "小汽车",
+    "风筝",
+    "兄弟"
+   ],
+   "k": 2,
+   "difficulty": 1,
+   "tip": "kite 的意思是「风筝」。",
+   "subject": "英语",
+   "level": "三年级",
+   "bank": "三年级-英语",
+   "language": "en-US"
+  },
+  {
+   "type": "single",
+   "q": "单词「kite」的首字母是？",
+   "a": [
+    "j",
+    "x",
+    "a",
+    "k"
+   ],
+   "k": 3,
+   "difficulty": 1,
+   "tip": "kite 以字母 k 开头。",
+   "subject": "英语",
+   "level": "三年级",
+   "bank": "三年级-英语",
+   "language": "en-US"
+  },
+  {
+   "type": "single",
+   "q": "「钟」的英文是？",
+   "a": [
+    "clock",
+    "six",
+    "nose",
+    "head"
+   ],
+   "k": 0,
+   "difficulty": 1,
+   "tip": "「钟」的英文单词是 clock。",
+   "subject": "英语",
+   "level": "三年级",
+   "bank": "三年级-英语",
+   "language": "en-US"
+  },
+  {
+   "type": "single",
+   "q": "「clock」的中文意思是？",
+   "a": [
+    "钟",
+    "妈妈",
+    "读",
+    "爷爷"
+   ],
+   "k": 0,
+   "difficulty": 1,
+   "tip": "clock 的意思是「钟」。",
+   "subject": "英语",
+   "level": "三年级",
+   "bank": "三年级-英语",
+   "language": "en-US"
+  },
+  {
+   "type": "single",
+   "q": "单词「clock」的首字母是？",
+   "a": [
+    "t",
+    "m",
+    "h",
+    "c"
+   ],
+   "k": 3,
+   "difficulty": 1,
+   "tip": "clock 以字母 c 开头。",
+   "subject": "英语",
+   "level": "三年级",
+   "bank": "三年级-英语",
+   "language": "en-US"
+  },
+  {
+   "type": "single",
+   "q": "单词「hand」的首字母是？",
+   "a": [
+    "r",
+    "l",
+    "h",
+    "a"
+   ],
+   "k": 2,
+   "difficulty": 1,
+   "tip": "hand 以字母 h 开头。",
+   "subject": "英语",
+   "level": "三年级",
+   "bank": "三年级-英语",
+   "language": "en-US"
+  },
+  {
+   "type": "single",
+   "q": "「眼睛」的英文是？",
+   "a": [
+    "eye",
+    "nine",
+    "cake",
+    "green"
+   ],
+   "k": 0,
+   "difficulty": 1,
+   "tip": "「眼睛」的英文单词是 eye。",
+   "subject": "英语",
+   "level": "三年级",
+   "bank": "三年级-英语",
+   "language": "en-US"
+  },
+  {
+   "type": "single",
+   "q": "「eye」的中文意思是？",
+   "a": [
+    "眼睛",
+    "跳",
+    "六",
+    "鱼"
+   ],
+   "k": 0,
+   "difficulty": 1,
+   "tip": "eye 的意思是「眼睛」。",
+   "subject": "英语",
+   "level": "三年级",
+   "bank": "三年级-英语",
+   "language": "en-US"
+  },
+  {
+   "type": "single",
+   "q": "单词「eye」的首字母是？",
+   "a": [
+    "b",
+    "e",
+    "l",
+    "k"
+   ],
+   "k": 1,
+   "difficulty": 1,
+   "tip": "eye 以字母 e 开头。",
+   "subject": "英语",
+   "level": "三年级",
+   "bank": "三年级-英语",
+   "language": "en-US"
+  },
+  {
+   "type": "multiple",
+   "q": "下面哪些单词和「monkey」属于同一类（动物）？",
+   "a": [
+    "pig",
+    "cat",
+    "phone",
+    "dog"
+   ],
+   "correctIndices": [
+    0,
+    1,
+    3
+   ],
+   "difficulty": 2,
+   "tip": "cat、dog、pig 都属于「动物」类。",
+   "subject": "英语",
+   "level": "三年级",
+   "bank": "三年级-英语",
+   "language": "en-US"
+  },
+  {
+   "type": "multiple",
+   "q": "下面哪些单词和「monkey」的首字母相同？",
+   "a": [
+    "milk",
+    "mouth",
+    "mother",
+    "red"
+   ],
+   "correctIndices": [
+    0,
+    1,
+    2
+   ],
+   "difficulty": 2,
+   "tip": "mother、milk、mouth 的首字母都是 m。",
+   "subject": "英语",
+   "level": "三年级",
+   "bank": "三年级-英语",
+   "language": "en-US"
+  },
+  {
+   "type": "multiple",
+   "q": "下面哪些单词和「monkey」的结尾字母相同？",
+   "a": [
+    "red",
+    "thirty",
+    "twenty",
+    "sunny"
+   ],
+   "correctIndices": [
+    1,
+    2,
+    3
+   ],
+   "difficulty": 3,
+   "tip": "twenty、thirty、sunny 的结尾字母都是 y。",
+   "subject": "英语",
+   "level": "三年级",
+   "bank": "三年级-英语",
+   "language": "en-US"
+  },
+  {
+   "type": "multiple",
+   "q": "下面哪些单词和「monkey」的字母个数相同？",
+   "a": [
+    "rabbit",
+    "red",
+    "orange",
+    "yellow"
+   ],
+   "correctIndices": [
+    0,
+    2,
+    3
+   ],
+   "difficulty": 3,
+   "tip": "yellow、orange、rabbit 都由 6 个字母组成。",
+   "subject": "英语",
+   "level": "三年级",
+   "bank": "三年级-英语",
+   "language": "en-US"
+  },
+  {
+   "type": "multiple",
+   "q": "下面哪些单词和「tiger」属于同一类（动物）？",
+   "a": [
+    "pig",
+    "cat",
+    "dog",
+    "sun"
+   ],
+   "correctIndices": [
+    0,
+    1,
+    2
+   ],
+   "difficulty": 2,
+   "tip": "cat、dog、pig 都属于「动物」类。",
+   "subject": "英语",
+   "level": "三年级",
+   "bank": "三年级-英语",
+   "language": "en-US"
+  },
+  {
+   "type": "multiple",
+   "q": "下面哪些单词和「tiger」的首字母相同？",
+   "a": [
+    "ten",
+    "three",
+    "two",
+    "red"
+   ],
+   "correctIndices": [
+    0,
+    1,
+    2
+   ],
+   "difficulty": 2,
+   "tip": "two、three、ten 的首字母都是 t。",
+   "subject": "英语",
+   "level": "三年级",
+   "bank": "三年级-英语",
+   "language": "en-US"
+  },
+  {
+   "type": "multiple",
+   "q": "下面哪些单词和「tiger」的结尾字母相同？",
+   "a": [
+    "father",
+    "four",
+    "red",
+    "mother"
+   ],
+   "correctIndices": [
+    0,
+    1,
+    3
+   ],
+   "difficulty": 3,
+   "tip": "four、mother、father 的结尾字母都是 r。",
+   "subject": "英语",
+   "level": "三年级",
+   "bank": "三年级-英语",
+   "language": "en-US"
+  },
+  {
+   "type": "multiple",
+   "q": "下面哪些单词和「tiger」的字母个数相同？",
+   "a": [
+    "red",
+    "black",
+    "white",
+    "green"
+   ],
+   "correctIndices": [
+    1,
+    2,
+    3
+   ],
+   "difficulty": 3,
+   "tip": "green、black、white 都由 5 个字母组成。",
+   "subject": "英语",
+   "level": "三年级",
+   "bank": "三年级-英语",
+   "language": "en-US"
+  },
+  {
+   "type": "multiple",
+   "q": "下面哪些单词和「elephant」属于同一类（动物）？",
+   "a": [
+    "dog",
+    "pig",
+    "two",
+    "cat"
+   ],
+   "correctIndices": [
+    0,
+    1,
+    3
+   ],
+   "difficulty": 2,
+   "tip": "cat、dog、pig 都属于「动物」类。",
+   "subject": "英语",
+   "level": "三年级",
+   "bank": "三年级-英语",
+   "language": "en-US"
+  },
+  {
+   "type": "multiple",
+   "q": "下面哪些单词和「elephant」的首字母相同？",
+   "a": [
+    "eleven",
+    "red",
+    "eraser",
+    "eight"
+   ],
+   "correctIndices": [
+    0,
+    2,
+    3
+   ],
+   "difficulty": 2,
+   "tip": "eight、eleven、eraser 的首字母都是 e。",
+   "subject": "英语",
+   "level": "三年级",
+   "bank": "三年级-英语",
+   "language": "en-US"
+  },
+  {
+   "type": "multiple",
+   "q": "下面哪些单词和「elephant」的结尾字母相同？",
+   "a": [
+    "rabbit",
+    "red",
+    "eight",
+    "cat"
+   ],
+   "correctIndices": [
+    0,
+    2,
+    3
+   ],
+   "difficulty": 3,
+   "tip": "cat、rabbit、eight 的结尾字母都是 t。",
+   "subject": "英语",
+   "level": "三年级",
+   "bank": "三年级-英语",
+   "language": "en-US"
+  },
+  {
+   "type": "multiple",
+   "q": "下面哪些单词和「twenty」属于同一类（数字）？",
+   "a": [
+    "three",
+    "two",
+    "mother",
+    "one"
+   ],
+   "correctIndices": [
+    0,
+    1,
+    3
+   ],
+   "difficulty": 2,
+   "tip": "one、two、three 都属于「数字」类。",
+   "subject": "英语",
+   "level": "三年级",
+   "bank": "三年级-英语",
+   "language": "en-US"
+  },
+  {
+   "type": "multiple",
+   "q": "下面哪些单词和「twenty」的首字母相同？",
+   "a": [
+    "two",
+    "red",
+    "tiger",
+    "three"
+   ],
+   "correctIndices": [
+    0,
+    2,
+    3
+   ],
+   "difficulty": 2,
+   "tip": "tiger、two、three 的首字母都是 t。",
+   "subject": "英语",
+   "level": "三年级",
+   "bank": "三年级-英语",
+   "language": "en-US"
+  },
+  {
+   "type": "multiple",
+   "q": "下面哪些单词和「twenty」的结尾字母相同？",
+   "a": [
+    "monkey",
+    "thirty",
+    "red",
+    "sunny"
+   ],
+   "correctIndices": [
+    0,
+    1,
+    3
+   ],
+   "difficulty": 3,
+   "tip": "monkey、thirty、sunny 的结尾字母都是 y。",
+   "subject": "英语",
+   "level": "三年级",
+   "bank": "三年级-英语",
+   "language": "en-US"
+  },
+  {
+   "type": "multiple",
+   "q": "下面哪些单词和「twenty」的字母个数相同？",
+   "a": [
+    "red",
+    "orange",
+    "rabbit",
+    "yellow"
+   ],
+   "correctIndices": [
+    1,
+    2,
+    3
+   ],
+   "difficulty": 3,
+   "tip": "yellow、orange、rabbit 都由 6 个字母组成。",
+   "subject": "英语",
+   "level": "三年级",
+   "bank": "三年级-英语",
+   "language": "en-US"
+  },
+  {
+   "type": "multiple",
+   "q": "下面哪些单词和「thirty」属于同一类（数字）？",
+   "a": [
+    "one",
+    "three",
+    "pen",
+    "two"
+   ],
+   "correctIndices": [
+    0,
+    1,
+    3
+   ],
+   "difficulty": 2,
+   "tip": "one、two、three 都属于「数字」类。",
+   "subject": "英语",
+   "level": "三年级",
+   "bank": "三年级-英语",
+   "language": "en-US"
+  },
+  {
+   "type": "multiple",
+   "q": "下面哪些单词和「thirty」的首字母相同？",
+   "a": [
+    "three",
+    "red",
+    "two",
+    "tiger"
+   ],
+   "correctIndices": [
+    0,
+    2,
+    3
+   ],
+   "difficulty": 2,
+   "tip": "tiger、two、three 的首字母都是 t。",
+   "subject": "英语",
+   "level": "三年级",
+   "bank": "三年级-英语",
+   "language": "en-US"
+  },
+  {
+   "type": "multiple",
+   "q": "下面哪些单词和「thirty」的结尾字母相同？",
+   "a": [
+    "red",
+    "sunny",
+    "twenty",
+    "monkey"
+   ],
+   "correctIndices": [
+    1,
+    2,
+    3
+   ],
+   "difficulty": 3,
+   "tip": "monkey、twenty、sunny 的结尾字母都是 y。",
+   "subject": "英语",
+   "level": "三年级",
+   "bank": "三年级-英语",
+   "language": "en-US"
+  },
+  {
+   "type": "multiple",
+   "q": "下面哪些单词和「thirty」的字母个数相同？",
+   "a": [
+    "yellow",
+    "rabbit",
+    "orange",
+    "red"
+   ],
+   "correctIndices": [
+    0,
+    1,
+    2
+   ],
+   "difficulty": 3,
+   "tip": "yellow、orange、rabbit 都由 6 个字母组成。",
+   "subject": "英语",
+   "level": "三年级",
+   "bank": "三年级-英语",
+   "language": "en-US"
+  },
+  {
+   "type": "multiple",
+   "q": "下面哪些单词和「eraser」属于同一类（学习用品）？",
+   "a": [
+    "book",
+    "Thursday",
+    "pencil",
+    "pen"
+   ],
+   "correctIndices": [
+    0,
+    2,
+    3
+   ],
+   "difficulty": 2,
+   "tip": "book、pen、pencil 都属于「学习用品」类。",
+   "subject": "英语",
+   "level": "三年级",
+   "bank": "三年级-英语",
+   "language": "en-US"
+  },
+  {
+   "type": "multiple",
+   "q": "下面哪些单词和「eraser」的首字母相同？",
+   "a": [
+    "eight",
+    "red",
+    "eleven",
+    "elephant"
+   ],
+   "correctIndices": [
+    0,
+    2,
+    3
+   ],
+   "difficulty": 2,
+   "tip": "elephant、eight、eleven 的首字母都是 e。",
+   "subject": "英语",
+   "level": "三年级",
+   "bank": "三年级-英语",
+   "language": "en-US"
+  },
+  {
+   "type": "multiple",
+   "q": "下面哪些单词和「eraser」的结尾字母相同？",
+   "a": [
+    "red",
+    "four",
+    "tiger",
+    "mother"
+   ],
+   "correctIndices": [
+    1,
+    2,
+    3
+   ],
+   "difficulty": 3,
+   "tip": "tiger、four、mother 的结尾字母都是 r。",
+   "subject": "英语",
+   "level": "三年级",
+   "bank": "三年级-英语",
+   "language": "en-US"
+  },
+  {
+   "type": "multiple",
+   "q": "下面哪些单词和「eraser」的字母个数相同？",
+   "a": [
+    "rabbit",
+    "orange",
+    "red",
+    "yellow"
+   ],
+   "correctIndices": [
+    0,
+    1,
+    3
+   ],
+   "difficulty": 3,
+   "tip": "yellow、orange、rabbit 都由 6 个字母组成。",
+   "subject": "英语",
+   "level": "三年级",
+   "bank": "三年级-英语",
+   "language": "en-US"
+  },
+  {
+   "type": "multiple",
+   "q": "下面哪些单词和「crayon」属于同一类（学习用品）？",
+   "a": [
+    "happy",
+    "book",
+    "pencil",
+    "pen"
+   ],
+   "correctIndices": [
+    1,
+    2,
+    3
+   ],
+   "difficulty": 2,
+   "tip": "book、pen、pencil 都属于「学习用品」类。",
+   "subject": "英语",
+   "level": "三年级",
+   "bank": "三年级-英语",
+   "language": "en-US"
+  },
+  {
+   "type": "multiple",
+   "q": "下面哪些单词和「crayon」的首字母相同？",
+   "a": [
+    "cake",
+    "cat",
+    "red",
+    "chair"
+   ],
+   "correctIndices": [
+    0,
+    1,
+    3
+   ],
+   "difficulty": 2,
+   "tip": "cat、chair、cake 的首字母都是 c。",
+   "subject": "英语",
+   "level": "三年级",
+   "bank": "三年级-英语",
+   "language": "en-US"
+  },
+  {
+   "type": "multiple",
+   "q": "下面哪些单词和「crayon」的结尾字母相同？",
+   "a": [
+    "green",
+    "seven",
+    "red",
+    "ten"
+   ],
+   "correctIndices": [
+    0,
+    1,
+    3
+   ],
+   "difficulty": 3,
+   "tip": "green、seven、ten 的结尾字母都是 n。",
+   "subject": "英语",
+   "level": "三年级",
+   "bank": "三年级-英语",
+   "language": "en-US"
+  },
+  {
+   "type": "multiple",
+   "q": "下面哪些单词和「crayon」的字母个数相同？",
+   "a": [
+    "orange",
+    "yellow",
+    "red",
+    "rabbit"
+   ],
+   "correctIndices": [
+    0,
+    1,
+    3
+   ],
+   "difficulty": 3,
+   "tip": "yellow、orange、rabbit 都由 6 个字母组成。",
+   "subject": "英语",
+   "level": "三年级",
+   "bank": "三年级-英语",
+   "language": "en-US"
+  },
+  {
+   "type": "multiple",
+   "q": "下面哪些单词和「box」属于同一类（学习用品）？",
+   "a": [
+    "book",
+    "pen",
+    "hand",
+    "pencil"
+   ],
+   "correctIndices": [
+    0,
+    1,
+    3
+   ],
+   "difficulty": 2,
+   "tip": "book、pen、pencil 都属于「学习用品」类。",
+   "subject": "英语",
+   "level": "三年级",
+   "bank": "三年级-英语",
+   "language": "en-US"
+  },
+  {
+   "type": "multiple",
+   "q": "下面哪些单词和「box」的首字母相同？",
+   "a": [
+    "black",
+    "blue",
+    "red",
+    "bird"
+   ],
+   "correctIndices": [
+    0,
+    1,
+    3
+   ],
+   "difficulty": 2,
+   "tip": "blue、black、bird 的首字母都是 b。",
+   "subject": "英语",
+   "level": "三年级",
+   "bank": "三年级-英语",
+   "language": "en-US"
+  },
+  {
+   "type": "multiple",
+   "q": "下面哪些单词和「box」的字母个数相同？",
+   "a": [
+    "cat",
+    "dog",
+    "red",
+    "blue"
+   ],
+   "correctIndices": [
+    0,
+    1,
+    2
+   ],
+   "difficulty": 3,
+   "tip": "red、cat、dog 都由 3 个字母组成。",
+   "subject": "英语",
+   "level": "三年级",
+   "bank": "三年级-英语",
+   "language": "en-US"
+  },
+  {
+   "type": "multiple",
+   "q": "下面哪些单词和「juice」属于同一类（食物）？",
+   "a": [
+    "foot",
+    "apple",
+    "banana",
+    "cake"
+   ],
+   "correctIndices": [
+    1,
+    2,
+    3
+   ],
+   "difficulty": 2,
+   "tip": "apple、banana、cake 都属于「食物」类。",
+   "subject": "英语",
+   "level": "三年级",
+   "bank": "三年级-英语",
+   "language": "en-US"
+  },
+  {
+   "type": "multiple",
+   "q": "下面哪些单词和「juice」的结尾字母相同？",
+   "a": [
+    "white",
+    "orange",
+    "blue",
+    "red"
+   ],
+   "correctIndices": [
+    0,
+    1,
+    2
+   ],
+   "difficulty": 3,
+   "tip": "blue、white、orange 的结尾字母都是 e。",
+   "subject": "英语",
+   "level": "三年级",
+   "bank": "三年级-英语",
+   "language": "en-US"
+  },
+  {
+   "type": "multiple",
+   "q": "下面哪些单词和「juice」的字母个数相同？",
+   "a": [
+    "white",
+    "black",
+    "green",
+    "red"
+   ],
+   "correctIndices": [
+    0,
+    1,
+    2
+   ],
+   "difficulty": 3,
+   "tip": "green、black、white 都由 5 个字母组成。",
+   "subject": "英语",
+   "level": "三年级",
+   "bank": "三年级-英语",
+   "language": "en-US"
+  },
+  {
+   "type": "multiple",
+   "q": "下面哪些单词和「noodles」属于同一类（食物）？",
+   "a": [
+    "apple",
+    "star",
+    "banana",
+    "cake"
+   ],
+   "correctIndices": [
+    0,
+    2,
+    3
+   ],
+   "difficulty": 2,
+   "tip": "apple、banana、cake 都属于「食物」类。",
+   "subject": "英语",
+   "level": "三年级",
+   "bank": "三年级-英语",
+   "language": "en-US"
+  },
+  {
+   "type": "multiple",
+   "q": "下面哪些单词和「noodles」的字母个数相同？",
+   "a": [
+    "brother",
+    "grandpa",
+    "red",
+    "grandma"
+   ],
+   "correctIndices": [
+    0,
+    1,
+    3
+   ],
+   "difficulty": 3,
+   "tip": "brother、grandma、grandpa 都由 7 个字母组成。",
+   "subject": "英语",
+   "level": "三年级",
+   "bank": "三年级-英语",
+   "language": "en-US"
+  },
+  {
+   "type": "multiple",
+   "q": "下面哪些单词和「foot」属于同一类（身体部位）？",
+   "a": [
+    "hand",
+    "speak",
+    "eye",
+    "ear"
+   ],
+   "correctIndices": [
+    0,
+    2,
+    3
+   ],
+   "difficulty": 2,
+   "tip": "hand、eye、ear 都属于「身体部位」类。",
+   "subject": "英语",
+   "level": "三年级",
+   "bank": "三年级-英语",
+   "language": "en-US"
+  },
+  {
+   "type": "multiple",
+   "q": "下面哪些单词和「foot」的首字母相同？",
+   "a": [
+    "fish",
+    "red",
+    "four",
+    "five"
+   ],
+   "correctIndices": [
+    0,
+    2,
+    3
+   ],
+   "difficulty": 2,
+   "tip": "fish、four、five 的首字母都是 f。",
+   "subject": "英语",
+   "level": "三年级",
+   "bank": "三年级-英语",
+   "language": "en-US"
+  },
+  {
+   "type": "multiple",
+   "q": "下面哪些单词和「foot」的结尾字母相同？",
+   "a": [
+    "cat",
+    "red",
+    "elephant",
+    "rabbit"
+   ],
+   "correctIndices": [
+    0,
+    2,
+    3
+   ],
+   "difficulty": 3,
+   "tip": "cat、rabbit、elephant 的结尾字母都是 t。",
+   "subject": "英语",
+   "level": "三年级",
+   "bank": "三年级-英语",
+   "language": "en-US"
+  },
+  {
+   "type": "multiple",
+   "q": "下面哪些单词和「foot」的字母个数相同？",
+   "a": [
+    "red",
+    "pink",
+    "blue",
+    "duck"
+   ],
+   "correctIndices": [
+    1,
+    2,
+    3
+   ],
+   "difficulty": 3,
+   "tip": "blue、pink、duck 都由 4 个字母组成。",
+   "subject": "英语",
+   "level": "三年级",
+   "bank": "三年级-英语",
+   "language": "en-US"
+  },
+  {
+   "type": "multiple",
+   "q": "下面哪些单词和「head」属于同一类（身体部位）？",
+   "a": [
+    "ear",
+    "eye",
+    "hand",
+    "dance"
+   ],
+   "correctIndices": [
+    0,
+    1,
+    2
+   ],
+   "difficulty": 2,
+   "tip": "hand、eye、ear 都属于「身体部位」类。",
+   "subject": "英语",
+   "level": "三年级",
+   "bank": "三年级-英语",
+   "language": "en-US"
+  },
+  {
+   "type": "multiple",
+   "q": "下面哪些单词和「head」的首字母相同？",
+   "a": [
+    "red",
+    "hot",
+    "hand",
+    "happy"
+   ],
+   "correctIndices": [
+    1,
+    2,
+    3
+   ],
+   "difficulty": 2,
+   "tip": "hand、happy、hot 的首字母都是 h。",
+   "subject": "英语",
+   "level": "三年级",
+   "bank": "三年级-英语",
+   "language": "en-US"
+  },
+  {
+   "type": "multiple",
+   "q": "下面哪些单词和「head」的结尾字母相同？",
+   "a": [
+    "red",
+    "bird",
+    "blue",
+    "bread"
+   ],
+   "correctIndices": [
+    0,
+    1,
+    3
+   ],
+   "difficulty": 3,
+   "tip": "red、bird、bread 的结尾字母都是 d。",
+   "subject": "英语",
+   "level": "三年级",
+   "bank": "三年级-英语",
+   "language": "en-US"
+  },
+  {
+   "type": "multiple",
+   "q": "下面哪些单词和「head」的字母个数相同？",
+   "a": [
+    "blue",
+    "duck",
+    "red",
+    "pink"
+   ],
+   "correctIndices": [
+    0,
+    1,
+    3
+   ],
+   "difficulty": 3,
+   "tip": "blue、pink、duck 都由 4 个字母组成。",
+   "subject": "英语",
+   "level": "三年级",
+   "bank": "三年级-英语",
+   "language": "en-US"
+  },
+  {
+   "type": "multiple",
+   "q": "下面哪些单词和「sunny」属于同一类（天气）？",
+   "a": [
+    "shoe",
+    "rainy",
+    "windy",
+    "cloudy"
+   ],
+   "correctIndices": [
+    1,
+    2,
+    3
+   ],
+   "difficulty": 2,
+   "tip": "rainy、windy、cloudy 都属于「天气」类。",
+   "subject": "英语",
+   "level": "三年级",
+   "bank": "三年级-英语",
+   "language": "en-US"
+  },
+  {
+   "type": "multiple",
+   "q": "下面哪些单词和「sunny」的首字母相同？",
+   "a": [
+    "seven",
+    "sister",
+    "six",
+    "red"
+   ],
+   "correctIndices": [
+    0,
+    1,
+    2
+   ],
+   "difficulty": 2,
+   "tip": "six、seven、sister 的首字母都是 s。",
+   "subject": "英语",
+   "level": "三年级",
+   "bank": "三年级-英语",
+   "language": "en-US"
+  },
+  {
+   "type": "multiple",
+   "q": "下面哪些单词和「sunny」的结尾字母相同？",
+   "a": [
+    "twenty",
+    "thirty",
+    "red",
+    "monkey"
+   ],
+   "correctIndices": [
+    0,
+    1,
+    3
+   ],
+   "difficulty": 3,
+   "tip": "monkey、twenty、thirty 的结尾字母都是 y。",
+   "subject": "英语",
+   "level": "三年级",
+   "bank": "三年级-英语",
+   "language": "en-US"
+  },
+  {
+   "type": "multiple",
+   "q": "下面哪些单词和「sunny」的字母个数相同？",
+   "a": [
+    "green",
+    "red",
+    "black",
+    "white"
+   ],
+   "correctIndices": [
+    0,
+    2,
+    3
+   ],
+   "difficulty": 3,
+   "tip": "green、black、white 都由 5 个字母组成。",
+   "subject": "英语",
+   "level": "三年级",
+   "bank": "三年级-英语",
+   "language": "en-US"
+  },
+  {
+   "type": "multiple",
+   "q": "下面哪些单词和「rainy」属于同一类（天气）？",
+   "a": [
+    "twelve",
+    "cloudy",
+    "windy",
+    "sunny"
+   ],
+   "correctIndices": [
+    1,
+    2,
+    3
+   ],
+   "difficulty": 2,
+   "tip": "sunny、windy、cloudy 都属于「天气」类。",
+   "subject": "英语",
+   "level": "三年级",
+   "bank": "三年级-英语",
+   "language": "en-US"
+  },
+  {
+   "type": "multiple",
+   "q": "下面哪些单词和「rainy」的首字母相同？",
+   "a": [
+    "rabbit",
+    "blue",
+    "ruler",
+    "red"
+   ],
+   "correctIndices": [
+    0,
+    2,
+    3
+   ],
+   "difficulty": 2,
+   "tip": "red、rabbit、ruler 的首字母都是 r。",
+   "subject": "英语",
+   "level": "三年级",
+   "bank": "三年级-英语",
+   "language": "en-US"
+  },
+  {
+   "type": "multiple",
+   "q": "下面哪些单词和「rainy」的结尾字母相同？",
+   "a": [
+    "red",
+    "thirty",
+    "twenty",
+    "monkey"
+   ],
+   "correctIndices": [
+    1,
+    2,
+    3
+   ],
+   "difficulty": 3,
+   "tip": "monkey、twenty、thirty 的结尾字母都是 y。",
+   "subject": "英语",
+   "level": "三年级",
+   "bank": "三年级-英语",
+   "language": "en-US"
+  },
+  {
+   "type": "multiple",
+   "q": "下面哪些单词和「rainy」的字母个数相同？",
+   "a": [
+    "red",
+    "black",
+    "green",
+    "white"
+   ],
+   "correctIndices": [
+    1,
+    2,
+    3
+   ],
+   "difficulty": 3,
+   "tip": "green、black、white 都由 5 个字母组成。",
+   "subject": "英语",
+   "level": "三年级",
+   "bank": "三年级-英语",
+   "language": "en-US"
+  },
+  {
+   "type": "multiple",
+   "q": "下面哪些单词和「Monday」属于同一类（星期）？",
+   "a": [
+    "Saturday",
+    "eye",
+    "Friday",
+    "Tuesday"
+   ],
+   "correctIndices": [
+    0,
+    2,
+    3
+   ],
+   "difficulty": 2,
+   "tip": "Tuesday、Friday、Saturday 都属于「星期」类。",
+   "subject": "英语",
+   "level": "三年级",
+   "bank": "三年级-英语",
+   "language": "en-US"
+  },
+  {
+   "type": "multiple",
+   "q": "下面哪些单词和「Monday」的首字母相同？",
+   "a": [
+    "milk",
+    "monkey",
+    "mother",
+    "red"
+   ],
+   "correctIndices": [
+    0,
+    1,
+    2
+   ],
+   "difficulty": 2,
+   "tip": "monkey、mother、milk 的首字母都是 m。",
+   "subject": "英语",
+   "level": "三年级",
+   "bank": "三年级-英语",
+   "language": "en-US"
+  },
+  {
+   "type": "multiple",
+   "q": "下面哪些单词和「Monday」的结尾字母相同？",
+   "a": [
+    "thirty",
+    "red",
+    "monkey",
+    "twenty"
+   ],
+   "correctIndices": [
+    0,
+    2,
+    3
+   ],
+   "difficulty": 3,
+   "tip": "monkey、twenty、thirty 的结尾字母都是 y。",
+   "subject": "英语",
+   "level": "三年级",
+   "bank": "三年级-英语",
+   "language": "en-US"
+  },
+  {
+   "type": "multiple",
+   "q": "下面哪些单词和「Monday」的字母个数相同？",
+   "a": [
+    "orange",
+    "rabbit",
+    "yellow",
+    "red"
+   ],
+   "correctIndices": [
+    0,
+    1,
+    2
+   ],
+   "difficulty": 3,
+   "tip": "yellow、orange、rabbit 都由 6 个字母组成。",
+   "subject": "英语",
+   "level": "三年级",
+   "bank": "三年级-英语",
+   "language": "en-US"
+  },
+  {
+   "type": "multiple",
+   "q": "下面哪些单词和「Tuesday」属于同一类（星期）？",
+   "a": [
+    "Monday",
+    "Friday",
+    "big",
+    "Saturday"
+   ],
+   "correctIndices": [
+    0,
+    1,
+    3
+   ],
+   "difficulty": 2,
+   "tip": "Monday、Friday、Saturday 都属于「星期」类。",
+   "subject": "英语",
+   "level": "三年级",
+   "bank": "三年级-英语",
+   "language": "en-US"
+  },
+  {
+   "type": "multiple",
+   "q": "下面哪些单词和「Tuesday」的首字母相同？",
+   "a": [
+    "three",
+    "red",
+    "two",
+    "tiger"
+   ],
+   "correctIndices": [
+    0,
+    2,
+    3
+   ],
+   "difficulty": 2,
+   "tip": "tiger、two、three 的首字母都是 t。",
+   "subject": "英语",
+   "level": "三年级",
+   "bank": "三年级-英语",
+   "language": "en-US"
+  },
+  {
+   "type": "multiple",
+   "q": "下面哪些单词和「Tuesday」的结尾字母相同？",
+   "a": [
+    "twenty",
+    "monkey",
+    "thirty",
+    "red"
+   ],
+   "correctIndices": [
+    0,
+    1,
+    2
+   ],
+   "difficulty": 3,
+   "tip": "monkey、twenty、thirty 的结尾字母都是 y。",
+   "subject": "英语",
+   "level": "三年级",
+   "bank": "三年级-英语",
+   "language": "en-US"
+  },
+  {
+   "type": "multiple",
+   "q": "下面哪些单词和「Tuesday」的字母个数相同？",
+   "a": [
+    "brother",
+    "red",
+    "grandpa",
+    "grandma"
+   ],
+   "correctIndices": [
+    0,
+    2,
+    3
+   ],
+   "difficulty": 3,
+   "tip": "brother、grandma、grandpa 都由 7 个字母组成。",
+   "subject": "英语",
+   "level": "三年级",
+   "bank": "三年级-英语",
+   "language": "en-US"
+  },
+  {
+   "type": "multiple",
+   "q": "下面哪些单词和「Friday」属于同一类（星期）？",
+   "a": [
+    "Monday",
+    "Saturday",
+    "twenty",
+    "Tuesday"
+   ],
+   "correctIndices": [
+    0,
+    1,
+    3
+   ],
+   "difficulty": 2,
+   "tip": "Monday、Tuesday、Saturday 都属于「星期」类。",
+   "subject": "英语",
+   "level": "三年级",
+   "bank": "三年级-英语",
+   "language": "en-US"
+  },
+  {
+   "type": "multiple",
+   "q": "下面哪些单词和「Friday」的首字母相同？",
+   "a": [
+    "five",
+    "red",
+    "fish",
+    "four"
+   ],
+   "correctIndices": [
+    0,
+    2,
+    3
+   ],
+   "difficulty": 2,
+   "tip": "fish、four、five 的首字母都是 f。",
+   "subject": "英语",
+   "level": "三年级",
+   "bank": "三年级-英语",
+   "language": "en-US"
+  },
+  {
+   "type": "multiple",
+   "q": "下面哪些单词和「Friday」的结尾字母相同？",
+   "a": [
+    "monkey",
+    "red",
+    "thirty",
+    "twenty"
+   ],
+   "correctIndices": [
+    0,
+    2,
+    3
+   ],
+   "difficulty": 3,
+   "tip": "monkey、twenty、thirty 的结尾字母都是 y。",
+   "subject": "英语",
+   "level": "三年级",
+   "bank": "三年级-英语",
+   "language": "en-US"
+  },
+  {
+   "type": "multiple",
+   "q": "下面哪些单词和「Friday」的字母个数相同？",
+   "a": [
+    "yellow",
+    "rabbit",
+    "red",
+    "orange"
+   ],
+   "correctIndices": [
+    0,
+    1,
+    3
+   ],
+   "difficulty": 3,
+   "tip": "yellow、orange、rabbit 都由 6 个字母组成。",
+   "subject": "英语",
+   "level": "三年级",
+   "bank": "三年级-英语",
+   "language": "en-US"
+  },
+  {
+   "type": "multiple",
+   "q": "下面哪些单词和「Saturday」属于同一类（星期）？",
+   "a": [
+    "Tuesday",
+    "write",
+    "Friday",
+    "Monday"
+   ],
+   "correctIndices": [
+    0,
+    2,
+    3
+   ],
+   "difficulty": 2,
+   "tip": "Monday、Tuesday、Friday 都属于「星期」类。",
+   "subject": "英语",
+   "level": "三年级",
+   "bank": "三年级-英语",
+   "language": "en-US"
+  },
+  {
+   "type": "multiple",
+   "q": "下面哪些单词和「Saturday」的首字母相同？",
+   "a": [
+    "seven",
+    "sister",
+    "six",
+    "red"
+   ],
+   "correctIndices": [
+    0,
+    1,
+    2
+   ],
+   "difficulty": 2,
+   "tip": "six、seven、sister 的首字母都是 s。",
+   "subject": "英语",
+   "level": "三年级",
+   "bank": "三年级-英语",
+   "language": "en-US"
+  },
+  {
+   "type": "multiple",
+   "q": "下面哪些单词和「Saturday」的结尾字母相同？",
+   "a": [
+    "thirty",
+    "monkey",
+    "red",
+    "twenty"
+   ],
+   "correctIndices": [
+    0,
+    1,
+    3
+   ],
+   "difficulty": 3,
+   "tip": "monkey、twenty、thirty 的结尾字母都是 y。",
+   "subject": "英语",
+   "level": "三年级",
+   "bank": "三年级-英语",
+   "language": "en-US"
+  },
+  {
+   "type": "multiple",
+   "q": "下面哪些单词和「Sunday」属于同一类（星期）？",
+   "a": [
+    "Monday",
+    "Tuesday",
+    "Friday",
+    "play"
+   ],
+   "correctIndices": [
+    0,
+    1,
+    2
+   ],
+   "difficulty": 2,
+   "tip": "Monday、Tuesday、Friday 都属于「星期」类。",
+   "subject": "英语",
+   "level": "三年级",
+   "bank": "三年级-英语",
+   "language": "en-US"
+  },
+  {
+   "type": "multiple",
+   "q": "下面哪些单词和「Sunday」的首字母相同？",
+   "a": [
+    "six",
+    "seven",
+    "red",
+    "sister"
+   ],
+   "correctIndices": [
+    0,
+    1,
+    3
+   ],
+   "difficulty": 2,
+   "tip": "six、seven、sister 的首字母都是 s。",
+   "subject": "英语",
+   "level": "三年级",
+   "bank": "三年级-英语",
+   "language": "en-US"
+  },
+  {
+   "type": "multiple",
+   "q": "下面哪些单词和「Sunday」的结尾字母相同？",
+   "a": [
+    "thirty",
+    "twenty",
+    "red",
+    "monkey"
+   ],
+   "correctIndices": [
+    0,
+    1,
+    3
+   ],
+   "difficulty": 3,
+   "tip": "monkey、twenty、thirty 的结尾字母都是 y。",
+   "subject": "英语",
+   "level": "三年级",
+   "bank": "三年级-英语",
+   "language": "en-US"
+  },
+  {
+   "type": "multiple",
+   "q": "下面哪些单词和「Sunday」的字母个数相同？",
+   "a": [
+    "yellow",
+    "orange",
+    "rabbit",
+    "red"
+   ],
+   "correctIndices": [
+    0,
+    1,
+    2
+   ],
+   "difficulty": 3,
+   "tip": "yellow、orange、rabbit 都由 6 个字母组成。",
+   "subject": "英语",
+   "level": "三年级",
+   "bank": "三年级-英语",
+   "language": "en-US"
+  },
+  {
+   "type": "multiple",
+   "q": "下面哪些单词和「swim」属于同一类（动作）？",
+   "a": [
+    "play",
+    "run",
+    "cloudy",
+    "jump"
+   ],
+   "correctIndices": [
+    0,
+    1,
+    3
+   ],
+   "difficulty": 2,
+   "tip": "run、jump、play 都属于「动作」类。",
+   "subject": "英语",
+   "level": "三年级",
+   "bank": "三年级-英语",
+   "language": "en-US"
+  },
+  {
+   "type": "multiple",
+   "q": "下面哪些单词和「swim」的首字母相同？",
+   "a": [
+    "sister",
+    "seven",
+    "red",
+    "six"
+   ],
+   "correctIndices": [
+    0,
+    1,
+    3
+   ],
+   "difficulty": 2,
+   "tip": "six、seven、sister 的首字母都是 s。",
+   "subject": "英语",
+   "level": "三年级",
+   "bank": "三年级-英语",
+   "language": "en-US"
+  },
+  {
+   "type": "multiple",
+   "q": "下面哪些单词和「swim」的字母个数相同？",
+   "a": [
+    "blue",
+    "pink",
+    "red",
+    "duck"
+   ],
+   "correctIndices": [
+    0,
+    1,
+    3
+   ],
+   "difficulty": 3,
+   "tip": "blue、pink、duck 都由 4 个字母组成。",
+   "subject": "英语",
+   "level": "三年级",
+   "bank": "三年级-英语",
+   "language": "en-US"
+  },
+  {
+   "type": "multiple",
+   "q": "下面哪些单词和「dance」属于同一类（动作）？",
+   "a": [
+    "lion",
+    "run",
+    "play",
+    "jump"
+   ],
+   "correctIndices": [
+    1,
+    2,
+    3
+   ],
+   "difficulty": 2,
+   "tip": "run、jump、play 都属于「动作」类。",
+   "subject": "英语",
+   "level": "三年级",
+   "bank": "三年级-英语",
+   "language": "en-US"
+  },
+  {
+   "type": "multiple",
+   "q": "下面哪些单词和「dance」的首字母相同？",
+   "a": [
+    "dog",
+    "red",
+    "duck",
+    "desk"
+   ],
+   "correctIndices": [
+    0,
+    2,
+    3
+   ],
+   "difficulty": 2,
+   "tip": "dog、duck、desk 的首字母都是 d。",
+   "subject": "英语",
+   "level": "三年级",
+   "bank": "三年级-英语",
+   "language": "en-US"
+  },
+  {
+   "type": "multiple",
+   "q": "下面哪些单词和「dance」的结尾字母相同？",
+   "a": [
+    "red",
+    "orange",
+    "white",
+    "blue"
+   ],
+   "correctIndices": [
+    1,
+    2,
+    3
+   ],
+   "difficulty": 3,
+   "tip": "blue、white、orange 的结尾字母都是 e。",
+   "subject": "英语",
+   "level": "三年级",
+   "bank": "三年级-英语",
+   "language": "en-US"
+  },
+  {
+   "type": "multiple",
+   "q": "下面哪些单词和「dance」的字母个数相同？",
+   "a": [
+    "red",
+    "white",
+    "green",
+    "black"
+   ],
+   "correctIndices": [
+    1,
+    2,
+    3
+   ],
+   "difficulty": 3,
+   "tip": "green、black、white 都由 5 个字母组成。",
+   "subject": "英语",
+   "level": "三年级",
+   "bank": "三年级-英语",
+   "language": "en-US"
+  },
+  {
+   "type": "multiple",
+   "q": "下面哪些单词和「write」属于同一类（动作）？",
+   "a": [
+    "run",
+    "twelve",
+    "play",
+    "jump"
+   ],
+   "correctIndices": [
+    0,
+    2,
+    3
+   ],
+   "difficulty": 2,
+   "tip": "run、jump、play 都属于「动作」类。",
+   "subject": "英语",
+   "level": "三年级",
+   "bank": "三年级-英语",
+   "language": "en-US"
+  },
+  {
+   "type": "multiple",
+   "q": "下面哪些单词和「write」的首字母相同？",
+   "a": [
+    "window",
+    "white",
+    "water",
+    "red"
+   ],
+   "correctIndices": [
+    0,
+    1,
+    2
+   ],
+   "difficulty": 2,
+   "tip": "white、water、window 的首字母都是 w。",
+   "subject": "英语",
+   "level": "三年级",
+   "bank": "三年级-英语",
+   "language": "en-US"
+  },
+  {
+   "type": "multiple",
+   "q": "下面哪些单词和「write」的结尾字母相同？",
+   "a": [
+    "blue",
+    "white",
+    "orange",
+    "red"
+   ],
+   "correctIndices": [
+    0,
+    1,
+    2
+   ],
+   "difficulty": 3,
+   "tip": "blue、white、orange 的结尾字母都是 e。",
+   "subject": "英语",
+   "level": "三年级",
+   "bank": "三年级-英语",
+   "language": "en-US"
+  },
+  {
+   "type": "multiple",
+   "q": "下面哪些单词和「write」的字母个数相同？",
+   "a": [
+    "green",
+    "red",
+    "white",
+    "black"
+   ],
+   "correctIndices": [
+    0,
+    2,
+    3
+   ],
+   "difficulty": 3,
+   "tip": "green、black、white 都由 5 个字母组成。",
+   "subject": "英语",
+   "level": "三年级",
+   "bank": "三年级-英语",
+   "language": "en-US"
+  },
+  {
+   "type": "multiple",
+   "q": "下面哪些单词和「draw」属于同一类（动作）？",
+   "a": [
+    "play",
+    "banana",
+    "jump",
+    "run"
+   ],
+   "correctIndices": [
+    0,
+    2,
+    3
+   ],
+   "difficulty": 2,
+   "tip": "run、jump、play 都属于「动作」类。",
+   "subject": "英语",
+   "level": "三年级",
+   "bank": "三年级-英语",
+   "language": "en-US"
+  },
+  {
+   "type": "multiple",
+   "q": "下面哪些单词和「draw」的首字母相同？",
+   "a": [
+    "duck",
+    "red",
+    "desk",
+    "dog"
+   ],
+   "correctIndices": [
+    0,
+    2,
+    3
+   ],
+   "difficulty": 2,
+   "tip": "dog、duck、desk 的首字母都是 d。",
+   "subject": "英语",
+   "level": "三年级",
+   "bank": "三年级-英语",
+   "language": "en-US"
+  },
+  {
+   "type": "multiple",
+   "q": "下面哪些单词和「draw」的字母个数相同？",
+   "a": [
+    "duck",
+    "pink",
+    "blue",
+    "red"
+   ],
+   "correctIndices": [
+    0,
+    1,
+    2
+   ],
+   "difficulty": 3,
+   "tip": "blue、pink、duck 都由 4 个字母组成。",
+   "subject": "英语",
+   "level": "三年级",
+   "bank": "三年级-英语",
+   "language": "en-US"
+  },
+  {
+   "type": "multiple",
+   "q": "下面哪些单词和「sleep」属于同一类（动作）？",
+   "a": [
+    "run",
+    "jump",
+    "shoe",
+    "play"
+   ],
+   "correctIndices": [
+    0,
+    1,
+    3
+   ],
+   "difficulty": 2,
+   "tip": "run、jump、play 都属于「动作」类。",
+   "subject": "英语",
+   "level": "三年级",
+   "bank": "三年级-英语",
+   "language": "en-US"
+  },
+  {
+   "type": "multiple",
+   "q": "下面哪些单词和「sleep」的首字母相同？",
+   "a": [
+    "seven",
+    "six",
+    "sister",
+    "red"
+   ],
+   "correctIndices": [
+    0,
+    1,
+    2
+   ],
+   "difficulty": 2,
+   "tip": "six、seven、sister 的首字母都是 s。",
+   "subject": "英语",
+   "level": "三年级",
+   "bank": "三年级-英语",
+   "language": "en-US"
+  },
+  {
+   "type": "multiple",
+   "q": "下面哪些单词和「sleep」的字母个数相同？",
+   "a": [
+    "green",
+    "red",
+    "white",
+    "black"
+   ],
+   "correctIndices": [
+    0,
+    2,
+    3
+   ],
+   "difficulty": 3,
+   "tip": "green、black、white 都由 5 个字母组成。",
+   "subject": "英语",
+   "level": "三年级",
+   "bank": "三年级-英语",
+   "language": "en-US"
+  },
+  {
+   "type": "multiple",
+   "q": "下面哪些单词和「long」属于同一类（形容词）？",
+   "a": [
+    "small",
+    "sleep",
+    "big",
+    "tall"
+   ],
+   "correctIndices": [
+    0,
+    2,
+    3
+   ],
+   "difficulty": 2,
+   "tip": "big、small、tall 都属于「形容词」类。",
+   "subject": "英语",
+   "level": "三年级",
+   "bank": "三年级-英语",
+   "language": "en-US"
+  },
+  {
+   "type": "multiple",
+   "q": "下面哪些单词和「long」的结尾字母相同？",
+   "a": [
+    "bag",
+    "dog",
+    "pig",
+    "red"
+   ],
+   "correctIndices": [
+    0,
+    1,
+    2
+   ],
+   "difficulty": 3,
+   "tip": "dog、pig、bag 的结尾字母都是 g。",
+   "subject": "英语",
+   "level": "三年级",
+   "bank": "三年级-英语",
+   "language": "en-US"
+  },
+  {
+   "type": "multiple",
+   "q": "下面哪些单词和「long」的字母个数相同？",
+   "a": [
+    "red",
+    "blue",
+    "pink",
+    "duck"
+   ],
+   "correctIndices": [
+    1,
+    2,
+    3
+   ],
+   "difficulty": 3,
+   "tip": "blue、pink、duck 都由 4 个字母组成。",
+   "subject": "英语",
+   "level": "三年级",
+   "bank": "三年级-英语",
+   "language": "en-US"
+  },
+  {
+   "type": "multiple",
+   "q": "下面哪些单词和「sad」属于同一类（形容词）？",
+   "a": [
+    "red",
+    "tall",
+    "big",
+    "small"
+   ],
+   "correctIndices": [
+    1,
+    2,
+    3
+   ],
+   "difficulty": 2,
+   "tip": "big、small、tall 都属于「形容词」类。",
+   "subject": "英语",
+   "level": "三年级",
+   "bank": "三年级-英语",
+   "language": "en-US"
+  },
+  {
+   "type": "multiple",
+   "q": "下面哪些单词和「sad」的首字母相同？",
+   "a": [
+    "six",
+    "sister",
+    "seven",
+    "red"
+   ],
+   "correctIndices": [
+    0,
+    1,
+    2
+   ],
+   "difficulty": 2,
+   "tip": "six、seven、sister 的首字母都是 s。",
+   "subject": "英语",
+   "level": "三年级",
+   "bank": "三年级-英语",
+   "language": "en-US"
+  },
+  {
+   "type": "multiple",
+   "q": "下面哪些单词和「sad」的结尾字母相同？",
+   "a": [
+    "bread",
+    "red",
+    "blue",
+    "bird"
+   ],
+   "correctIndices": [
+    0,
+    1,
+    3
+   ],
+   "difficulty": 3,
+   "tip": "red、bird、bread 的结尾字母都是 d。",
+   "subject": "英语",
+   "level": "三年级",
+   "bank": "三年级-英语",
+   "language": "en-US"
+  },
+  {
+   "type": "multiple",
+   "q": "下面哪些单词和「sad」的字母个数相同？",
+   "a": [
+    "dog",
+    "blue",
+    "red",
+    "cat"
+   ],
+   "correctIndices": [
+    0,
+    2,
+    3
+   ],
+   "difficulty": 3,
+   "tip": "red、cat、dog 都由 3 个字母组成。",
+   "subject": "英语",
+   "level": "三年级",
+   "bank": "三年级-英语",
+   "language": "en-US"
+  },
+  {
+   "type": "multiple",
+   "q": "下面哪些单词和「hot」属于同一类（形容词）？",
+   "a": [
+    "small",
+    "door",
+    "big",
+    "tall"
+   ],
+   "correctIndices": [
+    0,
+    2,
+    3
+   ],
+   "difficulty": 2,
+   "tip": "big、small、tall 都属于「形容词」类。",
+   "subject": "英语",
+   "level": "三年级",
+   "bank": "三年级-英语",
+   "language": "en-US"
+  },
+  {
+   "type": "multiple",
+   "q": "下面哪些单词和「hot」的首字母相同？",
+   "a": [
+    "happy",
+    "hand",
+    "head",
+    "red"
+   ],
+   "correctIndices": [
+    0,
+    1,
+    2
+   ],
+   "difficulty": 2,
+   "tip": "hand、head、happy 的首字母都是 h。",
+   "subject": "英语",
+   "level": "三年级",
+   "bank": "三年级-英语",
+   "language": "en-US"
+  },
+  {
+   "type": "multiple",
+   "q": "下面哪些单词和「hot」的结尾字母相同？",
+   "a": [
+    "red",
+    "rabbit",
+    "cat",
+    "elephant"
+   ],
+   "correctIndices": [
+    1,
+    2,
+    3
+   ],
+   "difficulty": 3,
+   "tip": "cat、rabbit、elephant 的结尾字母都是 t。",
+   "subject": "英语",
+   "level": "三年级",
+   "bank": "三年级-英语",
+   "language": "en-US"
+  },
+  {
+   "type": "multiple",
+   "q": "下面哪些单词和「hot」的字母个数相同？",
+   "a": [
+    "cat",
+    "dog",
+    "blue",
+    "red"
+   ],
+   "correctIndices": [
+    0,
+    1,
+    3
+   ],
+   "difficulty": 3,
+   "tip": "red、cat、dog 都由 3 个字母组成。",
+   "subject": "英语",
+   "level": "三年级",
+   "bank": "三年级-英语",
+   "language": "en-US"
+  },
+  {
+   "type": "multiple",
+   "q": "下面哪些单词和「cold」属于同一类（形容词）？",
+   "a": [
+    "tall",
+    "big",
+    "window",
+    "small"
+   ],
+   "correctIndices": [
+    0,
+    1,
+    3
+   ],
+   "difficulty": 2,
+   "tip": "big、small、tall 都属于「形容词」类。",
+   "subject": "英语",
+   "level": "三年级",
+   "bank": "三年级-英语",
+   "language": "en-US"
+  },
+  {
+   "type": "multiple",
+   "q": "下面哪些单词和「cold」的首字母相同？",
+   "a": [
+    "chair",
+    "cat",
+    "crayon",
+    "red"
+   ],
+   "correctIndices": [
+    0,
+    1,
+    2
+   ],
+   "difficulty": 2,
+   "tip": "cat、chair、crayon 的首字母都是 c。",
+   "subject": "英语",
+   "level": "三年级",
+   "bank": "三年级-英语",
+   "language": "en-US"
+  },
+  {
+   "type": "boolean",
+   "q": "「monkey」的中文意思是「猴子」。",
+   "a": [
+    "正确",
+    "错误"
+   ],
+   "k": 0,
+   "difficulty": 1,
+   "tip": "monkey 的意思是「猴子」。",
+   "subject": "英语",
+   "level": "三年级",
+   "bank": "三年级-英语",
+   "language": "en-US"
+  },
+  {
+   "type": "boolean",
+   "q": "单词「monkey」的首字母是「r」。",
+   "a": [
+    "正确",
+    "错误"
+   ],
+   "k": 1,
+   "difficulty": 1,
+   "tip": "monkey 的首字母是 m。",
+   "subject": "英语",
+   "level": "三年级",
+   "bank": "三年级-英语",
+   "language": "en-US"
+  },
+  {
+   "type": "boolean",
+   "q": "「monkey」这个单词由 6 个字母组成。",
+   "a": [
+    "正确",
+    "错误"
+   ],
+   "k": 0,
+   "difficulty": 2,
+   "tip": "monkey 由 6 个字母组成。",
+   "subject": "英语",
+   "level": "三年级",
+   "bank": "三年级-英语",
+   "language": "en-US"
+  },
+  {
+   "type": "boolean",
+   "q": "「a monkey」这个短语的冠词使用正确。",
+   "a": [
+    "正确",
+    "错误"
+   ],
+   "k": 0,
+   "difficulty": 2,
+   "tip": "monkey 前要用 a。",
+   "subject": "英语",
+   "level": "三年级",
+   "bank": "三年级-英语",
+   "language": "en-US"
+  },
+  {
+   "type": "boolean",
+   "q": "「monkey」的复数形式是「monkeys」。",
+   "a": [
+    "正确",
+    "错误"
+   ],
+   "k": 0,
+   "difficulty": 2,
+   "tip": "monkey 的复数形式是 monkeys。",
+   "subject": "英语",
+   "level": "三年级",
+   "bank": "三年级-英语",
+   "language": "en-US"
+  },
+  {
+   "type": "boolean",
+   "q": "「tiger」的中文意思是「手」。",
+   "a": [
+    "正确",
+    "错误"
+   ],
+   "k": 1,
+   "difficulty": 1,
+   "tip": "tiger 的意思是「老虎」，不是「手」。",
+   "subject": "英语",
+   "level": "三年级",
+   "bank": "三年级-英语",
+   "language": "en-US"
+  },
+  {
+   "type": "boolean",
+   "q": "单词「tiger」的首字母是「t」。",
+   "a": [
+    "正确",
+    "错误"
+   ],
+   "k": 0,
+   "difficulty": 1,
+   "tip": "tiger 的首字母是 t。",
+   "subject": "英语",
+   "level": "三年级",
+   "bank": "三年级-英语",
+   "language": "en-US"
+  },
+  {
+   "type": "boolean",
+   "q": "「tiger」这个单词由 6 个字母组成。",
+   "a": [
+    "正确",
+    "错误"
+   ],
+   "k": 1,
+   "difficulty": 2,
+   "tip": "tiger 由 5 个字母组成。",
+   "subject": "英语",
+   "level": "三年级",
+   "bank": "三年级-英语",
+   "language": "en-US"
+  },
+  {
+   "type": "boolean",
+   "q": "「an tiger」这个短语的冠词使用正确。",
+   "a": [
+    "正确",
+    "错误"
+   ],
+   "k": 1,
+   "difficulty": 2,
+   "tip": "tiger 前要用 a。",
+   "subject": "英语",
+   "level": "三年级",
+   "bank": "三年级-英语",
+   "language": "en-US"
+  },
+  {
+   "type": "boolean",
+   "q": "「tiger」的复数形式是「tigeres」。",
+   "a": [
+    "正确",
+    "错误"
+   ],
+   "k": 1,
+   "difficulty": 2,
+   "tip": "tiger 的复数形式是 tigers。",
+   "subject": "英语",
+   "level": "三年级",
+   "bank": "三年级-英语",
+   "language": "en-US"
+  },
+  {
+   "type": "boolean",
+   "q": "「elephant」的中文意思是「大象」。",
+   "a": [
+    "正确",
+    "错误"
+   ],
+   "k": 0,
+   "difficulty": 1,
+   "tip": "elephant 的意思是「大象」。",
+   "subject": "英语",
+   "level": "三年级",
+   "bank": "三年级-英语",
+   "language": "en-US"
+  },
+  {
+   "type": "boolean",
+   "q": "单词「elephant」的首字母是「q」。",
+   "a": [
+    "正确",
+    "错误"
+   ],
+   "k": 1,
+   "difficulty": 1,
+   "tip": "elephant 的首字母是 e。",
+   "subject": "英语",
+   "level": "三年级",
+   "bank": "三年级-英语",
+   "language": "en-US"
+  },
+  {
+   "type": "boolean",
+   "q": "「elephant」这个单词由 8 个字母组成。",
+   "a": [
+    "正确",
+    "错误"
+   ],
+   "k": 0,
+   "difficulty": 2,
+   "tip": "elephant 由 8 个字母组成。",
+   "subject": "英语",
+   "level": "三年级",
+   "bank": "三年级-英语",
+   "language": "en-US"
+  },
+  {
+   "type": "boolean",
+   "q": "「an elephant」这个短语的冠词使用正确。",
+   "a": [
+    "正确",
+    "错误"
+   ],
+   "k": 0,
+   "difficulty": 2,
+   "tip": "elephant 前要用 an。",
+   "subject": "英语",
+   "level": "三年级",
+   "bank": "三年级-英语",
+   "language": "en-US"
+  },
+  {
+   "type": "boolean",
+   "q": "「elephant」的复数形式是「elephants」。",
+   "a": [
+    "正确",
+    "错误"
+   ],
+   "k": 0,
+   "difficulty": 2,
+   "tip": "elephant 的复数形式是 elephants。",
+   "subject": "英语",
+   "level": "三年级",
+   "bank": "三年级-英语",
+   "language": "en-US"
+  },
+  {
+   "type": "boolean",
+   "q": "「twenty」的中文意思是「二十」。",
+   "a": [
+    "正确",
+    "错误"
+   ],
+   "k": 0,
+   "difficulty": 1,
+   "tip": "twenty 的意思是「二十」。",
+   "subject": "英语",
+   "level": "三年级",
+   "bank": "三年级-英语",
+   "language": "en-US"
+  },
+  {
+   "type": "boolean",
+   "q": "单词「twenty」的首字母是「g」。",
+   "a": [
+    "正确",
+    "错误"
+   ],
+   "k": 1,
+   "difficulty": 1,
+   "tip": "twenty 的首字母是 t。",
+   "subject": "英语",
+   "level": "三年级",
+   "bank": "三年级-英语",
+   "language": "en-US"
+  },
+  {
+   "type": "boolean",
+   "q": "「twenty」这个单词由 6 个字母组成。",
+   "a": [
+    "正确",
+    "错误"
+   ],
+   "k": 0,
+   "difficulty": 2,
+   "tip": "twenty 由 6 个字母组成。",
+   "subject": "英语",
+   "level": "三年级",
+   "bank": "三年级-英语",
+   "language": "en-US"
+  },
+  {
+   "type": "boolean",
+   "q": "「thirty」的中文意思是「晴朗的」。",
+   "a": [
+    "正确",
+    "错误"
+   ],
+   "k": 1,
+   "difficulty": 1,
+   "tip": "thirty 的意思是「三十」，不是「晴朗的」。",
+   "subject": "英语",
+   "level": "三年级",
+   "bank": "三年级-英语",
+   "language": "en-US"
+  },
+  {
+   "type": "boolean",
+   "q": "单词「thirty」的首字母是「t」。",
+   "a": [
+    "正确",
+    "错误"
+   ],
+   "k": 0,
+   "difficulty": 1,
+   "tip": "thirty 的首字母是 t。",
+   "subject": "英语",
+   "level": "三年级",
+   "bank": "三年级-英语",
+   "language": "en-US"
+  },
+  {
+   "type": "boolean",
+   "q": "「thirty」这个单词由 7 个字母组成。",
+   "a": [
+    "正确",
+    "错误"
+   ],
+   "k": 1,
+   "difficulty": 2,
+   "tip": "thirty 由 6 个字母组成。",
+   "subject": "英语",
+   "level": "三年级",
+   "bank": "三年级-英语",
+   "language": "en-US"
+  },
+  {
+   "type": "boolean",
+   "q": "「eraser」的中文意思是「绿色」。",
+   "a": [
+    "正确",
+    "错误"
+   ],
+   "k": 1,
+   "difficulty": 1,
+   "tip": "eraser 的意思是「橡皮」，不是「绿色」。",
+   "subject": "英语",
+   "level": "三年级",
+   "bank": "三年级-英语",
+   "language": "en-US"
+  },
+  {
+   "type": "boolean",
+   "q": "单词「eraser」的首字母是「e」。",
+   "a": [
+    "正确",
+    "错误"
+   ],
+   "k": 0,
+   "difficulty": 1,
+   "tip": "eraser 的首字母是 e。",
+   "subject": "英语",
+   "level": "三年级",
+   "bank": "三年级-英语",
+   "language": "en-US"
+  },
+  {
+   "type": "boolean",
+   "q": "「eraser」这个单词由 7 个字母组成。",
+   "a": [
+    "正确",
+    "错误"
+   ],
+   "k": 1,
+   "difficulty": 2,
+   "tip": "eraser 由 6 个字母组成。",
+   "subject": "英语",
+   "level": "三年级",
+   "bank": "三年级-英语",
+   "language": "en-US"
+  },
+  {
+   "type": "boolean",
+   "q": "「a eraser」这个短语的冠词使用正确。",
+   "a": [
+    "正确",
+    "错误"
+   ],
+   "k": 1,
+   "difficulty": 2,
+   "tip": "eraser 前要用 an。",
+   "subject": "英语",
+   "level": "三年级",
+   "bank": "三年级-英语",
+   "language": "en-US"
+  },
+  {
+   "type": "boolean",
+   "q": "「eraser」的复数形式是「eraseres」。",
+   "a": [
+    "正确",
+    "错误"
+   ],
+   "k": 1,
+   "difficulty": 2,
+   "tip": "eraser 的复数形式是 erasers。",
+   "subject": "英语",
+   "level": "三年级",
+   "bank": "三年级-英语",
+   "language": "en-US"
+  },
+  {
+   "type": "boolean",
+   "q": "「crayon」的中文意思是「蜡笔」。",
+   "a": [
+    "正确",
+    "错误"
+   ],
+   "k": 0,
+   "difficulty": 1,
+   "tip": "crayon 的意思是「蜡笔」。",
+   "subject": "英语",
+   "level": "三年级",
+   "bank": "三年级-英语",
+   "language": "en-US"
+  },
+  {
+   "type": "boolean",
+   "q": "单词「crayon」的首字母是「r」。",
+   "a": [
+    "正确",
+    "错误"
+   ],
+   "k": 1,
+   "difficulty": 1,
+   "tip": "crayon 的首字母是 c。",
+   "subject": "英语",
+   "level": "三年级",
+   "bank": "三年级-英语",
+   "language": "en-US"
+  },
+  {
+   "type": "boolean",
+   "q": "「crayon」这个单词由 6 个字母组成。",
+   "a": [
+    "正确",
+    "错误"
+   ],
+   "k": 0,
+   "difficulty": 2,
+   "tip": "crayon 由 6 个字母组成。",
+   "subject": "英语",
+   "level": "三年级",
+   "bank": "三年级-英语",
+   "language": "en-US"
+  },
+  {
+   "type": "boolean",
+   "q": "「a crayon」这个短语的冠词使用正确。",
+   "a": [
+    "正确",
+    "错误"
+   ],
+   "k": 0,
+   "difficulty": 2,
+   "tip": "crayon 前要用 a。",
+   "subject": "英语",
+   "level": "三年级",
+   "bank": "三年级-英语",
+   "language": "en-US"
+  },
+  {
+   "type": "boolean",
+   "q": "「crayon」的复数形式是「crayons」。",
+   "a": [
+    "正确",
+    "错误"
+   ],
+   "k": 0,
+   "difficulty": 2,
+   "tip": "crayon 的复数形式是 crayons。",
+   "subject": "英语",
+   "level": "三年级",
+   "bank": "三年级-英语",
+   "language": "en-US"
+  },
+  {
+   "type": "boolean",
+   "q": "「box」的中文意思是「鱼」。",
+   "a": [
+    "正确",
+    "错误"
+   ],
+   "k": 1,
+   "difficulty": 1,
+   "tip": "box 的意思是「盒子」，不是「鱼」。",
+   "subject": "英语",
+   "level": "三年级",
+   "bank": "三年级-英语",
+   "language": "en-US"
+  },
+  {
+   "type": "boolean",
+   "q": "单词「box」的首字母是「b」。",
+   "a": [
+    "正确",
+    "错误"
+   ],
+   "k": 0,
+   "difficulty": 1,
+   "tip": "box 的首字母是 b。",
+   "subject": "英语",
+   "level": "三年级",
+   "bank": "三年级-英语",
+   "language": "en-US"
+  },
+  {
+   "type": "boolean",
+   "q": "「box」这个单词由 4 个字母组成。",
+   "a": [
+    "正确",
+    "错误"
+   ],
+   "k": 1,
+   "difficulty": 2,
+   "tip": "box 由 3 个字母组成。",
+   "subject": "英语",
+   "level": "三年级",
+   "bank": "三年级-英语",
+   "language": "en-US"
+  },
+  {
+   "type": "boolean",
+   "q": "「an box」这个短语的冠词使用正确。",
+   "a": [
+    "正确",
+    "错误"
+   ],
+   "k": 1,
+   "difficulty": 2,
+   "tip": "box 前要用 a。",
+   "subject": "英语",
+   "level": "三年级",
+   "bank": "三年级-英语",
+   "language": "en-US"
+  },
+  {
+   "type": "boolean",
+   "q": "「box」的复数形式是「boxs」。",
+   "a": [
+    "正确",
+    "错误"
+   ],
+   "k": 1,
+   "difficulty": 2,
+   "tip": "box 的复数形式是 boxes。",
+   "subject": "英语",
+   "level": "三年级",
+   "bank": "三年级-英语",
+   "language": "en-US"
+  },
+  {
+   "type": "boolean",
+   "q": "「juice」的中文意思是「果汁」。",
+   "a": [
+    "正确",
+    "错误"
+   ],
+   "k": 0,
+   "difficulty": 1,
+   "tip": "juice 的意思是「果汁」。",
+   "subject": "英语",
+   "level": "三年级",
+   "bank": "三年级-英语",
+   "language": "en-US"
+  },
+  {
+   "type": "boolean",
+   "q": "单词「juice」的首字母是「f」。",
+   "a": [
+    "正确",
+    "错误"
+   ],
+   "k": 1,
+   "difficulty": 1,
+   "tip": "juice 的首字母是 j。",
+   "subject": "英语",
+   "level": "三年级",
+   "bank": "三年级-英语",
+   "language": "en-US"
+  },
+  {
+   "type": "boolean",
+   "q": "「juice」这个单词由 5 个字母组成。",
+   "a": [
+    "正确",
+    "错误"
+   ],
+   "k": 0,
+   "difficulty": 2,
+   "tip": "juice 由 5 个字母组成。",
+   "subject": "英语",
+   "level": "三年级",
+   "bank": "三年级-英语",
+   "language": "en-US"
+  },
+  {
+   "type": "boolean",
+   "q": "「noodles」的中文意思是「画画」。",
+   "a": [
+    "正确",
+    "错误"
+   ],
+   "k": 1,
+   "difficulty": 1,
+   "tip": "noodles 的意思是「面条」，不是「画画」。",
+   "subject": "英语",
+   "level": "三年级",
+   "bank": "三年级-英语",
+   "language": "en-US"
+  },
+  {
+   "type": "boolean",
+   "q": "单词「noodles」的首字母是「n」。",
+   "a": [
+    "正确",
+    "错误"
+   ],
+   "k": 0,
+   "difficulty": 1,
+   "tip": "noodles 的首字母是 n。",
+   "subject": "英语",
+   "level": "三年级",
+   "bank": "三年级-英语",
+   "language": "en-US"
+  },
+  {
+   "type": "boolean",
+   "q": "「noodles」这个单词由 8 个字母组成。",
+   "a": [
+    "正确",
+    "错误"
+   ],
+   "k": 1,
+   "difficulty": 2,
+   "tip": "noodles 由 7 个字母组成。",
+   "subject": "英语",
+   "level": "三年级",
+   "bank": "三年级-英语",
+   "language": "en-US"
+  },
+  {
+   "type": "boolean",
+   "q": "「foot」的中文意思是「脚」。",
+   "a": [
+    "正确",
+    "错误"
+   ],
+   "k": 0,
+   "difficulty": 1,
+   "tip": "foot 的意思是「脚」。",
+   "subject": "英语",
+   "level": "三年级",
+   "bank": "三年级-英语",
+   "language": "en-US"
+  },
+  {
+   "type": "boolean",
+   "q": "单词「foot」的首字母是「q」。",
+   "a": [
+    "正确",
+    "错误"
+   ],
+   "k": 1,
+   "difficulty": 1,
+   "tip": "foot 的首字母是 f。",
+   "subject": "英语",
+   "level": "三年级",
+   "bank": "三年级-英语",
+   "language": "en-US"
+  },
+  {
+   "type": "boolean",
+   "q": "「foot」这个单词由 4 个字母组成。",
+   "a": [
+    "正确",
+    "错误"
+   ],
+   "k": 0,
+   "difficulty": 2,
+   "tip": "foot 由 4 个字母组成。",
+   "subject": "英语",
+   "level": "三年级",
+   "bank": "三年级-英语",
+   "language": "en-US"
+  },
+  {
+   "type": "boolean",
+   "q": "「a foot」这个短语的冠词使用正确。",
+   "a": [
+    "正确",
+    "错误"
+   ],
+   "k": 0,
+   "difficulty": 2,
+   "tip": "foot 前要用 a。",
+   "subject": "英语",
+   "level": "三年级",
+   "bank": "三年级-英语",
+   "language": "en-US"
+  },
+  {
+   "type": "boolean",
+   "q": "「foot」的复数形式是「foots」。",
+   "a": [
+    "正确",
+    "错误"
+   ],
+   "k": 0,
+   "difficulty": 2,
+   "tip": "foot 的复数形式是 foots。",
+   "subject": "英语",
+   "level": "三年级",
+   "bank": "三年级-英语",
+   "language": "en-US"
+  },
+  {
+   "type": "boolean",
+   "q": "「head」的中文意思是「跑」。",
+   "a": [
+    "正确",
+    "错误"
+   ],
+   "k": 1,
+   "difficulty": 1,
+   "tip": "head 的意思是「头」，不是「跑」。",
+   "subject": "英语",
+   "level": "三年级",
+   "bank": "三年级-英语",
+   "language": "en-US"
+  },
+  {
+   "type": "boolean",
+   "q": "单词「head」的首字母是「h」。",
+   "a": [
+    "正确",
+    "错误"
+   ],
+   "k": 0,
+   "difficulty": 1,
+   "tip": "head 的首字母是 h。",
+   "subject": "英语",
+   "level": "三年级",
+   "bank": "三年级-英语",
+   "language": "en-US"
+  },
+  {
+   "type": "boolean",
+   "q": "「head」这个单词由 5 个字母组成。",
+   "a": [
+    "正确",
+    "错误"
+   ],
+   "k": 1,
+   "difficulty": 2,
+   "tip": "head 由 4 个字母组成。",
+   "subject": "英语",
+   "level": "三年级",
+   "bank": "三年级-英语",
+   "language": "en-US"
+  },
+  {
+   "type": "boolean",
+   "q": "「an head」这个短语的冠词使用正确。",
+   "a": [
+    "正确",
+    "错误"
+   ],
+   "k": 1,
+   "difficulty": 2,
+   "tip": "head 前要用 a。",
+   "subject": "英语",
+   "level": "三年级",
+   "bank": "三年级-英语",
+   "language": "en-US"
+  },
+  {
+   "type": "boolean",
+   "q": "「head」的复数形式是「heades」。",
+   "a": [
+    "正确",
+    "错误"
+   ],
+   "k": 1,
+   "difficulty": 2,
+   "tip": "head 的复数形式是 heads。",
+   "subject": "英语",
+   "level": "三年级",
+   "bank": "三年级-英语",
+   "language": "en-US"
+  },
+  {
+   "type": "boolean",
+   "q": "「sunny」的中文意思是「晴朗的」。",
+   "a": [
+    "正确",
+    "错误"
+   ],
+   "k": 0,
+   "difficulty": 1,
+   "tip": "sunny 的意思是「晴朗的」。",
+   "subject": "英语",
+   "level": "三年级",
+   "bank": "三年级-英语",
+   "language": "en-US"
+  },
+  {
+   "type": "boolean",
+   "q": "单词「sunny」的首字母是「m」。",
+   "a": [
+    "正确",
+    "错误"
+   ],
+   "k": 1,
+   "difficulty": 1,
+   "tip": "sunny 的首字母是 s。",
+   "subject": "英语",
+   "level": "三年级",
+   "bank": "三年级-英语",
+   "language": "en-US"
+  },
+  {
+   "type": "boolean",
+   "q": "「sunny」这个单词由 5 个字母组成。",
+   "a": [
+    "正确",
+    "错误"
+   ],
+   "k": 0,
+   "difficulty": 2,
+   "tip": "sunny 由 5 个字母组成。",
+   "subject": "英语",
+   "level": "三年级",
+   "bank": "三年级-英语",
+   "language": "en-US"
+  },
+  {
+   "type": "boolean",
+   "q": "「rainy」的中文意思是「高兴的」。",
+   "a": [
+    "正确",
+    "错误"
+   ],
+   "k": 1,
+   "difficulty": 1,
+   "tip": "rainy 的意思是「下雨的」，不是「高兴的」。",
+   "subject": "英语",
+   "level": "三年级",
+   "bank": "三年级-英语",
+   "language": "en-US"
+  },
+  {
+   "type": "boolean",
+   "q": "单词「rainy」的首字母是「r」。",
+   "a": [
+    "正确",
+    "错误"
+   ],
+   "k": 0,
+   "difficulty": 1,
+   "tip": "rainy 的首字母是 r。",
+   "subject": "英语",
+   "level": "三年级",
+   "bank": "三年级-英语",
+   "language": "en-US"
+  },
+  {
+   "type": "boolean",
+   "q": "「rainy」这个单词由 6 个字母组成。",
+   "a": [
+    "正确",
+    "错误"
+   ],
+   "k": 1,
+   "difficulty": 2,
+   "tip": "rainy 由 5 个字母组成。",
+   "subject": "英语",
+   "level": "三年级",
+   "bank": "三年级-英语",
+   "language": "en-US"
+  },
+  {
+   "type": "boolean",
+   "q": "「Monday」的中文意思是「冷的」。",
+   "a": [
+    "正确",
+    "错误"
+   ],
+   "k": 1,
+   "difficulty": 1,
+   "tip": "Monday 的意思是「星期一」，不是「冷的」。",
+   "subject": "英语",
+   "level": "三年级",
+   "bank": "三年级-英语",
+   "language": "en-US"
+  },
+  {
+   "type": "boolean",
+   "q": "单词「Monday」的首字母是「m」。",
+   "a": [
+    "正确",
+    "错误"
+   ],
+   "k": 0,
+   "difficulty": 1,
+   "tip": "Monday 的首字母是 m。",
+   "subject": "英语",
+   "level": "三年级",
+   "bank": "三年级-英语",
+   "language": "en-US"
+  },
+  {
+   "type": "boolean",
+   "q": "「Monday」这个单词由 7 个字母组成。",
+   "a": [
+    "正确",
+    "错误"
+   ],
+   "k": 1,
+   "difficulty": 2,
+   "tip": "Monday 由 6 个字母组成。",
+   "subject": "英语",
+   "level": "三年级",
+   "bank": "三年级-英语",
+   "language": "en-US"
+  },
+  {
+   "type": "boolean",
+   "q": "「Tuesday」的中文意思是「星期二」。",
+   "a": [
+    "正确",
+    "错误"
+   ],
+   "k": 0,
+   "difficulty": 1,
+   "tip": "Tuesday 的意思是「星期二」。",
+   "subject": "英语",
+   "level": "三年级",
+   "bank": "三年级-英语",
+   "language": "en-US"
+  },
+  {
+   "type": "boolean",
+   "q": "单词「Tuesday」的首字母是「b」。",
+   "a": [
+    "正确",
+    "错误"
+   ],
+   "k": 1,
+   "difficulty": 1,
+   "tip": "Tuesday 的首字母是 t。",
+   "subject": "英语",
+   "level": "三年级",
+   "bank": "三年级-英语",
+   "language": "en-US"
+  },
+  {
+   "type": "boolean",
+   "q": "「Tuesday」这个单词由 7 个字母组成。",
+   "a": [
+    "正确",
+    "错误"
+   ],
+   "k": 0,
+   "difficulty": 2,
+   "tip": "Tuesday 由 7 个字母组成。",
+   "subject": "英语",
+   "level": "三年级",
+   "bank": "三年级-英语",
+   "language": "en-US"
+  },
+  {
+   "type": "boolean",
+   "q": "「Friday」的中文意思是「高的」。",
+   "a": [
+    "正确",
+    "错误"
+   ],
+   "k": 1,
+   "difficulty": 1,
+   "tip": "Friday 的意思是「星期五」，不是「高的」。",
+   "subject": "英语",
+   "level": "三年级",
+   "bank": "三年级-英语",
+   "language": "en-US"
+  },
+  {
+   "type": "boolean",
+   "q": "单词「Friday」的首字母是「f」。",
+   "a": [
+    "正确",
+    "错误"
+   ],
+   "k": 0,
+   "difficulty": 1,
+   "tip": "Friday 的首字母是 f。",
+   "subject": "英语",
+   "level": "三年级",
+   "bank": "三年级-英语",
+   "language": "en-US"
+  },
+  {
+   "type": "boolean",
+   "q": "「Friday」这个单词由 7 个字母组成。",
+   "a": [
+    "正确",
+    "错误"
+   ],
+   "k": 1,
+   "difficulty": 2,
+   "tip": "Friday 由 6 个字母组成。",
+   "subject": "英语",
+   "level": "三年级",
+   "bank": "三年级-英语",
+   "language": "en-US"
+  },
+  {
+   "type": "boolean",
+   "q": "「Saturday」的中文意思是「星期六」。",
+   "a": [
+    "正确",
+    "错误"
+   ],
+   "k": 0,
+   "difficulty": 1,
+   "tip": "Saturday 的意思是「星期六」。",
+   "subject": "英语",
+   "level": "三年级",
+   "bank": "三年级-英语",
+   "language": "en-US"
+  },
+  {
+   "type": "boolean",
+   "q": "单词「Saturday」的首字母是「y」。",
+   "a": [
+    "正确",
+    "错误"
+   ],
+   "k": 1,
+   "difficulty": 1,
+   "tip": "Saturday 的首字母是 s。",
+   "subject": "英语",
+   "level": "三年级",
+   "bank": "三年级-英语",
+   "language": "en-US"
+  },
+  {
+   "type": "boolean",
+   "q": "「Saturday」这个单词由 8 个字母组成。",
+   "a": [
+    "正确",
+    "错误"
+   ],
+   "k": 0,
+   "difficulty": 2,
+   "tip": "Saturday 由 8 个字母组成。",
+   "subject": "英语",
+   "level": "三年级",
+   "bank": "三年级-英语",
+   "language": "en-US"
+  },
+  {
+   "type": "boolean",
+   "q": "「Sunday」的中文意思是「蓝色」。",
+   "a": [
+    "正确",
+    "错误"
+   ],
+   "k": 1,
+   "difficulty": 1,
+   "tip": "Sunday 的意思是「星期日」，不是「蓝色」。",
+   "subject": "英语",
+   "level": "三年级",
+   "bank": "三年级-英语",
+   "language": "en-US"
+  },
+  {
+   "type": "boolean",
+   "q": "单词「Sunday」的首字母是「s」。",
+   "a": [
+    "正确",
+    "错误"
+   ],
+   "k": 0,
+   "difficulty": 1,
+   "tip": "Sunday 的首字母是 s。",
+   "subject": "英语",
+   "level": "三年级",
+   "bank": "三年级-英语",
+   "language": "en-US"
+  },
+  {
+   "type": "boolean",
+   "q": "「Sunday」这个单词由 7 个字母组成。",
+   "a": [
+    "正确",
+    "错误"
+   ],
+   "k": 1,
+   "difficulty": 2,
+   "tip": "Sunday 由 6 个字母组成。",
+   "subject": "英语",
+   "level": "三年级",
+   "bank": "三年级-英语",
+   "language": "en-US"
+  },
+  {
+   "type": "boolean",
+   "q": "「swim」的中文意思是「游泳」。",
+   "a": [
+    "正确",
+    "错误"
+   ],
+   "k": 0,
+   "difficulty": 1,
+   "tip": "swim 的意思是「游泳」。",
+   "subject": "英语",
+   "level": "三年级",
+   "bank": "三年级-英语",
+   "language": "en-US"
+  },
+  {
+   "type": "boolean",
+   "q": "单词「swim」的首字母是「w」。",
+   "a": [
+    "正确",
+    "错误"
+   ],
+   "k": 1,
+   "difficulty": 1,
+   "tip": "swim 的首字母是 s。",
+   "subject": "英语",
+   "level": "三年级",
+   "bank": "三年级-英语",
+   "language": "en-US"
+  },
+  {
+   "type": "boolean",
+   "q": "「swim」这个单词由 4 个字母组成。",
+   "a": [
+    "正确",
+    "错误"
+   ],
+   "k": 0,
+   "difficulty": 2,
+   "tip": "swim 由 4 个字母组成。",
+   "subject": "英语",
+   "level": "三年级",
+   "bank": "三年级-英语",
+   "language": "en-US"
+  },
+  {
+   "type": "boolean",
+   "q": "「dance」的中文意思是「长的」。",
+   "a": [
+    "正确",
+    "错误"
+   ],
+   "k": 1,
+   "difficulty": 1,
+   "tip": "dance 的意思是「跳舞」，不是「长的」。",
+   "subject": "英语",
+   "level": "三年级",
+   "bank": "三年级-英语",
+   "language": "en-US"
+  },
+  {
+   "type": "boolean",
+   "q": "单词「dance」的首字母是「d」。",
+   "a": [
+    "正确",
+    "错误"
+   ],
+   "k": 0,
+   "difficulty": 1,
+   "tip": "dance 的首字母是 d。",
+   "subject": "英语",
+   "level": "三年级",
+   "bank": "三年级-英语",
+   "language": "en-US"
+  },
+  {
+   "type": "boolean",
+   "q": "「dance」这个单词由 6 个字母组成。",
+   "a": [
+    "正确",
+    "错误"
+   ],
+   "k": 1,
+   "difficulty": 2,
+   "tip": "dance 由 5 个字母组成。",
+   "subject": "英语",
+   "level": "三年级",
+   "bank": "三年级-英语",
+   "language": "en-US"
+  },
+  {
+   "type": "boolean",
+   "q": "「write」的中文意思是「写」。",
+   "a": [
+    "正确",
+    "错误"
+   ],
+   "k": 0,
+   "difficulty": 1,
+   "tip": "write 的意思是「写」。",
+   "subject": "英语",
+   "level": "三年级",
+   "bank": "三年级-英语",
+   "language": "en-US"
+  },
+  {
+   "type": "boolean",
+   "q": "单词「write」的首字母是「c」。",
+   "a": [
+    "正确",
+    "错误"
+   ],
+   "k": 1,
+   "difficulty": 1,
+   "tip": "write 的首字母是 w。",
+   "subject": "英语",
+   "level": "三年级",
+   "bank": "三年级-英语",
+   "language": "en-US"
+  },
+  {
+   "type": "boolean",
+   "q": "「write」这个单词由 5 个字母组成。",
+   "a": [
+    "正确",
+    "错误"
+   ],
+   "k": 0,
+   "difficulty": 2,
+   "tip": "write 由 5 个字母组成。",
+   "subject": "英语",
+   "level": "三年级",
+   "bank": "三年级-英语",
+   "language": "en-US"
+  },
+  {
+   "type": "boolean",
+   "q": "「draw」的中文意思是「兄弟」。",
+   "a": [
+    "正确",
+    "错误"
+   ],
+   "k": 1,
+   "difficulty": 1,
+   "tip": "draw 的意思是「画画」，不是「兄弟」。",
+   "subject": "英语",
+   "level": "三年级",
+   "bank": "三年级-英语",
+   "language": "en-US"
+  },
+  {
+   "type": "boolean",
+   "q": "单词「draw」的首字母是「d」。",
+   "a": [
+    "正确",
+    "错误"
+   ],
+   "k": 0,
+   "difficulty": 1,
+   "tip": "draw 的首字母是 d。",
+   "subject": "英语",
+   "level": "三年级",
+   "bank": "三年级-英语",
+   "language": "en-US"
+  },
+  {
+   "type": "boolean",
+   "q": "「draw」这个单词由 5 个字母组成。",
+   "a": [
+    "正确",
+    "错误"
+   ],
+   "k": 1,
+   "difficulty": 2,
+   "tip": "draw 由 4 个字母组成。",
+   "subject": "英语",
+   "level": "三年级",
+   "bank": "三年级-英语",
+   "language": "en-US"
+  },
+  {
+   "type": "boolean",
+   "q": "「sleep」的中文意思是「睡觉」。",
+   "a": [
+    "正确",
+    "错误"
+   ],
+   "k": 0,
+   "difficulty": 1,
+   "tip": "sleep 的意思是「睡觉」。",
+   "subject": "英语",
+   "level": "三年级",
+   "bank": "三年级-英语",
+   "language": "en-US"
+  },
+  {
+   "type": "boolean",
+   "q": "单词「sleep」的首字母是「x」。",
+   "a": [
+    "正确",
+    "错误"
+   ],
+   "k": 1,
+   "difficulty": 1,
+   "tip": "sleep 的首字母是 s。",
+   "subject": "英语",
+   "level": "三年级",
+   "bank": "三年级-英语",
+   "language": "en-US"
+  },
+  {
+   "type": "boolean",
+   "q": "「sleep」这个单词由 5 个字母组成。",
+   "a": [
+    "正确",
+    "错误"
+   ],
+   "k": 0,
+   "difficulty": 2,
+   "tip": "sleep 由 5 个字母组成。",
+   "subject": "英语",
+   "level": "三年级",
+   "bank": "三年级-英语",
+   "language": "en-US"
+  },
+  {
+   "type": "boolean",
+   "q": "「long」的中文意思是「长的」。",
+   "a": [
+    "正确",
+    "错误"
+   ],
+   "k": 0,
+   "difficulty": 1,
+   "tip": "long 的意思是「长的」。",
+   "subject": "英语",
+   "level": "三年级",
+   "bank": "三年级-英语",
+   "language": "en-US"
+  },
+  {
+   "type": "boolean",
+   "q": "单词「long」的首字母是「j」。",
+   "a": [
+    "正确",
+    "错误"
+   ],
+   "k": 1,
+   "difficulty": 1,
+   "tip": "long 的首字母是 l。",
+   "subject": "英语",
+   "level": "三年级",
+   "bank": "三年级-英语",
+   "language": "en-US"
+  },
+  {
+   "type": "boolean",
+   "q": "「long」这个单词由 4 个字母组成。",
+   "a": [
+    "正确",
+    "错误"
+   ],
+   "k": 0,
+   "difficulty": 2,
+   "tip": "long 由 4 个字母组成。",
+   "subject": "英语",
+   "level": "三年级",
+   "bank": "三年级-英语",
+   "language": "en-US"
+  },
+  {
+   "type": "boolean",
+   "q": "「sad」的中文意思是「爸爸」。",
+   "a": [
+    "正确",
+    "错误"
+   ],
+   "k": 1,
+   "difficulty": 1,
+   "tip": "sad 的意思是「伤心的」，不是「爸爸」。",
+   "subject": "英语",
+   "level": "三年级",
+   "bank": "三年级-英语",
+   "language": "en-US"
+  },
+  {
+   "type": "boolean",
+   "q": "单词「sad」的首字母是「s」。",
+   "a": [
+    "正确",
+    "错误"
+   ],
+   "k": 0,
+   "difficulty": 1,
+   "tip": "sad 的首字母是 s。",
+   "subject": "英语",
+   "level": "三年级",
+   "bank": "三年级-英语",
+   "language": "en-US"
+  },
+  {
+   "type": "boolean",
+   "q": "「sad」这个单词由 4 个字母组成。",
+   "a": [
+    "正确",
+    "错误"
+   ],
+   "k": 1,
+   "difficulty": 2,
+   "tip": "sad 由 3 个字母组成。",
+   "subject": "英语",
+   "level": "三年级",
+   "bank": "三年级-英语",
+   "language": "en-US"
+  },
+  {
+   "type": "boolean",
+   "q": "「hot」的中文意思是「热的」。",
+   "a": [
+    "正确",
+    "错误"
+   ],
+   "k": 0,
+   "difficulty": 1,
+   "tip": "hot 的意思是「热的」。",
+   "subject": "英语",
+   "level": "三年级",
+   "bank": "三年级-英语",
+   "language": "en-US"
+  },
+  {
+   "type": "boolean",
+   "q": "单词「hot」的首字母是「s」。",
+   "a": [
+    "正确",
+    "错误"
+   ],
+   "k": 1,
+   "difficulty": 1,
+   "tip": "hot 的首字母是 h。",
+   "subject": "英语",
+   "level": "三年级",
+   "bank": "三年级-英语",
+   "language": "en-US"
+  },
+  {
+   "type": "boolean",
+   "q": "「hot」这个单词由 3 个字母组成。",
+   "a": [
+    "正确",
+    "错误"
+   ],
+   "k": 0,
+   "difficulty": 2,
+   "tip": "hot 由 3 个字母组成。",
+   "subject": "英语",
+   "level": "三年级",
+   "bank": "三年级-英语",
+   "language": "en-US"
+  },
+  {
+   "type": "boolean",
+   "q": "「cold」的中文意思是「香蕉」。",
+   "a": [
+    "正确",
+    "错误"
+   ],
+   "k": 1,
+   "difficulty": 1,
+   "tip": "cold 的意思是「冷的」，不是「香蕉」。",
+   "subject": "英语",
+   "level": "三年级",
+   "bank": "三年级-英语",
+   "language": "en-US"
+  },
+  {
+   "type": "boolean",
+   "q": "单词「cold」的首字母是「c」。",
+   "a": [
+    "正确",
+    "错误"
+   ],
+   "k": 0,
+   "difficulty": 1,
+   "tip": "cold 的首字母是 c。",
+   "subject": "英语",
+   "level": "三年级",
+   "bank": "三年级-英语",
+   "language": "en-US"
+  },
+  {
+   "type": "boolean",
+   "q": "「cold」这个单词由 5 个字母组成。",
+   "a": [
+    "正确",
+    "错误"
+   ],
+   "k": 1,
+   "difficulty": 2,
+   "tip": "cold 由 4 个字母组成。",
+   "subject": "英语",
+   "level": "三年级",
+   "bank": "三年级-英语",
+   "language": "en-US"
+  }
+ ]
+}

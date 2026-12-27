@@ -1,0 +1,5305 @@
+{
+ "version": 2,
+ "name": "三年级-语文",
+ "license": "CC BY 4.0",
+ "items": [
+  {
+   "type": "single",
+   "q": "「迟钝」的反义词是？",
+   "a": [
+    "冷清",
+    "灵敏",
+    "杂乱",
+    "后退"
+   ],
+   "k": 1,
+   "difficulty": 2,
+   "tip": "「迟钝」和「灵敏」意思相反。",
+   "subject": "语文",
+   "level": "三年级",
+   "bank": "三年级-语文",
+   "language": "zh-CN"
+  },
+  {
+   "type": "single",
+   "q": "「流」的正确读音是？",
+   "a": [
+    "chā",
+    "zhū",
+    "biàn",
+    "liú"
+   ],
+   "k": 3,
+   "difficulty": 2,
+   "tip": "「流」读 liú。",
+   "subject": "语文",
+   "level": "三年级",
+   "bank": "三年级-语文",
+   "language": "zh-CN"
+  },
+  {
+   "type": "single",
+   "q": "「潜」的正确读音是？",
+   "a": [
+    "qián",
+    "chā",
+    "zhū",
+    "biàn"
+   ],
+   "k": 0,
+   "difficulty": 2,
+   "tip": "「潜」读 qián。",
+   "subject": "语文",
+   "level": "三年级",
+   "bank": "三年级-语文",
+   "language": "zh-CN"
+  },
+  {
+   "type": "single",
+   "q": "「穿」字的部首是？",
+   "a": [
+    "攵",
+    "穴",
+    "忄",
+    "氵"
+   ],
+   "k": 1,
+   "difficulty": 2,
+   "tip": "「穿」的部首是「穴」。",
+   "subject": "语文",
+   "level": "三年级",
+   "bank": "三年级-语文",
+   "language": "zh-CN"
+  },
+  {
+   "type": "single",
+   "q": "「忆」的正确读音是？",
+   "a": [
+    "zhū",
+    "chā",
+    "yì",
+    "biàn"
+   ],
+   "k": 2,
+   "difficulty": 2,
+   "tip": "「忆」读 yì。",
+   "subject": "语文",
+   "level": "三年级",
+   "bank": "三年级-语文",
+   "language": "zh-CN"
+  },
+  {
+   "type": "single",
+   "q": "「请」字的部首是？",
+   "a": [
+    "讠",
+    "攵",
+    "氵",
+    "忄"
+   ],
+   "k": 0,
+   "difficulty": 2,
+   "tip": "「请」的部首是「讠」。",
+   "subject": "语文",
+   "level": "三年级",
+   "bank": "三年级-语文",
+   "language": "zh-CN"
+  },
+  {
+   "type": "single",
+   "q": "「好雨知时节」的下一句是？",
+   "a": [
+    "每逢佳节倍思亲",
+    "江上秋风动客情",
+    "当春乃发生",
+    "遍插茱萸少一人"
+   ],
+   "k": 2,
+   "difficulty": 2,
+   "tip": "出自《春夜喜雨》：好雨知时节，当春乃发生。",
+   "subject": "语文",
+   "level": "三年级",
+   "bank": "三年级-语文",
+   "language": "zh-CN"
+  },
+  {
+   "type": "single",
+   "q": "「促」字一共有几画？",
+   "a": [
+    "9 画",
+    "10 画",
+    "8 画",
+    "11 画"
+   ],
+   "k": 0,
+   "difficulty": 2,
+   "tip": "「促」共 9 画。",
+   "subject": "语文",
+   "level": "三年级",
+   "bank": "三年级-语文",
+   "language": "zh-CN"
+  },
+  {
+   "type": "single",
+   "q": "「鹿」字一共有几画？",
+   "a": [
+    "13 画",
+    "10 画",
+    "12 画",
+    "11 画"
+   ],
+   "k": 3,
+   "difficulty": 2,
+   "tip": "「鹿」共 11 画。",
+   "subject": "语文",
+   "level": "三年级",
+   "bank": "三年级-语文",
+   "language": "zh-CN"
+  },
+  {
+   "type": "single",
+   "q": "「空」字的部首是？",
+   "a": [
+    "忄",
+    "攵",
+    "穴",
+    "氵"
+   ],
+   "k": 2,
+   "difficulty": 2,
+   "tip": "「空」的部首是「穴」。",
+   "subject": "语文",
+   "level": "三年级",
+   "bank": "三年级-语文",
+   "language": "zh-CN"
+  },
+  {
+   "type": "single",
+   "q": "「遥远」的近义词是？",
+   "a": [
+    "辽远",
+    "留意",
+    "牢固",
+    "快乐"
+   ],
+   "k": 0,
+   "difficulty": 2,
+   "tip": "「遥远」和「辽远」意思相近。",
+   "subject": "语文",
+   "level": "三年级",
+   "bank": "三年级-语文",
+   "language": "zh-CN"
+  },
+  {
+   "type": "single",
+   "q": "「张灯结彩」的意思是？",
+   "a": [
+    "形容兴致高、情绪热烈",
+    "形容因急躁、害羞等脸发红",
+    "形容因吃惊或害怕而发愣的样子",
+    "形容节日或有喜庆事情时的热闹景象"
+   ],
+   "k": 3,
+   "difficulty": 3,
+   "tip": "「张灯结彩」：形容节日或有喜庆事情时的热闹景象。",
+   "subject": "语文",
+   "level": "三年级",
+   "bank": "三年级-语文",
+   "language": "zh-CN"
+  },
+  {
+   "type": "single",
+   "q": "「天门中断楚江开」的下一句是？",
+   "a": [
+    "江上秋风动客情",
+    "每逢佳节倍思亲",
+    "遍插茱萸少一人",
+    "碧水东流至此回"
+   ],
+   "k": 3,
+   "difficulty": 2,
+   "tip": "出自《望天门山》：天门中断楚江开，碧水东流至此回。",
+   "subject": "语文",
+   "level": "三年级",
+   "bank": "三年级-语文",
+   "language": "zh-CN"
+  },
+  {
+   "type": "single",
+   "q": "「熟悉」的反义词是？",
+   "a": [
+    "陌生",
+    "冷清",
+    "杂乱",
+    "后退"
+   ],
+   "k": 0,
+   "difficulty": 2,
+   "tip": "「熟悉」和「陌生」意思相反。",
+   "subject": "语文",
+   "level": "三年级",
+   "bank": "三年级-语文",
+   "language": "zh-CN"
+  },
+  {
+   "type": "single",
+   "q": "「涧」字一共有几画？",
+   "a": [
+    "9 画",
+    "10 画",
+    "12 画",
+    "11 画"
+   ],
+   "k": 1,
+   "difficulty": 2,
+   "tip": "「涧」共 10 画。",
+   "subject": "语文",
+   "level": "三年级",
+   "bank": "三年级-语文",
+   "language": "zh-CN"
+  },
+  {
+   "type": "single",
+   "q": "「苔」的正确读音是？",
+   "a": [
+    "biàn",
+    "zhū",
+    "chā",
+    "tái"
+   ],
+   "k": 3,
+   "difficulty": 2,
+   "tip": "「苔」读 tái。",
+   "subject": "语文",
+   "level": "三年级",
+   "bank": "三年级-语文",
+   "language": "zh-CN"
+  },
+  {
+   "type": "single",
+   "q": "「清」字的部首是？",
+   "a": [
+    "艹",
+    "氵",
+    "攵",
+    "忄"
+   ],
+   "k": 1,
+   "difficulty": 2,
+   "tip": "「清」的部首是「氵」。",
+   "subject": "语文",
+   "level": "三年级",
+   "bank": "三年级-语文",
+   "language": "zh-CN"
+  },
+  {
+   "type": "single",
+   "q": "「帆」的正确读音是？",
+   "a": [
+    "chā",
+    "zhū",
+    "biàn",
+    "fān"
+   ],
+   "k": 3,
+   "difficulty": 2,
+   "tip": "「帆」读 fān。",
+   "subject": "语文",
+   "level": "三年级",
+   "bank": "三年级-语文",
+   "language": "zh-CN"
+  },
+  {
+   "type": "single",
+   "q": "「欲把西湖比西子」的下一句是？",
+   "a": [
+    "遍插茱萸少一人",
+    "每逢佳节倍思亲",
+    "淡妆浓抹总相宜",
+    "江上秋风动客情"
+   ],
+   "k": 2,
+   "difficulty": 2,
+   "tip": "出自《饮湖上初晴后雨》：欲把西湖比西子，淡妆浓抹总相宜。",
+   "subject": "语文",
+   "level": "三年级",
+   "bank": "三年级-语文",
+   "language": "zh-CN"
+  },
+  {
+   "type": "single",
+   "q": "下面哪个词是描写「神话故事」的？",
+   "a": [
+    "后羿射日",
+    "金桂飘香",
+    "五谷丰登",
+    "秋高气爽"
+   ],
+   "k": 0,
+   "difficulty": 2,
+   "tip": "「后羿射日」属于神话故事类。",
+   "subject": "语文",
+   "level": "三年级",
+   "bank": "三年级-语文",
+   "language": "zh-CN"
+  },
+  {
+   "type": "single",
+   "q": "「藏」字的部首是？",
+   "a": [
+    "攵",
+    "氵",
+    "艹",
+    "忄"
+   ],
+   "k": 2,
+   "difficulty": 2,
+   "tip": "「藏」的部首是「艹」。",
+   "subject": "语文",
+   "level": "三年级",
+   "bank": "三年级-语文",
+   "language": "zh-CN"
+  },
+  {
+   "type": "single",
+   "q": "「促」的正确读音是？",
+   "a": [
+    "zhū",
+    "cù",
+    "chā",
+    "biàn"
+   ],
+   "k": 1,
+   "difficulty": 2,
+   "tip": "「促」读 cù。",
+   "subject": "语文",
+   "level": "三年级",
+   "bank": "三年级-语文",
+   "language": "zh-CN"
+  },
+  {
+   "type": "single",
+   "q": "「游」字的部首是？",
+   "a": [
+    "忄",
+    "艹",
+    "攵",
+    "氵"
+   ],
+   "k": 3,
+   "difficulty": 2,
+   "tip": "「游」的部首是「氵」。",
+   "subject": "语文",
+   "level": "三年级",
+   "bank": "三年级-语文",
+   "language": "zh-CN"
+  },
+  {
+   "type": "single",
+   "q": "「怜」的正确读音是？",
+   "a": [
+    "biàn",
+    "zhū",
+    "lián",
+    "chā"
+   ],
+   "k": 2,
+   "difficulty": 2,
+   "tip": "「怜」读 lián。",
+   "subject": "语文",
+   "level": "三年级",
+   "bank": "三年级-语文",
+   "language": "zh-CN"
+  },
+  {
+   "type": "single",
+   "q": "「整齐」的反义词是？",
+   "a": [
+    "冷清",
+    "后退",
+    "杂乱",
+    "美丽"
+   ],
+   "k": 2,
+   "difficulty": 2,
+   "tip": "「整齐」和「杂乱」意思相反。",
+   "subject": "语文",
+   "level": "三年级",
+   "bank": "三年级-语文",
+   "language": "zh-CN"
+  },
+  {
+   "type": "single",
+   "q": "「辞」的正确读音是？",
+   "a": [
+    "cí",
+    "chā",
+    "biàn",
+    "zhū"
+   ],
+   "k": 0,
+   "difficulty": 2,
+   "tip": "「辞」读 cí。",
+   "subject": "语文",
+   "level": "三年级",
+   "bank": "三年级-语文",
+   "language": "zh-CN"
+  },
+  {
+   "type": "single",
+   "q": "「题」字的部首是？",
+   "a": [
+    "页",
+    "氵",
+    "忄",
+    "攵"
+   ],
+   "k": 0,
+   "difficulty": 2,
+   "tip": "「题」的部首是「页」。",
+   "subject": "语文",
+   "level": "三年级",
+   "bank": "三年级-语文",
+   "language": "zh-CN"
+  },
+  {
+   "type": "single",
+   "q": "「寒冷」的反义词是？",
+   "a": [
+    "冷清",
+    "杂乱",
+    "炎热",
+    "后退"
+   ],
+   "k": 2,
+   "difficulty": 2,
+   "tip": "「寒冷」和「炎热」意思相反。",
+   "subject": "语文",
+   "level": "三年级",
+   "bank": "三年级-语文",
+   "language": "zh-CN"
+  },
+  {
+   "type": "single",
+   "q": "「淡」的正确读音是？",
+   "a": [
+    "dàn",
+    "zhū",
+    "chā",
+    "biàn"
+   ],
+   "k": 0,
+   "difficulty": 2,
+   "tip": "「淡」读 dàn。",
+   "subject": "语文",
+   "level": "三年级",
+   "bank": "三年级-语文",
+   "language": "zh-CN"
+  },
+  {
+   "type": "single",
+   "q": "「涧」的正确读音是？",
+   "a": [
+    "jiàn",
+    "zhū",
+    "chā",
+    "biàn"
+   ],
+   "k": 0,
+   "difficulty": 2,
+   "tip": "「涧」读 jiàn。",
+   "subject": "语文",
+   "level": "三年级",
+   "bank": "三年级-语文",
+   "language": "zh-CN"
+  },
+  {
+   "type": "single",
+   "q": "下面哪个词是描写「寓言故事」的？",
+   "a": [
+    "拔苗助长",
+    "秋高气爽",
+    "五谷丰登",
+    "金桂飘香"
+   ],
+   "k": 0,
+   "difficulty": 2,
+   "tip": "「拔苗助长」属于寓言故事类。",
+   "subject": "语文",
+   "level": "三年级",
+   "bank": "三年级-语文",
+   "language": "zh-CN"
+  },
+  {
+   "type": "single",
+   "q": "「话」字的部首是？",
+   "a": [
+    "氵",
+    "攵",
+    "讠",
+    "忄"
+   ],
+   "k": 2,
+   "difficulty": 2,
+   "tip": "「话」的部首是「讠」。",
+   "subject": "语文",
+   "level": "三年级",
+   "bank": "三年级-语文",
+   "language": "zh-CN"
+  },
+  {
+   "type": "single",
+   "q": "「明亮」的反义词是？",
+   "a": [
+    "冷清",
+    "黑暗",
+    "杂乱",
+    "后退"
+   ],
+   "k": 1,
+   "difficulty": 2,
+   "tip": "「明亮」和「黑暗」意思相反。",
+   "subject": "语文",
+   "level": "三年级",
+   "bank": "三年级-语文",
+   "language": "zh-CN"
+  },
+  {
+   "type": "single",
+   "q": "「亲」的正确读音是？",
+   "a": [
+    "biàn",
+    "qīn",
+    "chā",
+    "zhū"
+   ],
+   "k": 1,
+   "difficulty": 2,
+   "tip": "「亲」读 qīn。",
+   "subject": "语文",
+   "level": "三年级",
+   "bank": "三年级-语文",
+   "language": "zh-CN"
+  },
+  {
+   "type": "single",
+   "q": "「怜」字一共有几画？",
+   "a": [
+    "8 画",
+    "9 画",
+    "7 画",
+    "10 画"
+   ],
+   "k": 0,
+   "difficulty": 2,
+   "tip": "「怜」共 8 画。",
+   "subject": "语文",
+   "level": "三年级",
+   "bank": "三年级-语文",
+   "language": "zh-CN"
+  },
+  {
+   "type": "single",
+   "q": "「幽」的正确读音是？",
+   "a": [
+    "biàn",
+    "zhū",
+    "yōu",
+    "chā"
+   ],
+   "k": 2,
+   "difficulty": 2,
+   "tip": "「幽」读 yōu。",
+   "subject": "语文",
+   "level": "三年级",
+   "bank": "三年级-语文",
+   "language": "zh-CN"
+  },
+  {
+   "type": "single",
+   "q": "「手忙脚乱」的意思是？",
+   "a": [
+    "形容因吃惊或害怕而发愣的样子",
+    "形容兴致高、情绪热烈",
+    "形容做事慌张、没有条理",
+    "形容节日或有喜庆事情时的热闹景象"
+   ],
+   "k": 2,
+   "difficulty": 3,
+   "tip": "「手忙脚乱」：形容做事慌张、没有条理。",
+   "subject": "语文",
+   "level": "三年级",
+   "bank": "三年级-语文",
+   "language": "zh-CN"
+  },
+  {
+   "type": "single",
+   "q": "「月亮像一只小船挂在天空」用了什么修辞手法？",
+   "a": [
+    "比喻",
+    "排比",
+    "拟人",
+    "夸张"
+   ],
+   "k": 0,
+   "difficulty": 3,
+   "tip": "这句话用了比喻的手法。",
+   "subject": "语文",
+   "level": "三年级",
+   "bank": "三年级-语文",
+   "language": "zh-CN"
+  },
+  {
+   "type": "single",
+   "q": "「弟」字一共有几画？",
+   "a": [
+    "7 画",
+    "8 画",
+    "6 画",
+    "9 画"
+   ],
+   "k": 0,
+   "difficulty": 2,
+   "tip": "「弟」共 7 画。",
+   "subject": "语文",
+   "level": "三年级",
+   "bank": "三年级-语文",
+   "language": "zh-CN"
+  },
+  {
+   "type": "single",
+   "q": "「萧萧梧叶送寒声」的下一句是？",
+   "a": [
+    "江上秋风动客情",
+    "夜深篱落一灯明",
+    "每逢佳节倍思亲",
+    "遍插茱萸少一人"
+   ],
+   "k": 0,
+   "difficulty": 2,
+   "tip": "出自《夜书所见》：萧萧梧叶送寒声，江上秋风动客情。",
+   "subject": "语文",
+   "level": "三年级",
+   "bank": "三年级-语文",
+   "language": "zh-CN"
+  },
+  {
+   "type": "single",
+   "q": "「坚固」的近义词是？",
+   "a": [
+    "留意",
+    "快乐",
+    "辽远",
+    "牢固"
+   ],
+   "k": 3,
+   "difficulty": 2,
+   "tip": "「坚固」和「牢固」意思相近。",
+   "subject": "语文",
+   "level": "三年级",
+   "bank": "三年级-语文",
+   "language": "zh-CN"
+  },
+  {
+   "type": "single",
+   "q": "「栩栩如生」的意思是？",
+   "a": [
+    "形容形象非常逼真，像活的一样",
+    "形容因吃惊或害怕而发愣的样子",
+    "形容节日或有喜庆事情时的热闹景象",
+    "形容兴致高、情绪热烈"
+   ],
+   "k": 0,
+   "difficulty": 3,
+   "tip": "「栩栩如生」：形容形象非常逼真，像活的一样。",
+   "subject": "语文",
+   "level": "三年级",
+   "bank": "三年级-语文",
+   "language": "zh-CN"
+  },
+  {
+   "type": "single",
+   "q": "「萸」的正确读音是？",
+   "a": [
+    "zhū",
+    "chā",
+    "yú",
+    "biàn"
+   ],
+   "k": 2,
+   "difficulty": 2,
+   "tip": "「萸」读 yú。",
+   "subject": "语文",
+   "level": "三年级",
+   "bank": "三年级-语文",
+   "language": "zh-CN"
+  },
+  {
+   "type": "single",
+   "q": "「随风潜入夜」的下一句是？",
+   "a": [
+    "遍插茱萸少一人",
+    "每逢佳节倍思亲",
+    "润物细无声",
+    "江上秋风动客情"
+   ],
+   "k": 2,
+   "difficulty": 2,
+   "tip": "出自《春夜喜雨》：随风潜入夜，润物细无声。",
+   "subject": "语文",
+   "level": "三年级",
+   "bank": "三年级-语文",
+   "language": "zh-CN"
+  },
+  {
+   "type": "single",
+   "q": "「独在异乡为异客」的下一句是？",
+   "a": [
+    "遍插茱萸少一人",
+    "夜深篱落一灯明",
+    "每逢佳节倍思亲",
+    "江上秋风动客情"
+   ],
+   "k": 2,
+   "difficulty": 2,
+   "tip": "出自《九月九日忆山东兄弟》：独在异乡为异客，每逢佳节倍思亲。",
+   "subject": "语文",
+   "level": "三年级",
+   "bank": "三年级-语文",
+   "language": "zh-CN"
+  },
+  {
+   "type": "single",
+   "q": "「春天像刚落地的娃娃」用了什么修辞手法？",
+   "a": [
+    "夸张",
+    "拟人",
+    "排比",
+    "比喻"
+   ],
+   "k": 3,
+   "difficulty": 3,
+   "tip": "这句话用了比喻的手法。",
+   "subject": "语文",
+   "level": "三年级",
+   "bank": "三年级-语文",
+   "language": "zh-CN"
+  },
+  {
+   "type": "single",
+   "q": "「宽阔」的反义词是？",
+   "a": [
+    "冷清",
+    "后退",
+    "狭窄",
+    "杂乱"
+   ],
+   "k": 2,
+   "difficulty": 2,
+   "tip": "「宽阔」和「狭窄」意思相反。",
+   "subject": "语文",
+   "level": "三年级",
+   "bank": "三年级-语文",
+   "language": "zh-CN"
+  },
+  {
+   "type": "single",
+   "q": "「抹」的正确读音是？",
+   "a": [
+    "biàn",
+    "chā",
+    "mǒ",
+    "zhū"
+   ],
+   "k": 2,
+   "difficulty": 2,
+   "tip": "「抹」读 mǒ。",
+   "subject": "语文",
+   "level": "三年级",
+   "bank": "三年级-语文",
+   "language": "zh-CN"
+  },
+  {
+   "type": "single",
+   "q": "「朝辞白帝彩云间」的下一句是？",
+   "a": [
+    "千里江陵一日还",
+    "每逢佳节倍思亲",
+    "遍插茱萸少一人",
+    "江上秋风动客情"
+   ],
+   "k": 0,
+   "difficulty": 2,
+   "tip": "出自《早发白帝城》：朝辞白帝彩云间，千里江陵一日还。",
+   "subject": "语文",
+   "level": "三年级",
+   "bank": "三年级-语文",
+   "language": "zh-CN"
+  },
+  {
+   "type": "single",
+   "q": "「猿」的正确读音是？",
+   "a": [
+    "biàn",
+    "zhū",
+    "chā",
+    "yuán"
+   ],
+   "k": 3,
+   "difficulty": 2,
+   "tip": "「猿」读 yuán。",
+   "subject": "语文",
+   "level": "三年级",
+   "bank": "三年级-语文",
+   "language": "zh-CN"
+  },
+  {
+   "type": "single",
+   "q": "「渐渐」的近义词是？",
+   "a": [
+    "留意",
+    "牢固",
+    "慢慢",
+    "快乐"
+   ],
+   "k": 2,
+   "difficulty": 2,
+   "tip": "「渐渐」和「慢慢」意思相近。",
+   "subject": "语文",
+   "level": "三年级",
+   "bank": "三年级-语文",
+   "language": "zh-CN"
+  },
+  {
+   "type": "single",
+   "q": "「潋」的正确读音是？",
+   "a": [
+    "chā",
+    "biàn",
+    "zhū",
+    "liàn"
+   ],
+   "k": 3,
+   "difficulty": 2,
+   "tip": "「潋」读 liàn。",
+   "subject": "语文",
+   "level": "三年级",
+   "bank": "三年级-语文",
+   "language": "zh-CN"
+  },
+  {
+   "type": "single",
+   "q": "「珍惜」的近义词是？",
+   "a": [
+    "快乐",
+    "牢固",
+    "爱惜",
+    "留意"
+   ],
+   "k": 2,
+   "difficulty": 2,
+   "tip": "「珍惜」和「爱惜」意思相近。",
+   "subject": "语文",
+   "level": "三年级",
+   "bank": "三年级-语文",
+   "language": "zh-CN"
+  },
+  {
+   "type": "single",
+   "q": "「沉重」的反义词是？",
+   "a": [
+    "后退",
+    "轻松",
+    "冷清",
+    "杂乱"
+   ],
+   "k": 1,
+   "difficulty": 2,
+   "tip": "「沉重」和「轻松」意思相反。",
+   "subject": "语文",
+   "level": "三年级",
+   "bank": "三年级-语文",
+   "language": "zh-CN"
+  },
+  {
+   "type": "single",
+   "q": "「梧」的正确读音是？",
+   "a": [
+    "zhū",
+    "chā",
+    "biàn",
+    "wú"
+   ],
+   "k": 3,
+   "difficulty": 2,
+   "tip": "「梧」读 wú。",
+   "subject": "语文",
+   "level": "三年级",
+   "bank": "三年级-语文",
+   "language": "zh-CN"
+  },
+  {
+   "type": "single",
+   "q": "「挑」的正确读音是？",
+   "a": [
+    "chā",
+    "biàn",
+    "tiāo",
+    "zhū"
+   ],
+   "k": 2,
+   "difficulty": 2,
+   "tip": "「挑」读 tiāo。",
+   "subject": "语文",
+   "level": "三年级",
+   "bank": "三年级-语文",
+   "language": "zh-CN"
+  },
+  {
+   "type": "single",
+   "q": "「笑」字的部首是？",
+   "a": [
+    "攵",
+    "忄",
+    "氵",
+    "竹"
+   ],
+   "k": 3,
+   "difficulty": 2,
+   "tip": "「笑」的部首是「竹」。",
+   "subject": "语文",
+   "level": "三年级",
+   "bank": "三年级-语文",
+   "language": "zh-CN"
+  },
+  {
+   "type": "single",
+   "q": "「渡」的正确读音是？",
+   "a": [
+    "dù",
+    "chā",
+    "zhū",
+    "biàn"
+   ],
+   "k": 0,
+   "difficulty": 2,
+   "tip": "「渡」读 dù。",
+   "subject": "语文",
+   "level": "三年级",
+   "bank": "三年级-语文",
+   "language": "zh-CN"
+  },
+  {
+   "type": "single",
+   "q": "「留心」的近义词是？",
+   "a": [
+    "快乐",
+    "牢固",
+    "留意",
+    "辽远"
+   ],
+   "k": 2,
+   "difficulty": 2,
+   "tip": "「留心」和「留意」意思相近。",
+   "subject": "语文",
+   "level": "三年级",
+   "bank": "三年级-语文",
+   "language": "zh-CN"
+  },
+  {
+   "type": "single",
+   "q": "「春潮带雨晚来急」的下一句是？",
+   "a": [
+    "江上秋风动客情",
+    "野渡无人舟自横",
+    "每逢佳节倍思亲",
+    "遍插茱萸少一人"
+   ],
+   "k": 1,
+   "difficulty": 2,
+   "tip": "出自《滁州西涧》：春潮带雨晚来急，野渡无人舟自横。",
+   "subject": "语文",
+   "level": "三年级",
+   "bank": "三年级-语文",
+   "language": "zh-CN"
+  },
+  {
+   "type": "single",
+   "q": "「愉快」的近义词是？",
+   "a": [
+    "留意",
+    "辽远",
+    "牢固",
+    "快乐"
+   ],
+   "k": 3,
+   "difficulty": 2,
+   "tip": "「愉快」和「快乐」意思相近。",
+   "subject": "语文",
+   "level": "三年级",
+   "bank": "三年级-语文",
+   "language": "zh-CN"
+  },
+  {
+   "type": "single",
+   "q": "「潮」的正确读音是？",
+   "a": [
+    "biàn",
+    "chā",
+    "cháo",
+    "zhū"
+   ],
+   "k": 2,
+   "difficulty": 2,
+   "tip": "「潮」读 cháo。",
+   "subject": "语文",
+   "level": "三年级",
+   "bank": "三年级-语文",
+   "language": "zh-CN"
+  },
+  {
+   "type": "single",
+   "q": "「太阳公公露出了笑脸」用了什么修辞手法？",
+   "a": [
+    "排比",
+    "夸张",
+    "比喻",
+    "拟人"
+   ],
+   "k": 3,
+   "difficulty": 3,
+   "tip": "这句话用了拟人的手法。",
+   "subject": "语文",
+   "level": "三年级",
+   "bank": "三年级-语文",
+   "language": "zh-CN"
+  },
+  {
+   "type": "single",
+   "q": "「快」字的部首是？",
+   "a": [
+    "艹",
+    "攵",
+    "忄",
+    "氵"
+   ],
+   "k": 2,
+   "difficulty": 2,
+   "tip": "「快」的部首是「忄」。",
+   "subject": "语文",
+   "level": "三年级",
+   "bank": "三年级-语文",
+   "language": "zh-CN"
+  },
+  {
+   "type": "single",
+   "q": "「倍」字一共有几画？",
+   "a": [
+    "9 画",
+    "12 画",
+    "10 画",
+    "11 画"
+   ],
+   "k": 2,
+   "difficulty": 2,
+   "tip": "「倍」共 10 画。",
+   "subject": "语文",
+   "level": "三年级",
+   "bank": "三年级-语文",
+   "language": "zh-CN"
+  },
+  {
+   "type": "single",
+   "q": "「横」的正确读音是？",
+   "a": [
+    "biàn",
+    "héng",
+    "zhū",
+    "chā"
+   ],
+   "k": 1,
+   "difficulty": 2,
+   "tip": "「横」读 héng。",
+   "subject": "语文",
+   "level": "三年级",
+   "bank": "三年级-语文",
+   "language": "zh-CN"
+  },
+  {
+   "type": "single",
+   "q": "「陵」的正确读音是？",
+   "a": [
+    "biàn",
+    "zhū",
+    "líng",
+    "chā"
+   ],
+   "k": 2,
+   "difficulty": 2,
+   "tip": "「陵」读 líng。",
+   "subject": "语文",
+   "level": "三年级",
+   "bank": "三年级-语文",
+   "language": "zh-CN"
+  },
+  {
+   "type": "single",
+   "q": "「五颜六色」的意思是？",
+   "a": [
+    "形容节日或有喜庆事情时的热闹景象",
+    "形容色彩繁多",
+    "形容因吃惊或害怕而发愣的样子",
+    "形容兴致高、情绪热烈"
+   ],
+   "k": 1,
+   "difficulty": 3,
+   "tip": "「五颜六色」：形容色彩繁多。",
+   "subject": "语文",
+   "level": "三年级",
+   "bank": "三年级-语文",
+   "language": "zh-CN"
+  },
+  {
+   "type": "single",
+   "q": "「面红耳赤」的意思是？",
+   "a": [
+    "形容因吃惊或害怕而发愣的样子",
+    "形容因急躁、害羞等脸发红",
+    "形容节日或有喜庆事情时的热闹景象",
+    "形容兴致高、情绪热烈"
+   ],
+   "k": 1,
+   "difficulty": 3,
+   "tip": "「面红耳赤」：形容因急躁、害羞等脸发红。",
+   "subject": "语文",
+   "level": "三年级",
+   "bank": "三年级-语文",
+   "language": "zh-CN"
+  },
+  {
+   "type": "single",
+   "q": "「萧」的正确读音是？",
+   "a": [
+    "biàn",
+    "xiāo",
+    "zhū",
+    "chā"
+   ],
+   "k": 1,
+   "difficulty": 2,
+   "tip": "「萧」读 xiāo。",
+   "subject": "语文",
+   "level": "三年级",
+   "bank": "三年级-语文",
+   "language": "zh-CN"
+  },
+  {
+   "type": "single",
+   "q": "「树」字的部首是？",
+   "a": [
+    "木",
+    "攵",
+    "忄",
+    "氵"
+   ],
+   "k": 0,
+   "difficulty": 2,
+   "tip": "「树」的部首是「木」。",
+   "subject": "语文",
+   "level": "三年级",
+   "bank": "三年级-语文",
+   "language": "zh-CN"
+  },
+  {
+   "type": "single",
+   "q": "「帆」字一共有几画？",
+   "a": [
+    "6 画",
+    "5 画",
+    "7 画",
+    "8 画"
+   ],
+   "k": 0,
+   "difficulty": 2,
+   "tip": "「帆」共 6 画。",
+   "subject": "语文",
+   "level": "三年级",
+   "bank": "三年级-语文",
+   "language": "zh-CN"
+  },
+  {
+   "type": "single",
+   "q": "「潮」字一共有几画？",
+   "a": [
+    "15 画",
+    "14 画",
+    "17 画",
+    "16 画"
+   ],
+   "k": 0,
+   "difficulty": 2,
+   "tip": "「潮」共 15 画。",
+   "subject": "语文",
+   "level": "三年级",
+   "bank": "三年级-语文",
+   "language": "zh-CN"
+  },
+  {
+   "type": "single",
+   "q": "「倍」的正确读音是？",
+   "a": [
+    "chā",
+    "zhū",
+    "biàn",
+    "bèi"
+   ],
+   "k": 3,
+   "difficulty": 2,
+   "tip": "「倍」读 bèi。",
+   "subject": "语文",
+   "level": "三年级",
+   "bank": "三年级-语文",
+   "language": "zh-CN"
+  },
+  {
+   "type": "single",
+   "q": "「说」字的部首是？",
+   "a": [
+    "氵",
+    "忄",
+    "讠",
+    "攵"
+   ],
+   "k": 2,
+   "difficulty": 2,
+   "tip": "「说」的部首是「讠」。",
+   "subject": "语文",
+   "level": "三年级",
+   "bank": "三年级-语文",
+   "language": "zh-CN"
+  },
+  {
+   "type": "single",
+   "q": "「教」字的部首是？",
+   "a": [
+    "艹",
+    "氵",
+    "攵",
+    "忄"
+   ],
+   "k": 2,
+   "difficulty": 2,
+   "tip": "「教」的部首是「攵」。",
+   "subject": "语文",
+   "level": "三年级",
+   "bank": "三年级-语文",
+   "language": "zh-CN"
+  },
+  {
+   "type": "single",
+   "q": "「断」的正确读音是？",
+   "a": [
+    "zhū",
+    "duàn",
+    "chā",
+    "biàn"
+   ],
+   "k": 1,
+   "difficulty": 2,
+   "tip": "「断」读 duàn。",
+   "subject": "语文",
+   "level": "三年级",
+   "bank": "三年级-语文",
+   "language": "zh-CN"
+  },
+  {
+   "type": "single",
+   "q": "「横」字一共有几画？",
+   "a": [
+    "15 画",
+    "17 画",
+    "14 画",
+    "16 画"
+   ],
+   "k": 0,
+   "difficulty": 2,
+   "tip": "「横」共 15 画。",
+   "subject": "语文",
+   "level": "三年级",
+   "bank": "三年级-语文",
+   "language": "zh-CN"
+  },
+  {
+   "type": "single",
+   "q": "「潮湿」的反义词是？",
+   "a": [
+    "后退",
+    "冷清",
+    "干燥",
+    "杂乱"
+   ],
+   "k": 2,
+   "difficulty": 2,
+   "tip": "「潮湿」和「干燥」意思相反。",
+   "subject": "语文",
+   "level": "三年级",
+   "bank": "三年级-语文",
+   "language": "zh-CN"
+  },
+  {
+   "type": "single",
+   "q": "「温柔」的近义词是？",
+   "a": [
+    "温和",
+    "留意",
+    "快乐",
+    "牢固"
+   ],
+   "k": 0,
+   "difficulty": 2,
+   "tip": "「温柔」和「温和」意思相近。",
+   "subject": "语文",
+   "level": "三年级",
+   "bank": "三年级-语文",
+   "language": "zh-CN"
+  },
+  {
+   "type": "single",
+   "q": "「两岸青山相对出」的下一句是？",
+   "a": [
+    "遍插茱萸少一人",
+    "江上秋风动客情",
+    "孤帆一片日边来",
+    "每逢佳节倍思亲"
+   ],
+   "k": 2,
+   "difficulty": 2,
+   "tip": "出自《望天门山》：两岸青山相对出，孤帆一片日边来。",
+   "subject": "语文",
+   "level": "三年级",
+   "bank": "三年级-语文",
+   "language": "zh-CN"
+  },
+  {
+   "type": "single",
+   "q": "「顶」字的部首是？",
+   "a": [
+    "页",
+    "氵",
+    "攵",
+    "忄"
+   ],
+   "k": 0,
+   "difficulty": 2,
+   "tip": "「顶」的部首是「页」。",
+   "subject": "语文",
+   "level": "三年级",
+   "bank": "三年级-语文",
+   "language": "zh-CN"
+  },
+  {
+   "type": "single",
+   "q": "「弟」的正确读音是？",
+   "a": [
+    "biàn",
+    "chā",
+    "dì",
+    "zhū"
+   ],
+   "k": 2,
+   "difficulty": 2,
+   "tip": "「弟」读 dì。",
+   "subject": "语文",
+   "level": "三年级",
+   "bank": "三年级-语文",
+   "language": "zh-CN"
+  },
+  {
+   "type": "single",
+   "q": "「南辕北辙」的意思是？",
+   "a": [
+    "形容因吃惊或害怕而发愣的样子",
+    "形容节日或有喜庆事情时的热闹景象",
+    "形容兴致高、情绪热烈",
+    "比喻行动和目的正好相反"
+   ],
+   "k": 3,
+   "difficulty": 3,
+   "tip": "「南辕北辙」：比喻行动和目的正好相反。",
+   "subject": "语文",
+   "level": "三年级",
+   "bank": "三年级-语文",
+   "language": "zh-CN"
+  },
+  {
+   "type": "single",
+   "q": "「柴」的正确读音是？",
+   "a": [
+    "chái",
+    "chā",
+    "biàn",
+    "zhū"
+   ],
+   "k": 0,
+   "difficulty": 2,
+   "tip": "「柴」读 chái。",
+   "subject": "语文",
+   "level": "三年级",
+   "bank": "三年级-语文",
+   "language": "zh-CN"
+  },
+  {
+   "type": "single",
+   "q": "「情」字的部首是？",
+   "a": [
+    "艹",
+    "攵",
+    "氵",
+    "忄"
+   ],
+   "k": 3,
+   "difficulty": 2,
+   "tip": "「情」的部首是「忄」。",
+   "subject": "语文",
+   "level": "三年级",
+   "bank": "三年级-语文",
+   "language": "zh-CN"
+  },
+  {
+   "type": "single",
+   "q": "「保护」的反义词是？",
+   "a": [
+    "后退",
+    "杂乱",
+    "冷清",
+    "伤害"
+   ],
+   "k": 3,
+   "difficulty": 2,
+   "tip": "「保护」和「伤害」意思相反。",
+   "subject": "语文",
+   "level": "三年级",
+   "bank": "三年级-语文",
+   "language": "zh-CN"
+  },
+  {
+   "type": "single",
+   "q": "「柴」字一共有几画？",
+   "a": [
+    "12 画",
+    "11 画",
+    "9 画",
+    "10 画"
+   ],
+   "k": 3,
+   "difficulty": 2,
+   "tip": "「柴」共 10 画。",
+   "subject": "语文",
+   "level": "三年级",
+   "bank": "三年级-语文",
+   "language": "zh-CN"
+  },
+  {
+   "type": "single",
+   "q": "「画蛇添足」的意思是？",
+   "a": [
+    "形容因吃惊或害怕而发愣的样子",
+    "形容节日或有喜庆事情时的热闹景象",
+    "比喻做了多余的事，反而不好",
+    "形容兴致高、情绪热烈"
+   ],
+   "k": 2,
+   "difficulty": 3,
+   "tip": "「画蛇添足」：比喻做了多余的事，反而不好。",
+   "subject": "语文",
+   "level": "三年级",
+   "bank": "三年级-语文",
+   "language": "zh-CN"
+  },
+  {
+   "type": "single",
+   "q": "「危险」的反义词是？",
+   "a": [
+    "后退",
+    "安全",
+    "杂乱",
+    "冷清"
+   ],
+   "k": 1,
+   "difficulty": 2,
+   "tip": "「危险」和「安全」意思相反。",
+   "subject": "语文",
+   "level": "三年级",
+   "bank": "三年级-语文",
+   "language": "zh-CN"
+  },
+  {
+   "type": "single",
+   "q": "「放」字的部首是？",
+   "a": [
+    "攵",
+    "艹",
+    "忄",
+    "氵"
+   ],
+   "k": 0,
+   "difficulty": 2,
+   "tip": "「放」的部首是「攵」。",
+   "subject": "语文",
+   "level": "三年级",
+   "bank": "三年级-语文",
+   "language": "zh-CN"
+  },
+  {
+   "type": "single",
+   "q": "「无影无踪」的意思是？",
+   "a": [
+    "形容完全消失，不知去向",
+    "形容因吃惊或害怕而发愣的样子",
+    "形容节日或有喜庆事情时的热闹景象",
+    "形容兴致高、情绪热烈"
+   ],
+   "k": 0,
+   "difficulty": 3,
+   "tip": "「无影无踪」：形容完全消失，不知去向。",
+   "subject": "语文",
+   "level": "三年级",
+   "bank": "三年级-语文",
+   "language": "zh-CN"
+  },
+  {
+   "type": "single",
+   "q": "「水光潋滟晴方好」的下一句是？",
+   "a": [
+    "江上秋风动客情",
+    "山色空蒙雨亦奇",
+    "遍插茱萸少一人",
+    "每逢佳节倍思亲"
+   ],
+   "k": 1,
+   "difficulty": 2,
+   "tip": "出自《饮湖上初晴后雨》：水光潋滟晴方好，山色空蒙雨亦奇。",
+   "subject": "语文",
+   "level": "三年级",
+   "bank": "三年级-语文",
+   "language": "zh-CN"
+  },
+  {
+   "type": "single",
+   "q": "「知有儿童挑促织」的下一句是？",
+   "a": [
+    "夜深篱落一灯明",
+    "每逢佳节倍思亲",
+    "遍插茱萸少一人",
+    "江上秋风动客情"
+   ],
+   "k": 0,
+   "difficulty": 2,
+   "tip": "出自《夜书所见》：知有儿童挑促织，夜深篱落一灯明。",
+   "subject": "语文",
+   "level": "三年级",
+   "bank": "三年级-语文",
+   "language": "zh-CN"
+  },
+  {
+   "type": "single",
+   "q": "「打算」的近义词是？",
+   "a": [
+    "快乐",
+    "留意",
+    "牢固",
+    "计划"
+   ],
+   "k": 3,
+   "difficulty": 2,
+   "tip": "「打算」和「计划」意思相近。",
+   "subject": "语文",
+   "level": "三年级",
+   "bank": "三年级-语文",
+   "language": "zh-CN"
+  },
+  {
+   "type": "single",
+   "q": "「陵」字一共有几画？",
+   "a": [
+    "12 画",
+    "9 画",
+    "11 画",
+    "10 画"
+   ],
+   "k": 3,
+   "difficulty": 2,
+   "tip": "「陵」共 10 画。",
+   "subject": "语文",
+   "level": "三年级",
+   "bank": "三年级-语文",
+   "language": "zh-CN"
+  },
+  {
+   "type": "single",
+   "q": "「遥知兄弟登高处」的下一句是？",
+   "a": [
+    "每逢佳节倍思亲",
+    "夜深篱落一灯明",
+    "遍插茱萸少一人",
+    "江上秋风动客情"
+   ],
+   "k": 2,
+   "difficulty": 2,
+   "tip": "出自《九月九日忆山东兄弟》：遥知兄弟登高处，遍插茱萸少一人。",
+   "subject": "语文",
+   "level": "三年级",
+   "bank": "三年级-语文",
+   "language": "zh-CN"
+  },
+  {
+   "type": "single",
+   "q": "「兴高采烈」的意思是？",
+   "a": [
+    "形容兴致高、情绪热烈",
+    "形容因吃惊或害怕而发愣的样子",
+    "形容节日或有喜庆事情时的热闹景象",
+    "形容因急躁、害羞等脸发红"
+   ],
+   "k": 0,
+   "difficulty": 3,
+   "tip": "「兴高采烈」：形容兴致高、情绪热烈。",
+   "subject": "语文",
+   "level": "三年级",
+   "bank": "三年级-语文",
+   "language": "zh-CN"
+  },
+  {
+   "type": "single",
+   "q": "「鼓舞」的近义词是？",
+   "a": [
+    "鼓励",
+    "牢固",
+    "留意",
+    "快乐"
+   ],
+   "k": 0,
+   "difficulty": 2,
+   "tip": "「鼓舞」和「鼓励」意思相近。",
+   "subject": "语文",
+   "level": "三年级",
+   "bank": "三年级-语文",
+   "language": "zh-CN"
+  },
+  {
+   "type": "single",
+   "q": "「兴致勃勃」的意思是？",
+   "a": [
+    "形容因吃惊或害怕而发愣的样子",
+    "形容兴致高、情绪热烈",
+    "形容兴趣浓厚、情绪高涨",
+    "形容节日或有喜庆事情时的热闹景象"
+   ],
+   "k": 2,
+   "difficulty": 3,
+   "tip": "「兴致勃勃」：形容兴趣浓厚、情绪高涨。",
+   "subject": "语文",
+   "level": "三年级",
+   "bank": "三年级-语文",
+   "language": "zh-CN"
+  },
+  {
+   "type": "multiple",
+   "q": "下面哪些词是描写「秋天的景色」的？",
+   "a": [
+    "金桂飘香",
+    "守株待兔",
+    "五谷丰登",
+    "秋高气爽"
+   ],
+   "correctIndices": [
+    0,
+    2,
+    3
+   ],
+   "difficulty": 2,
+   "tip": "秋高气爽、五谷丰登、金桂飘香都属于秋天的景色。",
+   "subject": "语文",
+   "level": "三年级",
+   "bank": "三年级-语文",
+   "language": "zh-CN"
+  },
+  {
+   "type": "multiple",
+   "q": "下面哪些字是 10 画？",
+   "a": [
+    "遍",
+    "陵",
+    "倍",
+    "流"
+   ],
+   "correctIndices": [
+    1,
+    2,
+    3
+   ],
+   "difficulty": 3,
+   "tip": "倍、流、陵都是 10 画。",
+   "subject": "语文",
+   "level": "三年级",
+   "bank": "三年级-语文",
+   "language": "zh-CN"
+  },
+  {
+   "type": "multiple",
+   "q": "下面哪些字和「树」字的结构相同？",
+   "a": [
+    "花",
+    "请",
+    "湖",
+    "情"
+   ],
+   "correctIndices": [
+    1,
+    2,
+    3
+   ],
+   "difficulty": 3,
+   "tip": "湖、请、情都是左右结构。",
+   "subject": "语文",
+   "level": "三年级",
+   "bank": "三年级-语文",
+   "language": "zh-CN"
+  },
+  {
+   "type": "multiple",
+   "q": "下面加点字的读音，正确的有哪些？",
+   "a": [
+    "促（zhī）",
+    "织（cù）",
+    "萧（xiāo）",
+    "梧（wú）"
+   ],
+   "correctIndices": [
+    2,
+    3
+   ],
+   "difficulty": 3,
+   "tip": "萧读xiāo，梧读wú；另两个注音错误。",
+   "subject": "语文",
+   "level": "三年级",
+   "bank": "三年级-语文",
+   "language": "zh-CN"
+  },
+  {
+   "type": "multiple",
+   "q": "下面哪些字和「落」字的结构相同？",
+   "a": [
+    "草",
+    "花",
+    "笔",
+    "湖"
+   ],
+   "correctIndices": [
+    0,
+    1,
+    2
+   ],
+   "difficulty": 3,
+   "tip": "花、草、笔都是上下结构。",
+   "subject": "语文",
+   "level": "三年级",
+   "bank": "三年级-语文",
+   "language": "zh-CN"
+  },
+  {
+   "type": "multiple",
+   "q": "下面哪些字和「说」的部首相同？",
+   "a": [
+    "请",
+    "放",
+    "读",
+    "话"
+   ],
+   "correctIndices": [
+    0,
+    2,
+    3
+   ],
+   "difficulty": 3,
+   "tip": "话、请、读的部首都是「讠」。",
+   "subject": "语文",
+   "level": "三年级",
+   "bank": "三年级-语文",
+   "language": "zh-CN"
+  },
+  {
+   "type": "multiple",
+   "q": "下面哪些诗句中含有「人」字？",
+   "a": [
+    "野渡无人舟自横",
+    "遍插茱萸少一人",
+    "但闻人语响",
+    "每逢佳节倍思亲"
+   ],
+   "correctIndices": [
+    0,
+    1,
+    2
+   ],
+   "difficulty": 3,
+   "tip": "遍插茱萸少一人、但闻人语响、野渡无人舟自横都含有「人」字。",
+   "subject": "语文",
+   "level": "三年级",
+   "bank": "三年级-语文",
+   "language": "zh-CN"
+  },
+  {
+   "type": "multiple",
+   "q": "下面哪些字的笔画数比「淡」字多？",
+   "a": [
+    "楚",
+    "插",
+    "遍",
+    "兄"
+   ],
+   "correctIndices": [
+    0,
+    1,
+    2
+   ],
+   "difficulty": 3,
+   "tip": "「淡」是 11 画，遍、插、楚都比它多。",
+   "subject": "语文",
+   "level": "三年级",
+   "bank": "三年级-语文",
+   "language": "zh-CN"
+  },
+  {
+   "type": "multiple",
+   "q": "下面哪些字和「土」字的结构相同？",
+   "a": [
+    "水",
+    "湖",
+    "月",
+    "日"
+   ],
+   "correctIndices": [
+    0,
+    2,
+    3
+   ],
+   "difficulty": 3,
+   "tip": "日、月、水都是独体结构。",
+   "subject": "语文",
+   "level": "三年级",
+   "bank": "三年级-语文",
+   "language": "zh-CN"
+  },
+  {
+   "type": "multiple",
+   "q": "下面哪些字和「空」字的结构相同？",
+   "a": [
+    "湖",
+    "落",
+    "花",
+    "草"
+   ],
+   "correctIndices": [
+    1,
+    2,
+    3
+   ],
+   "difficulty": 3,
+   "tip": "花、草、落都是上下结构。",
+   "subject": "语文",
+   "level": "三年级",
+   "bank": "三年级-语文",
+   "language": "zh-CN"
+  },
+  {
+   "type": "multiple",
+   "q": "下面哪些量词搭配正确？",
+   "a": [
+    "一串珍珠",
+    "一头珍珠",
+    "一串马",
+    "一匹马"
+   ],
+   "correctIndices": [
+    0,
+    3
+   ],
+   "difficulty": 3,
+   "tip": "珍珠用「串」，马用「匹」。",
+   "subject": "语文",
+   "level": "三年级",
+   "bank": "三年级-语文",
+   "language": "zh-CN"
+  },
+  {
+   "type": "multiple",
+   "q": "下面哪些字是 12 画？",
+   "a": [
+    "插",
+    "兄",
+    "遍",
+    "渡"
+   ],
+   "correctIndices": [
+    0,
+    2,
+    3
+   ],
+   "difficulty": 3,
+   "tip": "遍、插、渡都是 12 画。",
+   "subject": "语文",
+   "level": "三年级",
+   "bank": "三年级-语文",
+   "language": "zh-CN"
+  },
+  {
+   "type": "multiple",
+   "q": "下面哪些字和「流」字的笔画数相同？",
+   "a": [
+    "遍",
+    "柴",
+    "陵",
+    "倍"
+   ],
+   "correctIndices": [
+    1,
+    2,
+    3
+   ],
+   "difficulty": 3,
+   "tip": "倍、陵、柴都是 10 画。",
+   "subject": "语文",
+   "level": "三年级",
+   "bank": "三年级-语文",
+   "language": "zh-CN"
+  },
+  {
+   "type": "multiple",
+   "q": "下面哪些词是描写「神话故事」的？",
+   "a": [
+    "夸父追日",
+    "秋高气爽",
+    "后羿射日",
+    "女娲补天"
+   ],
+   "correctIndices": [
+    0,
+    2,
+    3
+   ],
+   "difficulty": 2,
+   "tip": "女娲补天、夸父追日、后羿射日都属于神话故事。",
+   "subject": "语文",
+   "level": "三年级",
+   "bank": "三年级-语文",
+   "language": "zh-CN"
+  },
+  {
+   "type": "multiple",
+   "q": "下面哪些字和「病」字的结构相同？",
+   "a": [
+    "花",
+    "湖",
+    "请",
+    "情"
+   ],
+   "correctIndices": [
+    1,
+    2,
+    3
+   ],
+   "difficulty": 3,
+   "tip": "湖、请、情都是左右结构。",
+   "subject": "语文",
+   "level": "三年级",
+   "bank": "三年级-语文",
+   "language": "zh-CN"
+  },
+  {
+   "type": "multiple",
+   "q": "下面哪些字是 9 画？",
+   "a": [
+    "促",
+    "遍",
+    "幽",
+    "亲"
+   ],
+   "correctIndices": [
+    0,
+    2,
+    3
+   ],
+   "difficulty": 3,
+   "tip": "亲、促、幽都是 9 画。",
+   "subject": "语文",
+   "level": "三年级",
+   "bank": "三年级-语文",
+   "language": "zh-CN"
+  },
+  {
+   "type": "multiple",
+   "q": "下面哪些字和「穿」字的结构相同？",
+   "a": [
+    "落",
+    "花",
+    "草",
+    "湖"
+   ],
+   "correctIndices": [
+    0,
+    1,
+    2
+   ],
+   "difficulty": 3,
+   "tip": "花、草、落都是上下结构。",
+   "subject": "语文",
+   "level": "三年级",
+   "bank": "三年级-语文",
+   "language": "zh-CN"
+  },
+  {
+   "type": "multiple",
+   "q": "下面哪些字和「山」字的结构相同？",
+   "a": [
+    "水",
+    "月",
+    "湖",
+    "日"
+   ],
+   "correctIndices": [
+    0,
+    1,
+    3
+   ],
+   "difficulty": 3,
+   "tip": "日、月、水都是独体结构。",
+   "subject": "语文",
+   "level": "三年级",
+   "bank": "三年级-语文",
+   "language": "zh-CN"
+  },
+  {
+   "type": "multiple",
+   "q": "下面哪些字和「萧」字的笔画数相同？",
+   "a": [
+    "遍",
+    "梧",
+    "淡",
+    "断"
+   ],
+   "correctIndices": [
+    1,
+    2,
+    3
+   ],
+   "difficulty": 3,
+   "tip": "梧、断、淡都是 11 画。",
+   "subject": "语文",
+   "level": "三年级",
+   "bank": "三年级-语文",
+   "language": "zh-CN"
+  },
+  {
+   "type": "multiple",
+   "q": "下面哪些字和「佳」字的笔画数相同？",
+   "a": [
+    "苔",
+    "织",
+    "孤",
+    "遍"
+   ],
+   "correctIndices": [
+    0,
+    1,
+    2
+   ],
+   "difficulty": 3,
+   "tip": "织、孤、苔都是 8 画。",
+   "subject": "语文",
+   "level": "三年级",
+   "bank": "三年级-语文",
+   "language": "zh-CN"
+  },
+  {
+   "type": "multiple",
+   "q": "下面哪些字的笔画数比「插」字多？",
+   "a": [
+    "猿",
+    "遍",
+    "辞",
+    "楚"
+   ],
+   "correctIndices": [
+    0,
+    2,
+    3
+   ],
+   "difficulty": 3,
+   "tip": "「插」是 12 画，楚、辞、猿都比它多。",
+   "subject": "语文",
+   "level": "三年级",
+   "bank": "三年级-语文",
+   "language": "zh-CN"
+  },
+  {
+   "type": "multiple",
+   "q": "下面哪些字的笔画数比「佳」字多？",
+   "a": [
+    "兄",
+    "插",
+    "遍",
+    "倍"
+   ],
+   "correctIndices": [
+    1,
+    2,
+    3
+   ],
+   "difficulty": 3,
+   "tip": "「佳」是 8 画，遍、插、倍都比它多。",
+   "subject": "语文",
+   "level": "三年级",
+   "bank": "三年级-语文",
+   "language": "zh-CN"
+  },
+  {
+   "type": "multiple",
+   "q": "下面哪些字和「游」字的结构相同？",
+   "a": [
+    "花",
+    "情",
+    "请",
+    "湖"
+   ],
+   "correctIndices": [
+    1,
+    2,
+    3
+   ],
+   "difficulty": 3,
+   "tip": "湖、请、情都是左右结构。",
+   "subject": "语文",
+   "level": "三年级",
+   "bank": "三年级-语文",
+   "language": "zh-CN"
+  },
+  {
+   "type": "multiple",
+   "q": "下面哪些字和「家」字的结构相同？",
+   "a": [
+    "湖",
+    "花",
+    "落",
+    "草"
+   ],
+   "correctIndices": [
+    1,
+    2,
+    3
+   ],
+   "difficulty": 3,
+   "tip": "花、草、落都是上下结构。",
+   "subject": "语文",
+   "level": "三年级",
+   "bank": "三年级-语文",
+   "language": "zh-CN"
+  },
+  {
+   "type": "multiple",
+   "q": "下面哪些字和「收」的部首相同？",
+   "a": [
+    "情",
+    "教",
+    "故",
+    "放"
+   ],
+   "correctIndices": [
+    1,
+    2,
+    3
+   ],
+   "difficulty": 3,
+   "tip": "放、故、教的部首都是「攵」。",
+   "subject": "语文",
+   "level": "三年级",
+   "bank": "三年级-语文",
+   "language": "zh-CN"
+  },
+  {
+   "type": "multiple",
+   "q": "下面哪些字和「花」字的结构相同？",
+   "a": [
+    "湖",
+    "草",
+    "落",
+    "笔"
+   ],
+   "correctIndices": [
+    1,
+    2,
+    3
+   ],
+   "difficulty": 3,
+   "tip": "草、落、笔都是上下结构。",
+   "subject": "语文",
+   "level": "三年级",
+   "bank": "三年级-语文",
+   "language": "zh-CN"
+  },
+  {
+   "type": "multiple",
+   "q": "下面哪些字的笔画数比「孤」字多？",
+   "a": [
+    "遍",
+    "倍",
+    "插",
+    "兄"
+   ],
+   "correctIndices": [
+    0,
+    1,
+    2
+   ],
+   "difficulty": 3,
+   "tip": "「孤」是 8 画，遍、插、倍都比它多。",
+   "subject": "语文",
+   "level": "三年级",
+   "bank": "三年级-语文",
+   "language": "zh-CN"
+  },
+  {
+   "type": "multiple",
+   "q": "下面哪些字和「柴」字的笔画数相同？",
+   "a": [
+    "遍",
+    "流",
+    "倍",
+    "陵"
+   ],
+   "correctIndices": [
+    1,
+    2,
+    3
+   ],
+   "difficulty": 3,
+   "tip": "倍、流、陵都是 10 画。",
+   "subject": "语文",
+   "level": "三年级",
+   "bank": "三年级-语文",
+   "language": "zh-CN"
+  },
+  {
+   "type": "multiple",
+   "q": "下面哪些词和「秋高气爽」属于同一类？",
+   "a": [
+    "金桂飘香",
+    "层林尽染",
+    "五谷丰登",
+    "守株待兔"
+   ],
+   "correctIndices": [
+    0,
+    1,
+    2
+   ],
+   "difficulty": 2,
+   "tip": "五谷丰登、金桂飘香、层林尽染都属于「秋天的景色」类。",
+   "subject": "语文",
+   "level": "三年级",
+   "bank": "三年级-语文",
+   "language": "zh-CN"
+  },
+  {
+   "type": "multiple",
+   "q": "下面哪些字和「马」字的结构相同？",
+   "a": [
+    "日",
+    "月",
+    "湖",
+    "水"
+   ],
+   "correctIndices": [
+    0,
+    1,
+    3
+   ],
+   "difficulty": 3,
+   "tip": "日、月、水都是独体结构。",
+   "subject": "语文",
+   "level": "三年级",
+   "bank": "三年级-语文",
+   "language": "zh-CN"
+  },
+  {
+   "type": "multiple",
+   "q": "下面哪些字和「岁」字的结构相同？",
+   "a": [
+    "花",
+    "草",
+    "湖",
+    "落"
+   ],
+   "correctIndices": [
+    0,
+    1,
+    3
+   ],
+   "difficulty": 3,
+   "tip": "花、草、落都是上下结构。",
+   "subject": "语文",
+   "level": "三年级",
+   "bank": "三年级-语文",
+   "language": "zh-CN"
+  },
+  {
+   "type": "multiple",
+   "q": "下面哪些字和「花」的部首相同？",
+   "a": [
+    "放",
+    "落",
+    "藏",
+    "草"
+   ],
+   "correctIndices": [
+    1,
+    2,
+    3
+   ],
+   "difficulty": 3,
+   "tip": "草、落、藏的部首都是「艹」。",
+   "subject": "语文",
+   "level": "三年级",
+   "bank": "三年级-语文",
+   "language": "zh-CN"
+  },
+  {
+   "type": "multiple",
+   "q": "下面哪些字和「笑」字的结构相同？",
+   "a": [
+    "湖",
+    "草",
+    "落",
+    "花"
+   ],
+   "correctIndices": [
+    1,
+    2,
+    3
+   ],
+   "difficulty": 3,
+   "tip": "花、草、落都是上下结构。",
+   "subject": "语文",
+   "level": "三年级",
+   "bank": "三年级-语文",
+   "language": "zh-CN"
+  },
+  {
+   "type": "multiple",
+   "q": "下面哪些词和「夸父追日」属于同一类？",
+   "a": [
+    "嫦娥奔月",
+    "秋高气爽",
+    "后羿射日",
+    "女娲补天"
+   ],
+   "correctIndices": [
+    0,
+    2,
+    3
+   ],
+   "difficulty": 2,
+   "tip": "女娲补天、后羿射日、嫦娥奔月都属于「神话故事」类。",
+   "subject": "语文",
+   "level": "三年级",
+   "bank": "三年级-语文",
+   "language": "zh-CN"
+  },
+  {
+   "type": "multiple",
+   "q": "下面哪些字和「星」字的结构相同？",
+   "a": [
+    "湖",
+    "落",
+    "花",
+    "草"
+   ],
+   "correctIndices": [
+    1,
+    2,
+    3
+   ],
+   "difficulty": 3,
+   "tip": "花、草、落都是上下结构。",
+   "subject": "语文",
+   "level": "三年级",
+   "bank": "三年级-语文",
+   "language": "zh-CN"
+  },
+  {
+   "type": "multiple",
+   "q": "下面哪些字的笔画数比「帆」字多？",
+   "a": [
+    "弟",
+    "兄",
+    "插",
+    "遍"
+   ],
+   "correctIndices": [
+    0,
+    2,
+    3
+   ],
+   "difficulty": 3,
+   "tip": "「帆」是 6 画，遍、插、弟都比它多。",
+   "subject": "语文",
+   "level": "三年级",
+   "bank": "三年级-语文",
+   "language": "zh-CN"
+  },
+  {
+   "type": "multiple",
+   "q": "下面哪些字的部首是「艹」？",
+   "a": [
+    "放",
+    "草",
+    "落",
+    "花"
+   ],
+   "correctIndices": [
+    1,
+    2,
+    3
+   ],
+   "difficulty": 3,
+   "tip": "花、草、落的部首都是「艹」。",
+   "subject": "语文",
+   "level": "三年级",
+   "bank": "三年级-语文",
+   "language": "zh-CN"
+  },
+  {
+   "type": "multiple",
+   "q": "下面哪些字的笔画数比「渡」字多？",
+   "a": [
+    "猿",
+    "楚",
+    "辞",
+    "遍"
+   ],
+   "correctIndices": [
+    0,
+    1,
+    2
+   ],
+   "difficulty": 3,
+   "tip": "「渡」是 12 画，楚、辞、猿都比它多。",
+   "subject": "语文",
+   "level": "三年级",
+   "bank": "三年级-语文",
+   "language": "zh-CN"
+  },
+  {
+   "type": "multiple",
+   "q": "下面哪些字的笔画数比「鹿」字多？",
+   "a": [
+    "楚",
+    "遍",
+    "兄",
+    "插"
+   ],
+   "correctIndices": [
+    0,
+    1,
+    3
+   ],
+   "difficulty": 3,
+   "tip": "「鹿」是 11 画，遍、插、楚都比它多。",
+   "subject": "语文",
+   "level": "三年级",
+   "bank": "三年级-语文",
+   "language": "zh-CN"
+  },
+  {
+   "type": "multiple",
+   "q": "下面哪些字和「放」的部首相同？",
+   "a": [
+    "情",
+    "故",
+    "收",
+    "教"
+   ],
+   "correctIndices": [
+    1,
+    2,
+    3
+   ],
+   "difficulty": 3,
+   "tip": "收、故、教的部首都是「攵」。",
+   "subject": "语文",
+   "level": "三年级",
+   "bank": "三年级-语文",
+   "language": "zh-CN"
+  },
+  {
+   "type": "multiple",
+   "q": "下面哪些字和「日」字的结构相同？",
+   "a": [
+    "水",
+    "月",
+    "湖",
+    "火"
+   ],
+   "correctIndices": [
+    0,
+    1,
+    3
+   ],
+   "difficulty": 3,
+   "tip": "月、水、火都是独体结构。",
+   "subject": "语文",
+   "level": "三年级",
+   "bank": "三年级-语文",
+   "language": "zh-CN"
+  },
+  {
+   "type": "multiple",
+   "q": "下面哪些字的笔画数比「织」字多？",
+   "a": [
+    "倍",
+    "遍",
+    "插",
+    "兄"
+   ],
+   "correctIndices": [
+    0,
+    1,
+    2
+   ],
+   "difficulty": 3,
+   "tip": "「织」是 8 画，遍、插、倍都比它多。",
+   "subject": "语文",
+   "level": "三年级",
+   "bank": "三年级-语文",
+   "language": "zh-CN"
+  },
+  {
+   "type": "multiple",
+   "q": "下面哪些字和「淡」字的笔画数相同？",
+   "a": [
+    "梧",
+    "萧",
+    "遍",
+    "断"
+   ],
+   "correctIndices": [
+    0,
+    1,
+    3
+   ],
+   "difficulty": 3,
+   "tip": "萧、梧、断都是 11 画。",
+   "subject": "语文",
+   "level": "三年级",
+   "bank": "三年级-语文",
+   "language": "zh-CN"
+  },
+  {
+   "type": "multiple",
+   "q": "下面哪些字和「话」的部首相同？",
+   "a": [
+    "放",
+    "说",
+    "请",
+    "读"
+   ],
+   "correctIndices": [
+    1,
+    2,
+    3
+   ],
+   "difficulty": 3,
+   "tip": "说、请、读的部首都是「讠」。",
+   "subject": "语文",
+   "level": "三年级",
+   "bank": "三年级-语文",
+   "language": "zh-CN"
+  },
+  {
+   "type": "multiple",
+   "q": "下面哪些字的笔画数比「梧」字多？",
+   "a": [
+    "插",
+    "楚",
+    "遍",
+    "兄"
+   ],
+   "correctIndices": [
+    0,
+    1,
+    2
+   ],
+   "difficulty": 3,
+   "tip": "「梧」是 11 画，遍、插、楚都比它多。",
+   "subject": "语文",
+   "level": "三年级",
+   "bank": "三年级-语文",
+   "language": "zh-CN"
+  },
+  {
+   "type": "multiple",
+   "q": "下面哪些字和「涧」字的笔画数相同？",
+   "a": [
+    "流",
+    "倍",
+    "遍",
+    "陵"
+   ],
+   "correctIndices": [
+    0,
+    1,
+    3
+   ],
+   "difficulty": 3,
+   "tip": "倍、流、陵都是 10 画。",
+   "subject": "语文",
+   "level": "三年级",
+   "bank": "三年级-语文",
+   "language": "zh-CN"
+  },
+  {
+   "type": "multiple",
+   "q": "下面哪些字的笔画数比「萧」字多？",
+   "a": [
+    "楚",
+    "兄",
+    "插",
+    "遍"
+   ],
+   "correctIndices": [
+    0,
+    2,
+    3
+   ],
+   "difficulty": 3,
+   "tip": "「萧」是 11 画，遍、插、楚都比它多。",
+   "subject": "语文",
+   "level": "三年级",
+   "bank": "三年级-语文",
+   "language": "zh-CN"
+  },
+  {
+   "type": "multiple",
+   "q": "下面哪些字和「快」的部首相同？",
+   "a": [
+    "放",
+    "慢",
+    "怕",
+    "情"
+   ],
+   "correctIndices": [
+    1,
+    2,
+    3
+   ],
+   "difficulty": 3,
+   "tip": "情、怕、慢的部首都是「忄」。",
+   "subject": "语文",
+   "level": "三年级",
+   "bank": "三年级-语文",
+   "language": "zh-CN"
+  },
+  {
+   "type": "multiple",
+   "q": "下面哪些字和「情」字的结构相同？",
+   "a": [
+    "花",
+    "请",
+    "慢",
+    "湖"
+   ],
+   "correctIndices": [
+    1,
+    2,
+    3
+   ],
+   "difficulty": 3,
+   "tip": "湖、请、慢都是左右结构。",
+   "subject": "语文",
+   "level": "三年级",
+   "bank": "三年级-语文",
+   "language": "zh-CN"
+  },
+  {
+   "type": "multiple",
+   "q": "下面哪些字和「慢」的部首相同？",
+   "a": [
+    "放",
+    "情",
+    "怕",
+    "快"
+   ],
+   "correctIndices": [
+    1,
+    2,
+    3
+   ],
+   "difficulty": 3,
+   "tip": "情、怕、快的部首都是「忄」。",
+   "subject": "语文",
+   "level": "三年级",
+   "bank": "三年级-语文",
+   "language": "zh-CN"
+  },
+  {
+   "type": "multiple",
+   "q": "下面哪些字的笔画数比「幽」字多？",
+   "a": [
+    "遍",
+    "兄",
+    "插",
+    "倍"
+   ],
+   "correctIndices": [
+    0,
+    2,
+    3
+   ],
+   "difficulty": 3,
+   "tip": "「幽」是 9 画，遍、插、倍都比它多。",
+   "subject": "语文",
+   "level": "三年级",
+   "bank": "三年级-语文",
+   "language": "zh-CN"
+  },
+  {
+   "type": "multiple",
+   "q": "下面哪些字和「草」字的结构相同？",
+   "a": [
+    "湖",
+    "花",
+    "笔",
+    "落"
+   ],
+   "correctIndices": [
+    1,
+    2,
+    3
+   ],
+   "difficulty": 3,
+   "tip": "花、落、笔都是上下结构。",
+   "subject": "语文",
+   "level": "三年级",
+   "bank": "三年级-语文",
+   "language": "zh-CN"
+  },
+  {
+   "type": "multiple",
+   "q": "下面哪些字和「田」字的结构相同？",
+   "a": [
+    "湖",
+    "日",
+    "水",
+    "月"
+   ],
+   "correctIndices": [
+    1,
+    2,
+    3
+   ],
+   "difficulty": 3,
+   "tip": "日、月、水都是独体结构。",
+   "subject": "语文",
+   "level": "三年级",
+   "bank": "三年级-语文",
+   "language": "zh-CN"
+  },
+  {
+   "type": "multiple",
+   "q": "下面哪些字的笔画数比「涧」字多？",
+   "a": [
+    "遍",
+    "萧",
+    "插",
+    "兄"
+   ],
+   "correctIndices": [
+    0,
+    1,
+    2
+   ],
+   "difficulty": 3,
+   "tip": "「涧」是 10 画，遍、插、萧都比它多。",
+   "subject": "语文",
+   "level": "三年级",
+   "bank": "三年级-语文",
+   "language": "zh-CN"
+  },
+  {
+   "type": "multiple",
+   "q": "下面哪些词和「金桂飘香」属于同一类？",
+   "a": [
+    "秋高气爽",
+    "五谷丰登",
+    "守株待兔",
+    "层林尽染"
+   ],
+   "correctIndices": [
+    0,
+    1,
+    3
+   ],
+   "difficulty": 2,
+   "tip": "秋高气爽、五谷丰登、层林尽染都属于「秋天的景色」类。",
+   "subject": "语文",
+   "level": "三年级",
+   "bank": "三年级-语文",
+   "language": "zh-CN"
+  },
+  {
+   "type": "multiple",
+   "q": "下面哪些字和「水」字的结构相同？",
+   "a": [
+    "日",
+    "湖",
+    "火",
+    "月"
+   ],
+   "correctIndices": [
+    0,
+    2,
+    3
+   ],
+   "difficulty": 3,
+   "tip": "日、月、火都是独体结构。",
+   "subject": "语文",
+   "level": "三年级",
+   "bank": "三年级-语文",
+   "language": "zh-CN"
+  },
+  {
+   "type": "multiple",
+   "q": "下面哪些字的部首是「页」？",
+   "a": [
+    "题",
+    "顾",
+    "放",
+    "顶"
+   ],
+   "correctIndices": [
+    0,
+    1,
+    3
+   ],
+   "difficulty": 3,
+   "tip": "顶、题、顾的部首都是「页」。",
+   "subject": "语文",
+   "level": "三年级",
+   "bank": "三年级-语文",
+   "language": "zh-CN"
+  },
+  {
+   "type": "multiple",
+   "q": "下面哪些词和「嫦娥奔月」属于同一类？",
+   "a": [
+    "后羿射日",
+    "夸父追日",
+    "秋高气爽",
+    "女娲补天"
+   ],
+   "correctIndices": [
+    0,
+    1,
+    3
+   ],
+   "difficulty": 2,
+   "tip": "女娲补天、夸父追日、后羿射日都属于「神话故事」类。",
+   "subject": "语文",
+   "level": "三年级",
+   "bank": "三年级-语文",
+   "language": "zh-CN"
+  },
+  {
+   "type": "multiple",
+   "q": "下面哪些字的笔画数比「忆」字多？",
+   "a": [
+    "兄",
+    "遍",
+    "忆",
+    "插"
+   ],
+   "correctIndices": [
+    0,
+    1,
+    3
+   ],
+   "difficulty": 3,
+   "tip": "「忆」是 4 画，遍、插、兄都比它多。",
+   "subject": "语文",
+   "level": "三年级",
+   "bank": "三年级-语文",
+   "language": "zh-CN"
+  },
+  {
+   "type": "multiple",
+   "q": "下面哪些字和「笔」字的结构相同？",
+   "a": [
+    "落",
+    "湖",
+    "花",
+    "草"
+   ],
+   "correctIndices": [
+    0,
+    2,
+    3
+   ],
+   "difficulty": 3,
+   "tip": "花、草、落都是上下结构。",
+   "subject": "语文",
+   "level": "三年级",
+   "bank": "三年级-语文",
+   "language": "zh-CN"
+  },
+  {
+   "type": "multiple",
+   "q": "下面哪些字和「木」字的结构相同？",
+   "a": [
+    "日",
+    "水",
+    "湖",
+    "月"
+   ],
+   "correctIndices": [
+    0,
+    1,
+    3
+   ],
+   "difficulty": 3,
+   "tip": "日、月、水都是独体结构。",
+   "subject": "语文",
+   "level": "三年级",
+   "bank": "三年级-语文",
+   "language": "zh-CN"
+  },
+  {
+   "type": "multiple",
+   "q": "下面哪些字的部首是「攵」？",
+   "a": [
+    "故",
+    "放",
+    "收",
+    "情"
+   ],
+   "correctIndices": [
+    0,
+    1,
+    2
+   ],
+   "difficulty": 3,
+   "tip": "放、收、故的部首都是「攵」。",
+   "subject": "语文",
+   "level": "三年级",
+   "bank": "三年级-语文",
+   "language": "zh-CN"
+  },
+  {
+   "type": "multiple",
+   "q": "下面哪些字和「湖」字的结构相同？",
+   "a": [
+    "慢",
+    "花",
+    "请",
+    "情"
+   ],
+   "correctIndices": [
+    0,
+    2,
+    3
+   ],
+   "difficulty": 3,
+   "tip": "请、情、慢都是左右结构。",
+   "subject": "语文",
+   "level": "三年级",
+   "bank": "三年级-语文",
+   "language": "zh-CN"
+  },
+  {
+   "type": "multiple",
+   "q": "下面哪些字和「织」字的笔画数相同？",
+   "a": [
+    "苔",
+    "遍",
+    "佳",
+    "孤"
+   ],
+   "correctIndices": [
+    0,
+    2,
+    3
+   ],
+   "difficulty": 3,
+   "tip": "佳、孤、苔都是 8 画。",
+   "subject": "语文",
+   "level": "三年级",
+   "bank": "三年级-语文",
+   "language": "zh-CN"
+  },
+  {
+   "type": "multiple",
+   "q": "下面哪些词和「惊弓之鸟」属于同一类？",
+   "a": [
+    "拔苗助长",
+    "守株待兔",
+    "南辕北辙",
+    "秋高气爽"
+   ],
+   "correctIndices": [
+    0,
+    1,
+    2
+   ],
+   "difficulty": 2,
+   "tip": "守株待兔、拔苗助长、南辕北辙都属于「寓言故事」类。",
+   "subject": "语文",
+   "level": "三年级",
+   "bank": "三年级-语文",
+   "language": "zh-CN"
+  },
+  {
+   "type": "multiple",
+   "q": "下面哪些词和「五谷丰登」属于同一类？",
+   "a": [
+    "守株待兔",
+    "层林尽染",
+    "金桂飘香",
+    "秋高气爽"
+   ],
+   "correctIndices": [
+    1,
+    2,
+    3
+   ],
+   "difficulty": 2,
+   "tip": "秋高气爽、金桂飘香、层林尽染都属于「秋天的景色」类。",
+   "subject": "语文",
+   "level": "三年级",
+   "bank": "三年级-语文",
+   "language": "zh-CN"
+  },
+  {
+   "type": "multiple",
+   "q": "下面哪些字和「苔」字的笔画数相同？",
+   "a": [
+    "织",
+    "孤",
+    "佳",
+    "遍"
+   ],
+   "correctIndices": [
+    0,
+    1,
+    2
+   ],
+   "difficulty": 3,
+   "tip": "佳、织、孤都是 8 画。",
+   "subject": "语文",
+   "level": "三年级",
+   "bank": "三年级-语文",
+   "language": "zh-CN"
+  },
+  {
+   "type": "multiple",
+   "q": "下面哪些词和「后羿射日」属于同一类？",
+   "a": [
+    "女娲补天",
+    "秋高气爽",
+    "夸父追日",
+    "嫦娥奔月"
+   ],
+   "correctIndices": [
+    0,
+    2,
+    3
+   ],
+   "difficulty": 2,
+   "tip": "女娲补天、夸父追日、嫦娥奔月都属于「神话故事」类。",
+   "subject": "语文",
+   "level": "三年级",
+   "bank": "三年级-语文",
+   "language": "zh-CN"
+  },
+  {
+   "type": "multiple",
+   "q": "下面哪些字和「梧」字的笔画数相同？",
+   "a": [
+    "萧",
+    "遍",
+    "断",
+    "淡"
+   ],
+   "correctIndices": [
+    0,
+    2,
+    3
+   ],
+   "difficulty": 3,
+   "tip": "萧、断、淡都是 11 画。",
+   "subject": "语文",
+   "level": "三年级",
+   "bank": "三年级-语文",
+   "language": "zh-CN"
+  },
+  {
+   "type": "multiple",
+   "q": "下面哪些字和「鹿」字的笔画数相同？",
+   "a": [
+    "梧",
+    "遍",
+    "萧",
+    "断"
+   ],
+   "correctIndices": [
+    0,
+    2,
+    3
+   ],
+   "difficulty": 3,
+   "tip": "萧、梧、断都是 11 画。",
+   "subject": "语文",
+   "level": "三年级",
+   "bank": "三年级-语文",
+   "language": "zh-CN"
+  },
+  {
+   "type": "multiple",
+   "q": "下面哪些字和「清」的部首相同？",
+   "a": [
+    "江",
+    "放",
+    "游",
+    "湖"
+   ],
+   "correctIndices": [
+    0,
+    2,
+    3
+   ],
+   "difficulty": 3,
+   "tip": "江、湖、游的部首都是「氵」。",
+   "subject": "语文",
+   "level": "三年级",
+   "bank": "三年级-语文",
+   "language": "zh-CN"
+  },
+  {
+   "type": "multiple",
+   "q": "下面哪些字和「火」字的结构相同？",
+   "a": [
+    "日",
+    "湖",
+    "月",
+    "水"
+   ],
+   "correctIndices": [
+    0,
+    2,
+    3
+   ],
+   "difficulty": 3,
+   "tip": "日、月、水都是独体结构。",
+   "subject": "语文",
+   "level": "三年级",
+   "bank": "三年级-语文",
+   "language": "zh-CN"
+  },
+  {
+   "type": "multiple",
+   "q": "下面哪些字是左右结构？",
+   "a": [
+    "花",
+    "湖",
+    "情",
+    "请"
+   ],
+   "correctIndices": [
+    1,
+    2,
+    3
+   ],
+   "difficulty": 3,
+   "tip": "湖、请、情都是左右结构。",
+   "subject": "语文",
+   "level": "三年级",
+   "bank": "三年级-语文",
+   "language": "zh-CN"
+  },
+  {
+   "type": "multiple",
+   "q": "下面哪些字和「慢」字的结构相同？",
+   "a": [
+    "湖",
+    "请",
+    "花",
+    "情"
+   ],
+   "correctIndices": [
+    0,
+    1,
+    3
+   ],
+   "difficulty": 3,
+   "tip": "湖、请、情都是左右结构。",
+   "subject": "语文",
+   "level": "三年级",
+   "bank": "三年级-语文",
+   "language": "zh-CN"
+  },
+  {
+   "type": "multiple",
+   "q": "下面哪些字和「读」的部首相同？",
+   "a": [
+    "说",
+    "请",
+    "放",
+    "话"
+   ],
+   "correctIndices": [
+    0,
+    1,
+    3
+   ],
+   "difficulty": 3,
+   "tip": "说、话、请的部首都是「讠」。",
+   "subject": "语文",
+   "level": "三年级",
+   "bank": "三年级-语文",
+   "language": "zh-CN"
+  },
+  {
+   "type": "multiple",
+   "q": "下面哪些字的笔画数比「兄」字多？",
+   "a": [
+    "遍",
+    "兄",
+    "插",
+    "弟"
+   ],
+   "correctIndices": [
+    0,
+    2,
+    3
+   ],
+   "difficulty": 3,
+   "tip": "「兄」是 5 画，遍、插、弟都比它多。",
+   "subject": "语文",
+   "level": "三年级",
+   "bank": "三年级-语文",
+   "language": "zh-CN"
+  },
+  {
+   "type": "multiple",
+   "q": "下面哪些字和「江」的部首相同？",
+   "a": [
+    "清",
+    "游",
+    "放",
+    "湖"
+   ],
+   "correctIndices": [
+    0,
+    1,
+    3
+   ],
+   "difficulty": 3,
+   "tip": "湖、清、游的部首都是「氵」。",
+   "subject": "语文",
+   "level": "三年级",
+   "bank": "三年级-语文",
+   "language": "zh-CN"
+  },
+  {
+   "type": "multiple",
+   "q": "下面哪些字的笔画数比「遍」字多？",
+   "a": [
+    "猿",
+    "楚",
+    "辞",
+    "遍"
+   ],
+   "correctIndices": [
+    0,
+    1,
+    2
+   ],
+   "difficulty": 3,
+   "tip": "「遍」是 12 画，楚、辞、猿都比它多。",
+   "subject": "语文",
+   "level": "三年级",
+   "bank": "三年级-语文",
+   "language": "zh-CN"
+  },
+  {
+   "type": "multiple",
+   "q": "下面哪些字的笔画数比「促」字多？",
+   "a": [
+    "倍",
+    "插",
+    "兄",
+    "遍"
+   ],
+   "correctIndices": [
+    0,
+    1,
+    3
+   ],
+   "difficulty": 3,
+   "tip": "「促」是 9 画，遍、插、倍都比它多。",
+   "subject": "语文",
+   "level": "三年级",
+   "bank": "三年级-语文",
+   "language": "zh-CN"
+  },
+  {
+   "type": "multiple",
+   "q": "下面哪些字的笔画数比「倍」字多？",
+   "a": [
+    "遍",
+    "萧",
+    "兄",
+    "插"
+   ],
+   "correctIndices": [
+    0,
+    1,
+    3
+   ],
+   "difficulty": 3,
+   "tip": "「倍」是 10 画，遍、插、萧都比它多。",
+   "subject": "语文",
+   "level": "三年级",
+   "bank": "三年级-语文",
+   "language": "zh-CN"
+  },
+  {
+   "type": "multiple",
+   "q": "下面哪些字和「石」字的结构相同？",
+   "a": [
+    "水",
+    "日",
+    "月",
+    "湖"
+   ],
+   "correctIndices": [
+    0,
+    1,
+    2
+   ],
+   "difficulty": 3,
+   "tip": "日、月、水都是独体结构。",
+   "subject": "语文",
+   "level": "三年级",
+   "bank": "三年级-语文",
+   "language": "zh-CN"
+  },
+  {
+   "type": "multiple",
+   "q": "下面哪些字是上下结构？",
+   "a": [
+    "花",
+    "草",
+    "湖",
+    "落"
+   ],
+   "correctIndices": [
+    0,
+    1,
+    3
+   ],
+   "difficulty": 3,
+   "tip": "花、草、落都是上下结构。",
+   "subject": "语文",
+   "level": "三年级",
+   "bank": "三年级-语文",
+   "language": "zh-CN"
+  },
+  {
+   "type": "multiple",
+   "q": "下面哪些字的笔画数比「柴」字多？",
+   "a": [
+    "兄",
+    "遍",
+    "萧",
+    "插"
+   ],
+   "correctIndices": [
+    1,
+    2,
+    3
+   ],
+   "difficulty": 3,
+   "tip": "「柴」是 10 画，遍、插、萧都比它多。",
+   "subject": "语文",
+   "level": "三年级",
+   "bank": "三年级-语文",
+   "language": "zh-CN"
+  },
+  {
+   "type": "multiple",
+   "q": "下面哪些字的笔画数比「弟」字多？",
+   "a": [
+    "插",
+    "遍",
+    "佳",
+    "兄"
+   ],
+   "correctIndices": [
+    0,
+    1,
+    2
+   ],
+   "difficulty": 3,
+   "tip": "「弟」是 7 画，遍、插、佳都比它多。",
+   "subject": "语文",
+   "level": "三年级",
+   "bank": "三年级-语文",
+   "language": "zh-CN"
+  },
+  {
+   "type": "multiple",
+   "q": "下面哪些字和「题」字的结构相同？",
+   "a": [
+    "湖",
+    "情",
+    "请",
+    "花"
+   ],
+   "correctIndices": [
+    0,
+    1,
+    2
+   ],
+   "difficulty": 3,
+   "tip": "湖、请、情都是左右结构。",
+   "subject": "语文",
+   "level": "三年级",
+   "bank": "三年级-语文",
+   "language": "zh-CN"
+  },
+  {
+   "type": "multiple",
+   "q": "下面哪些字和「情」的部首相同？",
+   "a": [
+    "放",
+    "快",
+    "怕",
+    "慢"
+   ],
+   "correctIndices": [
+    1,
+    2,
+    3
+   ],
+   "difficulty": 3,
+   "tip": "怕、快、慢的部首都是「忄」。",
+   "subject": "语文",
+   "level": "三年级",
+   "bank": "三年级-语文",
+   "language": "zh-CN"
+  },
+  {
+   "type": "multiple",
+   "q": "下面哪些字和「请」字的结构相同？",
+   "a": [
+    "花",
+    "情",
+    "湖",
+    "慢"
+   ],
+   "correctIndices": [
+    1,
+    2,
+    3
+   ],
+   "difficulty": 3,
+   "tip": "湖、情、慢都是左右结构。",
+   "subject": "语文",
+   "level": "三年级",
+   "bank": "三年级-语文",
+   "language": "zh-CN"
+  },
+  {
+   "type": "multiple",
+   "q": "下面哪些字和「怜」字的笔画数相同？",
+   "a": [
+    "织",
+    "孤",
+    "佳",
+    "遍"
+   ],
+   "correctIndices": [
+    0,
+    1,
+    2
+   ],
+   "difficulty": 3,
+   "tip": "佳、织、孤都是 8 画。",
+   "subject": "语文",
+   "level": "三年级",
+   "bank": "三年级-语文",
+   "language": "zh-CN"
+  },
+  {
+   "type": "multiple",
+   "q": "下面哪些字和「陵」字的笔画数相同？",
+   "a": [
+    "流",
+    "柴",
+    "倍",
+    "遍"
+   ],
+   "correctIndices": [
+    0,
+    1,
+    2
+   ],
+   "difficulty": 3,
+   "tip": "倍、流、柴都是 10 画。",
+   "subject": "语文",
+   "level": "三年级",
+   "bank": "三年级-语文",
+   "language": "zh-CN"
+  },
+  {
+   "type": "multiple",
+   "q": "下面哪些字和「教」的部首相同？",
+   "a": [
+    "收",
+    "放",
+    "故",
+    "情"
+   ],
+   "correctIndices": [
+    0,
+    1,
+    2
+   ],
+   "difficulty": 3,
+   "tip": "放、收、故的部首都是「攵」。",
+   "subject": "语文",
+   "level": "三年级",
+   "bank": "三年级-语文",
+   "language": "zh-CN"
+  },
+  {
+   "type": "multiple",
+   "q": "下面哪些字和「顾」字的结构相同？",
+   "a": [
+    "情",
+    "请",
+    "湖",
+    "花"
+   ],
+   "correctIndices": [
+    0,
+    1,
+    2
+   ],
+   "difficulty": 3,
+   "tip": "湖、请、情都是左右结构。",
+   "subject": "语文",
+   "level": "三年级",
+   "bank": "三年级-语文",
+   "language": "zh-CN"
+  },
+  {
+   "type": "multiple",
+   "q": "下面哪些字的笔画数比「怜」字多？",
+   "a": [
+    "倍",
+    "遍",
+    "兄",
+    "插"
+   ],
+   "correctIndices": [
+    0,
+    1,
+    3
+   ],
+   "difficulty": 3,
+   "tip": "「怜」是 8 画，遍、插、倍都比它多。",
+   "subject": "语文",
+   "level": "三年级",
+   "bank": "三年级-语文",
+   "language": "zh-CN"
+  },
+  {
+   "type": "multiple",
+   "q": "下面哪些字和「草」的部首相同？",
+   "a": [
+    "落",
+    "藏",
+    "放",
+    "花"
+   ],
+   "correctIndices": [
+    0,
+    1,
+    3
+   ],
+   "difficulty": 3,
+   "tip": "花、落、藏的部首都是「艹」。",
+   "subject": "语文",
+   "level": "三年级",
+   "bank": "三年级-语文",
+   "language": "zh-CN"
+  },
+  {
+   "type": "multiple",
+   "q": "下面哪些字和「洗」字的结构相同？",
+   "a": [
+    "请",
+    "湖",
+    "花",
+    "情"
+   ],
+   "correctIndices": [
+    0,
+    1,
+    3
+   ],
+   "difficulty": 3,
+   "tip": "湖、请、情都是左右结构。",
+   "subject": "语文",
+   "level": "三年级",
+   "bank": "三年级-语文",
+   "language": "zh-CN"
+  },
+  {
+   "type": "multiple",
+   "q": "下面哪些字的部首是「氵」？",
+   "a": [
+    "清",
+    "江",
+    "湖",
+    "放"
+   ],
+   "correctIndices": [
+    0,
+    1,
+    2
+   ],
+   "difficulty": 3,
+   "tip": "江、湖、清的部首都是「氵」。",
+   "subject": "语文",
+   "level": "三年级",
+   "bank": "三年级-语文",
+   "language": "zh-CN"
+  },
+  {
+   "type": "multiple",
+   "q": "下面哪些字的笔画数比「苔」字多？",
+   "a": [
+    "插",
+    "遍",
+    "倍",
+    "兄"
+   ],
+   "correctIndices": [
+    0,
+    1,
+    2
+   ],
+   "difficulty": 3,
+   "tip": "「苔」是 8 画，遍、插、倍都比它多。",
+   "subject": "语文",
+   "level": "三年级",
+   "bank": "三年级-语文",
+   "language": "zh-CN"
+  },
+  {
+   "type": "multiple",
+   "q": "下面哪些字和「怕」的部首相同？",
+   "a": [
+    "快",
+    "慢",
+    "情",
+    "放"
+   ],
+   "correctIndices": [
+    0,
+    1,
+    2
+   ],
+   "difficulty": 3,
+   "tip": "情、快、慢的部首都是「忄」。",
+   "subject": "语文",
+   "level": "三年级",
+   "bank": "三年级-语文",
+   "language": "zh-CN"
+  },
+  {
+   "type": "multiple",
+   "q": "下面哪些词和「层林尽染」属于同一类？",
+   "a": [
+    "秋高气爽",
+    "金桂飘香",
+    "五谷丰登",
+    "守株待兔"
+   ],
+   "correctIndices": [
+    0,
+    1,
+    2
+   ],
+   "difficulty": 2,
+   "tip": "秋高气爽、五谷丰登、金桂飘香都属于「秋天的景色」类。",
+   "subject": "语文",
+   "level": "三年级",
+   "bank": "三年级-语文",
+   "language": "zh-CN"
+  },
+  {
+   "type": "multiple",
+   "q": "下面哪些字的部首是「讠」？",
+   "a": [
+    "放",
+    "请",
+    "说",
+    "话"
+   ],
+   "correctIndices": [
+    1,
+    2,
+    3
+   ],
+   "difficulty": 3,
+   "tip": "说、话、请的部首都是「讠」。",
+   "subject": "语文",
+   "level": "三年级",
+   "bank": "三年级-语文",
+   "language": "zh-CN"
+  },
+  {
+   "type": "multiple",
+   "q": "下面哪些字和「游」的部首相同？",
+   "a": [
+    "湖",
+    "清",
+    "放",
+    "江"
+   ],
+   "correctIndices": [
+    0,
+    1,
+    3
+   ],
+   "difficulty": 3,
+   "tip": "江、湖、清的部首都是「氵」。",
+   "subject": "语文",
+   "level": "三年级",
+   "bank": "三年级-语文",
+   "language": "zh-CN"
+  },
+  {
+   "type": "boolean",
+   "q": "「梧」读作 biàn。",
+   "a": [
+    "正确",
+    "错误"
+   ],
+   "k": 1,
+   "difficulty": 2,
+   "tip": "「梧」读 wú。",
+   "subject": "语文",
+   "level": "三年级",
+   "bank": "三年级-语文",
+   "language": "zh-CN"
+  },
+  {
+   "type": "boolean",
+   "q": "「猿」字一共有 13 画。",
+   "a": [
+    "正确",
+    "错误"
+   ],
+   "k": 0,
+   "difficulty": 2,
+   "tip": "共 13 画。",
+   "subject": "语文",
+   "level": "三年级",
+   "bank": "三年级-语文",
+   "language": "zh-CN"
+  },
+  {
+   "type": "boolean",
+   "q": "「手忙脚乱」的意思是：形容做事慌张、没有条理。",
+   "a": [
+    "正确",
+    "错误"
+   ],
+   "k": 0,
+   "difficulty": 3,
+   "tip": "「手忙脚乱」：形容做事慌张、没有条理。",
+   "subject": "语文",
+   "level": "三年级",
+   "bank": "三年级-语文",
+   "language": "zh-CN"
+  },
+  {
+   "type": "boolean",
+   "q": "「横」读作 biàn。",
+   "a": [
+    "正确",
+    "错误"
+   ],
+   "k": 1,
+   "difficulty": 2,
+   "tip": "「横」读 héng。",
+   "subject": "语文",
+   "level": "三年级",
+   "bank": "三年级-语文",
+   "language": "zh-CN"
+  },
+  {
+   "type": "boolean",
+   "q": "一（轮）河，这个量词用得对。",
+   "a": [
+    "正确",
+    "错误"
+   ],
+   "k": 1,
+   "difficulty": 2,
+   "tip": "河用「条」，不用「轮」。",
+   "subject": "语文",
+   "level": "三年级",
+   "bank": "三年级-语文",
+   "language": "zh-CN"
+  },
+  {
+   "type": "boolean",
+   "q": "「孤」读作 gū。",
+   "a": [
+    "正确",
+    "错误"
+   ],
+   "k": 0,
+   "difficulty": 1,
+   "tip": "「孤」读 gū。",
+   "subject": "语文",
+   "level": "三年级",
+   "bank": "三年级-语文",
+   "language": "zh-CN"
+  },
+  {
+   "type": "boolean",
+   "q": "「亲」读作 biàn。",
+   "a": [
+    "正确",
+    "错误"
+   ],
+   "k": 1,
+   "difficulty": 2,
+   "tip": "「亲」读 qīn。",
+   "subject": "语文",
+   "level": "三年级",
+   "bank": "三年级-语文",
+   "language": "zh-CN"
+  },
+  {
+   "type": "boolean",
+   "q": "「欲把西湖比西子」的下一句是「遍插茱萸少一人」。",
+   "a": [
+    "正确",
+    "错误"
+   ],
+   "k": 1,
+   "difficulty": 2,
+   "tip": "「欲把西湖比西子」的下一句是「淡妆浓抹总相宜」。",
+   "subject": "语文",
+   "level": "三年级",
+   "bank": "三年级-语文",
+   "language": "zh-CN"
+  },
+  {
+   "type": "boolean",
+   "q": "「无影无踪」的意思是：形容完全消失，不知去向。",
+   "a": [
+    "正确",
+    "错误"
+   ],
+   "k": 0,
+   "difficulty": 3,
+   "tip": "「无影无踪」：形容完全消失，不知去向。",
+   "subject": "语文",
+   "level": "三年级",
+   "bank": "三年级-语文",
+   "language": "zh-CN"
+  },
+  {
+   "type": "boolean",
+   "q": "「织」字一共有 9 画。",
+   "a": [
+    "正确",
+    "错误"
+   ],
+   "k": 1,
+   "difficulty": 2,
+   "tip": "「织」共 8 画。",
+   "subject": "语文",
+   "level": "三年级",
+   "bank": "三年级-语文",
+   "language": "zh-CN"
+  },
+  {
+   "type": "boolean",
+   "q": "「木」是独体结构的字。",
+   "a": [
+    "正确",
+    "错误"
+   ],
+   "k": 0,
+   "difficulty": 2,
+   "tip": "「木」是独体结构。",
+   "subject": "语文",
+   "level": "三年级",
+   "bank": "三年级-语文",
+   "language": "zh-CN"
+  },
+  {
+   "type": "boolean",
+   "q": "「树」字的部首是「攵」。",
+   "a": [
+    "正确",
+    "错误"
+   ],
+   "k": 1,
+   "difficulty": 2,
+   "tip": "「树」的部首是「木」。",
+   "subject": "语文",
+   "level": "三年级",
+   "bank": "三年级-语文",
+   "language": "zh-CN"
+  },
+  {
+   "type": "boolean",
+   "q": "「笔」是左右结构的字。",
+   "a": [
+    "正确",
+    "错误"
+   ],
+   "k": 1,
+   "difficulty": 2,
+   "tip": "「笔」是上下结构。",
+   "subject": "语文",
+   "level": "三年级",
+   "bank": "三年级-语文",
+   "language": "zh-CN"
+  },
+  {
+   "type": "boolean",
+   "q": "「月」是左右结构的字。",
+   "a": [
+    "正确",
+    "错误"
+   ],
+   "k": 1,
+   "difficulty": 2,
+   "tip": "「月」是独体结构。",
+   "subject": "语文",
+   "level": "三年级",
+   "bank": "三年级-语文",
+   "language": "zh-CN"
+  },
+  {
+   "type": "boolean",
+   "q": "「忆」读作 yì。",
+   "a": [
+    "正确",
+    "错误"
+   ],
+   "k": 0,
+   "difficulty": 1,
+   "tip": "「忆」读 yì。",
+   "subject": "语文",
+   "level": "三年级",
+   "bank": "三年级-语文",
+   "language": "zh-CN"
+  },
+  {
+   "type": "boolean",
+   "q": "「帆」读作 biàn。",
+   "a": [
+    "正确",
+    "错误"
+   ],
+   "k": 1,
+   "difficulty": 2,
+   "tip": "「帆」读 fān。",
+   "subject": "语文",
+   "level": "三年级",
+   "bank": "三年级-语文",
+   "language": "zh-CN"
+  },
+  {
+   "type": "boolean",
+   "q": "「倍」读作 bèi。",
+   "a": [
+    "正确",
+    "错误"
+   ],
+   "k": 0,
+   "difficulty": 1,
+   "tip": "「倍」读 bèi。",
+   "subject": "语文",
+   "level": "三年级",
+   "bank": "三年级-语文",
+   "language": "zh-CN"
+  },
+  {
+   "type": "boolean",
+   "q": "「抹」读作 mǒ。",
+   "a": [
+    "正确",
+    "错误"
+   ],
+   "k": 0,
+   "difficulty": 1,
+   "tip": "「抹」读 mǒ。",
+   "subject": "语文",
+   "level": "三年级",
+   "bank": "三年级-语文",
+   "language": "zh-CN"
+  },
+  {
+   "type": "boolean",
+   "q": "一（轮）灯，这个量词用得对。",
+   "a": [
+    "正确",
+    "错误"
+   ],
+   "k": 1,
+   "difficulty": 2,
+   "tip": "灯用「盏」，不用「轮」。",
+   "subject": "语文",
+   "level": "三年级",
+   "bank": "三年级-语文",
+   "language": "zh-CN"
+  },
+  {
+   "type": "boolean",
+   "q": "「落」字的部首是「艹」。",
+   "a": [
+    "正确",
+    "错误"
+   ],
+   "k": 0,
+   "difficulty": 2,
+   "tip": "「落」的部首是「艹」。",
+   "subject": "语文",
+   "level": "三年级",
+   "bank": "三年级-语文",
+   "language": "zh-CN"
+  },
+  {
+   "type": "boolean",
+   "q": "「田」是独体结构的字。",
+   "a": [
+    "正确",
+    "错误"
+   ],
+   "k": 0,
+   "difficulty": 2,
+   "tip": "「田」是独体结构。",
+   "subject": "语文",
+   "level": "三年级",
+   "bank": "三年级-语文",
+   "language": "zh-CN"
+  },
+  {
+   "type": "boolean",
+   "q": "「水光潋滟晴方好」的下一句是「山色空蒙雨亦奇」。",
+   "a": [
+    "正确",
+    "错误"
+   ],
+   "k": 0,
+   "difficulty": 2,
+   "tip": "出自《饮湖上初晴后雨》。",
+   "subject": "语文",
+   "level": "三年级",
+   "bank": "三年级-语文",
+   "language": "zh-CN"
+  },
+  {
+   "type": "boolean",
+   "q": "「孤」字一共有 9 画。",
+   "a": [
+    "正确",
+    "错误"
+   ],
+   "k": 1,
+   "difficulty": 2,
+   "tip": "「孤」共 8 画。",
+   "subject": "语文",
+   "level": "三年级",
+   "bank": "三年级-语文",
+   "language": "zh-CN"
+  },
+  {
+   "type": "boolean",
+   "q": "「他跑得像风一样快」用了拟人的修辞手法。",
+   "a": [
+    "正确",
+    "错误"
+   ],
+   "k": 1,
+   "difficulty": 3,
+   "tip": "这句话用了比喻。",
+   "subject": "语文",
+   "level": "三年级",
+   "bank": "三年级-语文",
+   "language": "zh-CN"
+  },
+  {
+   "type": "boolean",
+   "q": "「慢」是上下结构的字。",
+   "a": [
+    "正确",
+    "错误"
+   ],
+   "k": 1,
+   "difficulty": 2,
+   "tip": "「慢」是左右结构。",
+   "subject": "语文",
+   "level": "三年级",
+   "bank": "三年级-语文",
+   "language": "zh-CN"
+  },
+  {
+   "type": "boolean",
+   "q": "「幽」读作 biàn。",
+   "a": [
+    "正确",
+    "错误"
+   ],
+   "k": 1,
+   "difficulty": 2,
+   "tip": "「幽」读 yōu。",
+   "subject": "语文",
+   "level": "三年级",
+   "bank": "三年级-语文",
+   "language": "zh-CN"
+  },
+  {
+   "type": "boolean",
+   "q": "「横」字一共有 16 画。",
+   "a": [
+    "正确",
+    "错误"
+   ],
+   "k": 1,
+   "difficulty": 2,
+   "tip": "「横」共 15 画。",
+   "subject": "语文",
+   "level": "三年级",
+   "bank": "三年级-语文",
+   "language": "zh-CN"
+  },
+  {
+   "type": "boolean",
+   "q": "「题」字的部首是「攵」。",
+   "a": [
+    "正确",
+    "错误"
+   ],
+   "k": 1,
+   "difficulty": 2,
+   "tip": "「题」的部首是「页」。",
+   "subject": "语文",
+   "level": "三年级",
+   "bank": "三年级-语文",
+   "language": "zh-CN"
+  },
+  {
+   "type": "boolean",
+   "q": "「病」字的部首是「攵」。",
+   "a": [
+    "正确",
+    "错误"
+   ],
+   "k": 1,
+   "difficulty": 2,
+   "tip": "「病」的部首是「疒」。",
+   "subject": "语文",
+   "level": "三年级",
+   "bank": "三年级-语文",
+   "language": "zh-CN"
+  },
+  {
+   "type": "boolean",
+   "q": "「请」是上下结构的字。",
+   "a": [
+    "正确",
+    "错误"
+   ],
+   "k": 1,
+   "difficulty": 2,
+   "tip": "「请」是左右结构。",
+   "subject": "语文",
+   "level": "三年级",
+   "bank": "三年级-语文",
+   "language": "zh-CN"
+  },
+  {
+   "type": "boolean",
+   "q": "「流」读作 liú。",
+   "a": [
+    "正确",
+    "错误"
+   ],
+   "k": 0,
+   "difficulty": 1,
+   "tip": "「流」读 liú。",
+   "subject": "语文",
+   "level": "三年级",
+   "bank": "三年级-语文",
+   "language": "zh-CN"
+  },
+  {
+   "type": "boolean",
+   "q": "「熟悉」的反义词是「陌生」。",
+   "a": [
+    "正确",
+    "错误"
+   ],
+   "k": 0,
+   "difficulty": 2,
+   "tip": "「熟悉」和「陌生」意思相反。",
+   "subject": "语文",
+   "level": "三年级",
+   "bank": "三年级-语文",
+   "language": "zh-CN"
+  },
+  {
+   "type": "boolean",
+   "q": "「辞」读作 biàn。",
+   "a": [
+    "正确",
+    "错误"
+   ],
+   "k": 1,
+   "difficulty": 2,
+   "tip": "「辞」读 cí。",
+   "subject": "语文",
+   "level": "三年级",
+   "bank": "三年级-语文",
+   "language": "zh-CN"
+  },
+  {
+   "type": "boolean",
+   "q": "一（轮）大雁，这个量词用得对。",
+   "a": [
+    "正确",
+    "错误"
+   ],
+   "k": 1,
+   "difficulty": 2,
+   "tip": "大雁用「群」，不用「轮」。",
+   "subject": "语文",
+   "level": "三年级",
+   "bank": "三年级-语文",
+   "language": "zh-CN"
+  },
+  {
+   "type": "boolean",
+   "q": "一（轮）鲜花，这个量词用得对。",
+   "a": [
+    "正确",
+    "错误"
+   ],
+   "k": 1,
+   "difficulty": 2,
+   "tip": "鲜花用「束」，不用「轮」。",
+   "subject": "语文",
+   "level": "三年级",
+   "bank": "三年级-语文",
+   "language": "zh-CN"
+  },
+  {
+   "type": "boolean",
+   "q": "《卖火柴的小女孩》的作者是吴承恩。",
+   "a": [
+    "正确",
+    "错误"
+   ],
+   "k": 1,
+   "difficulty": 3,
+   "tip": "《卖火柴的小女孩》的作者是安徒生。",
+   "subject": "语文",
+   "level": "三年级",
+   "bank": "三年级-语文",
+   "language": "zh-CN"
+  },
+  {
+   "type": "boolean",
+   "q": "一（座）山，这个量词用得对。",
+   "a": [
+    "正确",
+    "错误"
+   ],
+   "k": 0,
+   "difficulty": 2,
+   "tip": "山用「座」。",
+   "subject": "语文",
+   "level": "三年级",
+   "bank": "三年级-语文",
+   "language": "zh-CN"
+  },
+  {
+   "type": "boolean",
+   "q": "「明亮」的反义词是「黑暗」。",
+   "a": [
+    "正确",
+    "错误"
+   ],
+   "k": 0,
+   "difficulty": 2,
+   "tip": "「明亮」和「黑暗」意思相反。",
+   "subject": "语文",
+   "level": "三年级",
+   "bank": "三年级-语文",
+   "language": "zh-CN"
+  },
+  {
+   "type": "boolean",
+   "q": "「湖」是左右结构的字。",
+   "a": [
+    "正确",
+    "错误"
+   ],
+   "k": 0,
+   "difficulty": 2,
+   "tip": "「湖」是左右结构。",
+   "subject": "语文",
+   "level": "三年级",
+   "bank": "三年级-语文",
+   "language": "zh-CN"
+  },
+  {
+   "type": "boolean",
+   "q": "「家」是左右结构的字。",
+   "a": [
+    "正确",
+    "错误"
+   ],
+   "k": 1,
+   "difficulty": 2,
+   "tip": "「家」是上下结构。",
+   "subject": "语文",
+   "level": "三年级",
+   "bank": "三年级-语文",
+   "language": "zh-CN"
+  },
+  {
+   "type": "boolean",
+   "q": "「春潮带雨晚来急」的下一句是「遍插茱萸少一人」。",
+   "a": [
+    "正确",
+    "错误"
+   ],
+   "k": 1,
+   "difficulty": 2,
+   "tip": "「春潮带雨晚来急」的下一句是「野渡无人舟自横」。",
+   "subject": "语文",
+   "level": "三年级",
+   "bank": "三年级-语文",
+   "language": "zh-CN"
+  },
+  {
+   "type": "boolean",
+   "q": "「树」是上下结构的字。",
+   "a": [
+    "正确",
+    "错误"
+   ],
+   "k": 1,
+   "difficulty": 2,
+   "tip": "「树」是左右结构。",
+   "subject": "语文",
+   "level": "三年级",
+   "bank": "三年级-语文",
+   "language": "zh-CN"
+  },
+  {
+   "type": "boolean",
+   "q": "「萧」字一共有 11 画。",
+   "a": [
+    "正确",
+    "错误"
+   ],
+   "k": 0,
+   "difficulty": 2,
+   "tip": "共 11 画。",
+   "subject": "语文",
+   "level": "三年级",
+   "bank": "三年级-语文",
+   "language": "zh-CN"
+  },
+  {
+   "type": "boolean",
+   "q": "一（根）竹子，这个量词用得对。",
+   "a": [
+    "正确",
+    "错误"
+   ],
+   "k": 0,
+   "difficulty": 2,
+   "tip": "竹子用「根」。",
+   "subject": "语文",
+   "level": "三年级",
+   "bank": "三年级-语文",
+   "language": "zh-CN"
+  },
+  {
+   "type": "boolean",
+   "q": "「萧」读作 xiāo。",
+   "a": [
+    "正确",
+    "错误"
+   ],
+   "k": 0,
+   "difficulty": 1,
+   "tip": "「萧」读 xiāo。",
+   "subject": "语文",
+   "level": "三年级",
+   "bank": "三年级-语文",
+   "language": "zh-CN"
+  },
+  {
+   "type": "boolean",
+   "q": "「藏」字的部首是「攵」。",
+   "a": [
+    "正确",
+    "错误"
+   ],
+   "k": 1,
+   "difficulty": 2,
+   "tip": "「藏」的部首是「艹」。",
+   "subject": "语文",
+   "level": "三年级",
+   "bank": "三年级-语文",
+   "language": "zh-CN"
+  },
+  {
+   "type": "boolean",
+   "q": "一（片）森林，这个量词用得对。",
+   "a": [
+    "正确",
+    "错误"
+   ],
+   "k": 0,
+   "difficulty": 2,
+   "tip": "森林用「片」。",
+   "subject": "语文",
+   "level": "三年级",
+   "bank": "三年级-语文",
+   "language": "zh-CN"
+  },
+  {
+   "type": "boolean",
+   "q": "「弟」读作 biàn。",
+   "a": [
+    "正确",
+    "错误"
+   ],
+   "k": 1,
+   "difficulty": 2,
+   "tip": "「弟」读 dì。",
+   "subject": "语文",
+   "level": "三年级",
+   "bank": "三年级-语文",
+   "language": "zh-CN"
+  },
+  {
+   "type": "boolean",
+   "q": "「笑」字的部首是「竹」。",
+   "a": [
+    "正确",
+    "错误"
+   ],
+   "k": 0,
+   "difficulty": 2,
+   "tip": "「笑」的部首是「竹」。",
+   "subject": "语文",
+   "level": "三年级",
+   "bank": "三年级-语文",
+   "language": "zh-CN"
+  },
+  {
+   "type": "boolean",
+   "q": "「萧萧梧叶送寒声」的下一句是「江上秋风动客情」。",
+   "a": [
+    "正确",
+    "错误"
+   ],
+   "k": 0,
+   "difficulty": 2,
+   "tip": "出自《夜书所见》。",
+   "subject": "语文",
+   "level": "三年级",
+   "bank": "三年级-语文",
+   "language": "zh-CN"
+  },
+  {
+   "type": "boolean",
+   "q": "「花」是上下结构的字。",
+   "a": [
+    "正确",
+    "错误"
+   ],
+   "k": 0,
+   "difficulty": 2,
+   "tip": "「花」是上下结构。",
+   "subject": "语文",
+   "level": "三年级",
+   "bank": "三年级-语文",
+   "language": "zh-CN"
+  },
+  {
+   "type": "boolean",
+   "q": "「渡」读作 dù。",
+   "a": [
+    "正确",
+    "错误"
+   ],
+   "k": 0,
+   "difficulty": 1,
+   "tip": "「渡」读 dù。",
+   "subject": "语文",
+   "level": "三年级",
+   "bank": "三年级-语文",
+   "language": "zh-CN"
+  },
+  {
+   "type": "boolean",
+   "q": "「说」字的部首是「讠」。",
+   "a": [
+    "正确",
+    "错误"
+   ],
+   "k": 0,
+   "difficulty": 2,
+   "tip": "「说」的部首是「讠」。",
+   "subject": "语文",
+   "level": "三年级",
+   "bank": "三年级-语文",
+   "language": "zh-CN"
+  },
+  {
+   "type": "boolean",
+   "q": "「返景入深林」的下一句是「遍插茱萸少一人」。",
+   "a": [
+    "正确",
+    "错误"
+   ],
+   "k": 1,
+   "difficulty": 2,
+   "tip": "「返景入深林」的下一句是「复照青苔上」。",
+   "subject": "语文",
+   "level": "三年级",
+   "bank": "三年级-语文",
+   "language": "zh-CN"
+  },
+  {
+   "type": "boolean",
+   "q": "「兴致勃勃」的意思是：形容兴致高、情绪热烈。",
+   "a": [
+    "正确",
+    "错误"
+   ],
+   "k": 1,
+   "difficulty": 3,
+   "tip": "「兴致勃勃」的意思是：形容兴趣浓厚、情绪高涨。",
+   "subject": "语文",
+   "level": "三年级",
+   "bank": "三年级-语文",
+   "language": "zh-CN"
+  },
+  {
+   "type": "boolean",
+   "q": "「张灯结彩」的意思是：形容兴致高、情绪热烈。",
+   "a": [
+    "正确",
+    "错误"
+   ],
+   "k": 1,
+   "difficulty": 3,
+   "tip": "「张灯结彩」的意思是：形容节日或有喜庆事情时的热闹景象。",
+   "subject": "语文",
+   "level": "三年级",
+   "bank": "三年级-语文",
+   "language": "zh-CN"
+  },
+  {
+   "type": "boolean",
+   "q": "「涧」读作 jiàn。",
+   "a": [
+    "正确",
+    "错误"
+   ],
+   "k": 0,
+   "difficulty": 1,
+   "tip": "「涧」读 jiàn。",
+   "subject": "语文",
+   "level": "三年级",
+   "bank": "三年级-语文",
+   "language": "zh-CN"
+  },
+  {
+   "type": "boolean",
+   "q": "「挑」读作 biàn。",
+   "a": [
+    "正确",
+    "错误"
+   ],
+   "k": 1,
+   "difficulty": 2,
+   "tip": "「挑」读 tiāo。",
+   "subject": "语文",
+   "level": "三年级",
+   "bank": "三年级-语文",
+   "language": "zh-CN"
+  },
+  {
+   "type": "boolean",
+   "q": "「太阳公公露出了笑脸」用了拟人的修辞手法。",
+   "a": [
+    "正确",
+    "错误"
+   ],
+   "k": 0,
+   "difficulty": 3,
+   "tip": "这句话用了拟人。",
+   "subject": "语文",
+   "level": "三年级",
+   "bank": "三年级-语文",
+   "language": "zh-CN"
+  },
+  {
+   "type": "boolean",
+   "q": "一（轮）信，这个量词用得对。",
+   "a": [
+    "正确",
+    "错误"
+   ],
+   "k": 1,
+   "difficulty": 2,
+   "tip": "信用「封」，不用「轮」。",
+   "subject": "语文",
+   "level": "三年级",
+   "bank": "三年级-语文",
+   "language": "zh-CN"
+  },
+  {
+   "type": "boolean",
+   "q": "「月亮像一只小船挂在天空」用了比喻的修辞手法。",
+   "a": [
+    "正确",
+    "错误"
+   ],
+   "k": 0,
+   "difficulty": 3,
+   "tip": "这句话用了比喻。",
+   "subject": "语文",
+   "level": "三年级",
+   "bank": "三年级-语文",
+   "language": "zh-CN"
+  },
+  {
+   "type": "boolean",
+   "q": "「柴」读作 chái。",
+   "a": [
+    "正确",
+    "错误"
+   ],
+   "k": 0,
+   "difficulty": 1,
+   "tip": "「柴」读 chái。",
+   "subject": "语文",
+   "level": "三年级",
+   "bank": "三年级-语文",
+   "language": "zh-CN"
+  },
+  {
+   "type": "boolean",
+   "q": "「好雨知时节」的下一句是「当春乃发生」。",
+   "a": [
+    "正确",
+    "错误"
+   ],
+   "k": 0,
+   "difficulty": 2,
+   "tip": "出自《春夜喜雨》。",
+   "subject": "语文",
+   "level": "三年级",
+   "bank": "三年级-语文",
+   "language": "zh-CN"
+  },
+  {
+   "type": "boolean",
+   "q": "「空」字的部首是「攵」。",
+   "a": [
+    "正确",
+    "错误"
+   ],
+   "k": 1,
+   "difficulty": 2,
+   "tip": "「空」的部首是「穴」。",
+   "subject": "语文",
+   "level": "三年级",
+   "bank": "三年级-语文",
+   "language": "zh-CN"
+  },
+  {
+   "type": "boolean",
+   "q": "一（朵）鲜花，这个量词用得对。",
+   "a": [
+    "正确",
+    "错误"
+   ],
+   "k": 0,
+   "difficulty": 2,
+   "tip": "鲜花用「朵」。",
+   "subject": "语文",
+   "level": "三年级",
+   "bank": "三年级-语文",
+   "language": "zh-CN"
+  },
+  {
+   "type": "boolean",
+   "q": "「空」是上下结构的字。",
+   "a": [
+    "正确",
+    "错误"
+   ],
+   "k": 0,
+   "difficulty": 2,
+   "tip": "「空」是上下结构。",
+   "subject": "语文",
+   "level": "三年级",
+   "bank": "三年级-语文",
+   "language": "zh-CN"
+  },
+  {
+   "type": "boolean",
+   "q": "「独在异乡为异客」的下一句是「遍插茱萸少一人」。",
+   "a": [
+    "正确",
+    "错误"
+   ],
+   "k": 1,
+   "difficulty": 2,
+   "tip": "「独在异乡为异客」的下一句是「每逢佳节倍思亲」。",
+   "subject": "语文",
+   "level": "三年级",
+   "bank": "三年级-语文",
+   "language": "zh-CN"
+  },
+  {
+   "type": "boolean",
+   "q": "「丑陋」的反义词是「后退」。",
+   "a": [
+    "正确",
+    "错误"
+   ],
+   "k": 1,
+   "difficulty": 2,
+   "tip": "「丑陋」的反义词是「美丽」。",
+   "subject": "语文",
+   "level": "三年级",
+   "bank": "三年级-语文",
+   "language": "zh-CN"
+  },
+  {
+   "type": "boolean",
+   "q": "「水」是独体结构的字。",
+   "a": [
+    "正确",
+    "错误"
+   ],
+   "k": 0,
+   "difficulty": 2,
+   "tip": "「水」是独体结构。",
+   "subject": "语文",
+   "level": "三年级",
+   "bank": "三年级-语文",
+   "language": "zh-CN"
+  },
+  {
+   "type": "boolean",
+   "q": "「柴」字一共有 10 画。",
+   "a": [
+    "正确",
+    "错误"
+   ],
+   "k": 0,
+   "difficulty": 2,
+   "tip": "共 10 画。",
+   "subject": "语文",
+   "level": "三年级",
+   "bank": "三年级-语文",
+   "language": "zh-CN"
+  },
+  {
+   "type": "boolean",
+   "q": "一（轮）新月，这个量词用得对。",
+   "a": [
+    "正确",
+    "错误"
+   ],
+   "k": 1,
+   "difficulty": 2,
+   "tip": "新月用「弯」，不用「轮」。",
+   "subject": "语文",
+   "level": "三年级",
+   "bank": "三年级-语文",
+   "language": "zh-CN"
+  },
+  {
+   "type": "boolean",
+   "q": "「怜」读作 lián。",
+   "a": [
+    "正确",
+    "错误"
+   ],
+   "k": 0,
+   "difficulty": 1,
+   "tip": "「怜」读 lián。",
+   "subject": "语文",
+   "level": "三年级",
+   "bank": "三年级-语文",
+   "language": "zh-CN"
+  },
+  {
+   "type": "boolean",
+   "q": "「温和」的反义词是「后退」。",
+   "a": [
+    "正确",
+    "错误"
+   ],
+   "k": 1,
+   "difficulty": 2,
+   "tip": "「温和」的反义词是「严厉」。",
+   "subject": "语文",
+   "level": "三年级",
+   "bank": "三年级-语文",
+   "language": "zh-CN"
+  },
+  {
+   "type": "boolean",
+   "q": "「促」读作 cù。",
+   "a": [
+    "正确",
+    "错误"
+   ],
+   "k": 0,
+   "difficulty": 1,
+   "tip": "「促」读 cù。",
+   "subject": "语文",
+   "level": "三年级",
+   "bank": "三年级-语文",
+   "language": "zh-CN"
+  },
+  {
+   "type": "boolean",
+   "q": "「穿」是左右结构的字。",
+   "a": [
+    "正确",
+    "错误"
+   ],
+   "k": 1,
+   "difficulty": 2,
+   "tip": "「穿」是上下结构。",
+   "subject": "语文",
+   "level": "三年级",
+   "bank": "三年级-语文",
+   "language": "zh-CN"
+  },
+  {
+   "type": "boolean",
+   "q": "「兄」字一共有 5 画。",
+   "a": [
+    "正确",
+    "错误"
+   ],
+   "k": 0,
+   "difficulty": 2,
+   "tip": "共 5 画。",
+   "subject": "语文",
+   "level": "三年级",
+   "bank": "三年级-语文",
+   "language": "zh-CN"
+  },
+  {
+   "type": "boolean",
+   "q": "《稻草人》的作者是安徒生。",
+   "a": [
+    "正确",
+    "错误"
+   ],
+   "k": 1,
+   "difficulty": 3,
+   "tip": "《稻草人》的作者是叶圣陶。",
+   "subject": "语文",
+   "level": "三年级",
+   "bank": "三年级-语文",
+   "language": "zh-CN"
+  },
+  {
+   "type": "boolean",
+   "q": "《丑小鸭》的作者是安徒生。",
+   "a": [
+    "正确",
+    "错误"
+   ],
+   "k": 0,
+   "difficulty": 3,
+   "tip": "《丑小鸭》的作者是安徒生。",
+   "subject": "语文",
+   "level": "三年级",
+   "bank": "三年级-语文",
+   "language": "zh-CN"
+  },
+  {
+   "type": "boolean",
+   "q": "「教」字的部首是「忄」。",
+   "a": [
+    "正确",
+    "错误"
+   ],
+   "k": 1,
+   "difficulty": 2,
+   "tip": "「教」的部首是「攵」。",
+   "subject": "语文",
+   "level": "三年级",
+   "bank": "三年级-语文",
+   "language": "zh-CN"
+  },
+  {
+   "type": "boolean",
+   "q": "「亲」字一共有 10 画。",
+   "a": [
+    "正确",
+    "错误"
+   ],
+   "k": 1,
+   "difficulty": 2,
+   "tip": "「亲」共 9 画。",
+   "subject": "语文",
+   "level": "三年级",
+   "bank": "三年级-语文",
+   "language": "zh-CN"
+  },
+  {
+   "type": "boolean",
+   "q": "「茱」读作 zhū。",
+   "a": [
+    "正确",
+    "错误"
+   ],
+   "k": 0,
+   "difficulty": 1,
+   "tip": "「茱」读 zhū。",
+   "subject": "语文",
+   "level": "三年级",
+   "bank": "三年级-语文",
+   "language": "zh-CN"
+  },
+  {
+   "type": "boolean",
+   "q": "「萸」读作 biàn。",
+   "a": [
+    "正确",
+    "错误"
+   ],
+   "k": 1,
+   "difficulty": 2,
+   "tip": "「萸」读 yú。",
+   "subject": "语文",
+   "level": "三年级",
+   "bank": "三年级-语文",
+   "language": "zh-CN"
+  },
+  {
+   "type": "boolean",
+   "q": "一（头）大象，这个量词用得对。",
+   "a": [
+    "正确",
+    "错误"
+   ],
+   "k": 0,
+   "difficulty": 2,
+   "tip": "大象用「头」。",
+   "subject": "语文",
+   "level": "三年级",
+   "bank": "三年级-语文",
+   "language": "zh-CN"
+  },
+  {
+   "type": "boolean",
+   "q": "「猿」读作 biàn。",
+   "a": [
+    "正确",
+    "错误"
+   ],
+   "k": 1,
+   "difficulty": 2,
+   "tip": "「猿」读 yuán。",
+   "subject": "语文",
+   "level": "三年级",
+   "bank": "三年级-语文",
+   "language": "zh-CN"
+  },
+  {
+   "type": "boolean",
+   "q": "「潜」读作 qián。",
+   "a": [
+    "正确",
+    "错误"
+   ],
+   "k": 0,
+   "difficulty": 1,
+   "tip": "「潜」读 qián。",
+   "subject": "语文",
+   "level": "三年级",
+   "bank": "三年级-语文",
+   "language": "zh-CN"
+  },
+  {
+   "type": "boolean",
+   "q": "「前进」的反义词是「后退」。",
+   "a": [
+    "正确",
+    "错误"
+   ],
+   "k": 0,
+   "difficulty": 2,
+   "tip": "「前进」和「后退」意思相反。",
+   "subject": "语文",
+   "level": "三年级",
+   "bank": "三年级-语文",
+   "language": "zh-CN"
+  },
+  {
+   "type": "boolean",
+   "q": "一（轮）蝴蝶，这个量词用得对。",
+   "a": [
+    "正确",
+    "错误"
+   ],
+   "k": 1,
+   "difficulty": 2,
+   "tip": "蝴蝶用「只」，不用「轮」。",
+   "subject": "语文",
+   "level": "三年级",
+   "bank": "三年级-语文",
+   "language": "zh-CN"
+  },
+  {
+   "type": "boolean",
+   "q": "一（串）珍珠，这个量词用得对。",
+   "a": [
+    "正确",
+    "错误"
+   ],
+   "k": 0,
+   "difficulty": 2,
+   "tip": "珍珠用「串」。",
+   "subject": "语文",
+   "level": "三年级",
+   "bank": "三年级-语文",
+   "language": "zh-CN"
+  },
+  {
+   "type": "boolean",
+   "q": "「辞」字一共有 13 画。",
+   "a": [
+    "正确",
+    "错误"
+   ],
+   "k": 0,
+   "difficulty": 2,
+   "tip": "共 13 画。",
+   "subject": "语文",
+   "level": "三年级",
+   "bank": "三年级-语文",
+   "language": "zh-CN"
+  },
+  {
+   "type": "boolean",
+   "q": "「陵」读作 líng。",
+   "a": [
+    "正确",
+    "错误"
+   ],
+   "k": 0,
+   "difficulty": 1,
+   "tip": "「陵」读 líng。",
+   "subject": "语文",
+   "level": "三年级",
+   "bank": "三年级-语文",
+   "language": "zh-CN"
+  },
+  {
+   "type": "boolean",
+   "q": "「穿」字的部首是「穴」。",
+   "a": [
+    "正确",
+    "错误"
+   ],
+   "k": 0,
+   "difficulty": 2,
+   "tip": "「穿」的部首是「穴」。",
+   "subject": "语文",
+   "level": "三年级",
+   "bank": "三年级-语文",
+   "language": "zh-CN"
+  },
+  {
+   "type": "boolean",
+   "q": "「诚实」的反义词是「后退」。",
+   "a": [
+    "正确",
+    "错误"
+   ],
+   "k": 1,
+   "difficulty": 2,
+   "tip": "「诚实」的反义词是「虚伪」。",
+   "subject": "语文",
+   "level": "三年级",
+   "bank": "三年级-语文",
+   "language": "zh-CN"
+  },
+  {
+   "type": "boolean",
+   "q": "「迟钝」的反义词是「后退」。",
+   "a": [
+    "正确",
+    "错误"
+   ],
+   "k": 1,
+   "difficulty": 2,
+   "tip": "「迟钝」的反义词是「灵敏」。",
+   "subject": "语文",
+   "level": "三年级",
+   "bank": "三年级-语文",
+   "language": "zh-CN"
+  },
+  {
+   "type": "boolean",
+   "q": "「画蛇添足」的意思是：形容兴致高、情绪热烈。",
+   "a": [
+    "正确",
+    "错误"
+   ],
+   "k": 1,
+   "difficulty": 3,
+   "tip": "「画蛇添足」的意思是：比喻做了多余的事，反而不好。",
+   "subject": "语文",
+   "level": "三年级",
+   "bank": "三年级-语文",
+   "language": "zh-CN"
+  },
+  {
+   "type": "boolean",
+   "q": "「淡」字一共有 12 画。",
+   "a": [
+    "正确",
+    "错误"
+   ],
+   "k": 1,
+   "difficulty": 2,
+   "tip": "「淡」共 11 画。",
+   "subject": "语文",
+   "level": "三年级",
+   "bank": "三年级-语文",
+   "language": "zh-CN"
+  },
+  {
+   "type": "boolean",
+   "q": "「空山不见人」的下一句是「但闻人语响」。",
+   "a": [
+    "正确",
+    "错误"
+   ],
+   "k": 0,
+   "difficulty": 2,
+   "tip": "出自《鹿柴》。",
+   "subject": "语文",
+   "level": "三年级",
+   "bank": "三年级-语文",
+   "language": "zh-CN"
+  },
+  {
+   "type": "boolean",
+   "q": "「潮」读作 biàn。",
+   "a": [
+    "正确",
+    "错误"
+   ],
+   "k": 1,
+   "difficulty": 2,
+   "tip": "「潮」读 cháo。",
+   "subject": "语文",
+   "level": "三年级",
+   "bank": "三年级-语文",
+   "language": "zh-CN"
+  },
+  {
+   "type": "boolean",
+   "q": "「潮」字一共有 16 画。",
+   "a": [
+    "正确",
+    "错误"
+   ],
+   "k": 1,
+   "difficulty": 2,
+   "tip": "「潮」共 15 画。",
+   "subject": "语文",
+   "level": "三年级",
+   "bank": "三年级-语文",
+   "language": "zh-CN"
+  },
+  {
+   "type": "boolean",
+   "q": "「整齐」的反义词是「后退」。",
+   "a": [
+    "正确",
+    "错误"
+   ],
+   "k": 1,
+   "difficulty": 2,
+   "tip": "「整齐」的反义词是「杂乱」。",
+   "subject": "语文",
+   "level": "三年级",
+   "bank": "三年级-语文",
+   "language": "zh-CN"
+  },
+  {
+   "type": "boolean",
+   "q": "一（轮）铅笔，这个量词用得对。",
+   "a": [
+    "正确",
+    "错误"
+   ],
+   "k": 1,
+   "difficulty": 2,
+   "tip": "铅笔用「支」，不用「轮」。",
+   "subject": "语文",
+   "level": "三年级",
+   "bank": "三年级-语文",
+   "language": "zh-CN"
+  }
+ ]
+}
